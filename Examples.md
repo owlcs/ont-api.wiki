@@ -14,8 +14,8 @@ _All examples (with except of two last) are available in this wiki itself (just 
 
 #### <a name="ex1"></a>  1) Using both OWL-API (structural) and Jena (RDF graph model) interfaces together. ###
 Basic OWL-API and Jena Model API functionality in one place. 
-Note that the `manager` instance is actually [com.github.owlcs.ontapi.OntologyManager](https://github.com/owlcs/ont-api/blob/master/src/main/java/ru/owlcs/ontapi/OntologyManager.java), 
-and the `ontology` instance is [com.github.owlcs.ontapi.OntologyModel](https://github.com/owlcs/ont-api/blob/master/src/main/java/ru/owlcs/ontapi/OntologyModel.java).  
+Note that the `manager` instance is actually [com.github.owlcs.ontapi.OntologyManager](https://github.com/owlcs/ont-api/blob/master/src/main/java/com/github/owlcs/ontapi/OntologyManager.java), 
+and the `ontology` instance is [com.github.owlcs.ontapi.OntologyModel](https://github.com/owlcs/ont-api/blob/master/src/main/java/com/github/owlcs/ontapi/OntologyModel.java).  
 
         // Getting manager:
         OWLOntologyManager manager = OntManagers.createONT();
@@ -77,8 +77,8 @@ that is a shortening of the standard way through `com.github.owlcs.ontapi.Ontolo
         model.write(System.out, OntFormat.TURTLE.getID());
         
 #### <a name="ex3"></a> 3) ONT-API RDF model interacting with OWL 2 DL constructions (OWL-Object-Max-Cardinality Restriction).
-The [com.github.owlcs.ontapi.jena.model.OntGraphModel](https://github.com/owlcs/ont-api/blob/master/src/main/java/ru/owlcs/ontapi/jena/model/OntGraphModel.java) interface supports all the OWL2 language features. 
-Another way to get an instance of this model is [com.github.owlcs.ontapi.jena.OntModelFactory](https://github.com/owlcs/ont-api/blob/master/src/main/java/ru/owlcs/ontapi/jena/OntModelFactory.java) factory. 
+The [com.github.owlcs.ontapi.jena.model.OntGraphModel](https://github.com/owlcs/ont-api/blob/master/src/main/java/com/github/owlcs/ontapi/jena/model/OntGraphModel.java) interface supports all the OWL2 language features. 
+Another way to get an instance of this model is [com.github.owlcs.ontapi.jena.OntModelFactory](https://github.com/owlcs/ont-api/blob/master/src/main/java/com/github/owlcs/ontapi/jena/OntModelFactory.java) factory. 
 Note that here is no any `OWLOntology` companion, which would wrap the same RDF data, unlike the previous example.
 
         OntGraphModel model = OntModelFactory.createModel().setNsPrefixes(OntModelFactory.STANDARD);
@@ -291,8 +291,8 @@ The following code demonstrates the whole cycle of the described above scenario,
 
 Related readings:
 * How to perform Ontology->Ontology mapping inference using the original Topbraid [SPIN-API](http://www.topquadrant.com/spin/), 
-see [com.github.owlcs.ontapi.tests.SpinMappingTest](https://github.com/owlcs/ont-api/blob/master/src/test/java/ru/owlcs/ontapi/tests/SpinMappingTest.java) test-class. _**NOTE: since 1.1.0 it is not original spin(org.topbraid:spin:2.0.0), but [topQuadrant/SHACL](https://github.com/TopQuadrant/shacl)(org.topbraid:shacl:1.0.1)**_
-* How to normalize spin-ontology to OWL2 ontology (replace SPARQL-queries with their text (`sp:text`) representation) see [com.github.owlcs.ontapi.tests.GraphTransformersTest#testLoadSpinLibraryWithTransformation](https://github.com/owlcs/ont-api/blob/master/src/test/java/ru/owlcs/ontapi/tests/transforms/GraphTransformersTest.java#L67) test-method. 
+see [com.github.owlcs.ontapi.tests.SpinMappingTest](https://github.com/owlcs/ont-api/blob/master/src/test/java/com/github/owlcs/ontapi/tests/SpinMappingTest.java) test-class. _**NOTE: since 1.1.0 it is not original spin(org.topbraid:spin:2.0.0), but [topQuadrant/SHACL](https://github.com/TopQuadrant/shacl)(org.topbraid:shacl:1.0.1)**_
+* How to normalize spin-ontology to OWL2 ontology (replace SPARQL-queries with their text (`sp:text`) representation) see [com.github.owlcs.ontapi.tests.GraphTransformersTest#testLoadSpinLibraryWithTransformation](https://github.com/owlcs/ont-api/blob/master/src/test/java/com/github/owlcs/ontapi/tests/transforms/GraphTransformersTest.java#L67) test-method. 
 
 #### <a name="ex10"></a> 10) [ONT-D2RQ](https://github.com/owlcs/ont-d2rq) (a virtual graph backed to relational databases)
 This API allows to represent a SQL database as RDF Graph, and, sequentially, as OWL2 ontology.

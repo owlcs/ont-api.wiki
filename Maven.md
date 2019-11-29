@@ -26,7 +26,7 @@ or
          <version>1.4.3-SNAPSHOT</version>
     </dependency>
     
-The last snippet is for ongoing snapshot version (from the repository: [sonatype/snapshots](https://oss.sonatype.org/content/repositories/snapshots/ru/owlcs/ontapi/)). 
+The last snippet is for ongoing snapshot version (from the repository: [sonatype/snapshots](https://oss.sonatype.org/content/repositories/snapshots/com/github/owlcs/ontapi/)). 
 Also, the builds are available through https://jitpack.io/ repo.
 
 
@@ -52,8 +52,8 @@ Also, the builds are available through https://jitpack.io/ repo.
 * _1.4.1_
     * Dependencies: jena-arq 3.12.0, owlapi-api 5.1.11
     * fix [#71](https://github.com/owlcs/ont-api/issues/71) - the major optimization regression that affects working with concurrent manager/ontology. 
-    If you still want _1.4.0_ release, either do not use a [concurrent manager](https://github.com/owlcs/ont-api/blob/1.4.0/src/main/java/ru/owlcs/ontapi/OntManagers.java#L109), 
-    or, as a workaround, disable [nodes cache](https://github.com/owlcs/ont-api/blob/1.4.0/src/main/java/ru/owlcs/ontapi/config/CacheControl.java#L36) for it (e.g. `manager.getOntologyConfigurator().setLoadNodesCacheSize(-1)`). 
+    If you still want _1.4.0_ release, either do not use a [concurrent manager](https://github.com/owlcs/ont-api/blob/1.4.0/src/main/java/com/github/owlcs/ontapi/OntManagers.java#L109), 
+    or, as a workaround, disable [nodes cache](https://github.com/owlcs/ont-api/blob/1.4.0/src/main/java/com/github/owlcs/ontapi/config/CacheControl.java#L36) for it (e.g. `manager.getOntologyConfigurator().setLoadNodesCacheSize(-1)`). 
     * other minor bugfixing and features: [#73](https://github.com/owlcs/ont-api/issues/73) - do not require `owl:NamedIndividuals`; [#74](https://github.com/owlcs/ont-api/issues/74) - fix `OntologyManager#copyOntology(..)`; [#75](https://github.com/owlcs/ont-api/issues/75) - add ignore imports load config parameter; [#77](https://github.com/owlcs/ont-api/issues/77) - changes in `OntologyFactory` interface
     
 * _1.4.0_

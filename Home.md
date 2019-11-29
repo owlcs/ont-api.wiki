@@ -31,7 +31,7 @@ for example, you can just copy an ontology from the ONT-API manager to the OWL-A
 ONT-API **IS** OWL-API, and can be used in all places where OWL-API is used. 
 If you don't understand this, you're, probably, don't need ONT-API at all.
 
-The only factory to access the system is [com.github.owlcs.ontapi.OntManagers](https://github.com/owlcs/ont-api/blob/master/src/main/java/ru/owlcs/ontapi/OntManagers.java). 
+The only factory to access the system is [com.github.owlcs.ontapi.OntManagers](https://github.com/owlcs/ont-api/blob/master/src/main/java/com/github/owlcs/ontapi/OntManagers.java). 
 The native OWL-API factory [org.semanticweb.owlapi.apibinding.OWLManager](https://github.com/owlcs/owlapi/blob/version5/apibinding/src/main/java/org/semanticweb/owlapi/apibinding/OWLManager.java) (located in OWL-API-apibinding module) cannot provide ONT-API.
 ONT-API does not support injections (`javax.inject.Inject`), 
 and, therefore, `org.semanticweb.owlapi.apibinding.OWLManager` cannot return our Jena-based implementation, 
@@ -48,7 +48,7 @@ By default, when loading and saving ontology, the Jena mechanisms have more prio
 For additional details see **[formats](Formats)** page. 
 
 ## Project structure
-The main class and point to access the system is [com.github.owlcs.ontapi.OntManagers](https://github.com/owlcs/ont-api/blob/master/src/main/java/ru/owlcs/ontapi/OntManagers.java).
+The main class and point to access the system is [com.github.owlcs.ontapi.OntManagers](https://github.com/owlcs/ont-api/blob/master/src/main/java/com/github/owlcs/ontapi/OntManagers.java).
 A brief info with descriptions of packages and project parts is available on the **[structure](Project)** page.
 
 ## Related projects

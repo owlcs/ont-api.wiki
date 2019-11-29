@@ -69,7 +69,7 @@ Read/write operations are faster when using ONT-API,
 because the underlying Jena RIOT works faster (and, please note, it is significantly better - at least for TTL) then OWL-API parsers do.
 This is due to the nature of these APIs: the original OWL-API (including default implementation and parsers/storers) is OWL centric, while Jena is RDF centric. 
 Since all data is actually RDF, and OWL is just sub-language on the top of RDF, 
-it is not surprising that Jena TTL works better. More about this see in the description of the method [com.github.owlcs.ontapi.config.LoadSettings#isUseOWLParsersToLoad()](https://github.com/owlcs/ont-api/blob/master/src/main/java/ru/owlcs/ontapi/config/LoadSettings.java#L123)
+it is not surprising that Jena TTL works better. More about this see in the description of the method [com.github.owlcs.ontapi.config.LoadSettings#isUseOWLParsersToLoad()](https://github.com/owlcs/ont-api/blob/master/src/main/java/com/github/owlcs/ontapi/config/LoadSettings.java#L123)
 
 - The LLS benchmark statistic above is taken both with enabled (default) and disabled graph-transformations, 
 while the ontologies used do not require any tuning, since they are already good OWL2 ontologies.  
@@ -83,7 +83,7 @@ while ONT-API uses the standard Array to provide fast iterations, not taking car
   
 - How to deal with big ontologies? By default, the original OWL-API impl uses much less memory than ONT-API. 
 But you can put your Graph inside Apache Jena [TBD](https://jena.apache.org/documentation/tdb/) or [TBD2](https://jena.apache.org/documentation/tdb2/).
-Also you can disable whole cache or just part of it, for more details about this see the [com.github.owlcs.ontapi.config.CacheSettings](https://github.com/owlcs/ont-api/blob/master/src/main/java/ru/owlcs/ontapi/config/CacheSettings.java) class.
+Also you can disable whole cache or just part of it, for more details about this see the [com.github.owlcs.ontapi.config.CacheSettings](https://github.com/owlcs/ont-api/blob/master/src/main/java/com/github/owlcs/ontapi/config/CacheSettings.java) class.
 
 - The good LLS and LA statistics demonstrate that the RDF-centric approach is not only more convenient, flexible and extendable. 
  It may also be fast. To make all the rest operations faster - is a main leitmotif of work on the subsequent releases.   

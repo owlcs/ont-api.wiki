@@ -34,5 +34,5 @@ Some of the OWL-API formats do not work as expected, e.g. KRSS2, DL and OBO do n
 KRSS was excluded deliberately to match OWL-API state. 
 
 ### See also
-* [com.github.owlcs.ontapi.OntFormat](https://github.com/owlcs/ont-api/blob/master/src/main/java/ru/owlcs/ontapi/OntFormat.java) - API class.
+* [com.github.owlcs.ontapi.OntFormat](https://github.com/owlcs/ont-api/blob/master/src/main/java/com/github/owlcs/ontapi/OntFormat.java) - API class.
 * https://github.com/sszuev/ont-converter - a simple command-line utility to convert any rdf graph to OWL2-DL ontology (experimental).
