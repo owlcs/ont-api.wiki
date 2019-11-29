@@ -1,0 +1,3009 @@
+# JMH version: 1.21
+# VM version: JDK 1.8.0_201, Java HotSpot(TM) 64-Bit Server VM, 25.201-b09
+# VM invoker: C:\Program Files\Java\jre1.8.0_201\bin\java.exe
+# VM options: <none>
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: ru.avc.ListAxiomsBenchmark.listAxioms
+# Parameters: (data = PIZZA_ONT)
+
+# Run progress: 0,00% complete, ETA 04:10:00
+# Fork: 1 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@35d428cc
+7692680,788 ops/min
+# Warmup Iteration   2: 8080271,628 ops/min
+# Warmup Iteration   3: 8057012,094 ops/min
+# Warmup Iteration   4: 8018123,130 ops/min
+# Warmup Iteration   5: 7981046,253 ops/min
+Iteration   1: 7993700,136 ops/min
+Iteration   2: 7991414,839 ops/min
+Iteration   3: 7971724,362 ops/min
+Iteration   4: 7985738,158 ops/min
+Iteration   5: DO TEAR DOWN
+7985339,239 ops/min
+
+# Run progress: 0,67% complete, ETA 04:13:09
+# Fork: 2 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@35d428cc
+6985428,854 ops/min
+# Warmup Iteration   2: 7307701,541 ops/min
+# Warmup Iteration   3: 7372886,246 ops/min
+# Warmup Iteration   4: 7346876,136 ops/min
+# Warmup Iteration   5: 7316197,897 ops/min
+Iteration   1: 7289152,844 ops/min
+Iteration   2: 7283512,211 ops/min
+Iteration   3: 7288497,896 ops/min
+Iteration   4: 7286676,302 ops/min
+Iteration   5: DO TEAR DOWN
+7272315,049 ops/min
+
+# Run progress: 1,33% complete, ETA 04:10:53
+# Fork: 3 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@35d428cc
+6928780,565 ops/min
+# Warmup Iteration   2: 7223031,811 ops/min
+# Warmup Iteration   3: 7236485,217 ops/min
+# Warmup Iteration   4: 7201851,380 ops/min
+# Warmup Iteration   5: 7185491,918 ops/min
+Iteration   1: 7168246,912 ops/min
+Iteration   2: 7165948,743 ops/min
+Iteration   3: 7174395,399 ops/min
+Iteration   4: 7164583,682 ops/min
+Iteration   5: DO TEAR DOWN
+7150762,120 ops/min
+
+# Run progress: 2,00% complete, ETA 04:09:00
+# Fork: 4 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@35d428cc
+6527405,752 ops/min
+# Warmup Iteration   2: 6854594,229 ops/min
+# Warmup Iteration   3: 6867568,516 ops/min
+# Warmup Iteration   4: 6814342,019 ops/min
+# Warmup Iteration   5: 6803336,063 ops/min
+Iteration   1: 6783850,652 ops/min
+Iteration   2: 6785541,546 ops/min
+Iteration   3: 6771877,217 ops/min
+Iteration   4: 6750953,958 ops/min
+Iteration   5: DO TEAR DOWN
+6773930,385 ops/min
+
+# Run progress: 2,67% complete, ETA 04:07:13
+# Fork: 5 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@35d428cc
+7758434,685 ops/min
+# Warmup Iteration   2: 8209543,961 ops/min
+# Warmup Iteration   3: 8208701,884 ops/min
+# Warmup Iteration   4: 8177791,809 ops/min
+# Warmup Iteration   5: 8148622,683 ops/min
+Iteration   1: 8140449,564 ops/min
+Iteration   2: 8152578,107 ops/min
+Iteration   3: 8142821,431 ops/min
+Iteration   4: 8129704,623 ops/min
+Iteration   5: DO TEAR DOWN
+8124706,193 ops/min
+
+
+Result "ru.avc.ListAxiomsBenchmark.listAxioms":
+  7469136,863 ±(99.9%) 393675,314 ops/min [Average]
+  (min, avg, max) = (6750953,958, 7469136,863, 8152578,107), stdev = 525545,280
+  CI (99.9%): [7075461,549, 7862812,176] (assumes normal distribution)
+
+
+# JMH version: 1.21
+# VM version: JDK 1.8.0_201, Java HotSpot(TM) 64-Bit Server VM, 25.201-b09
+# VM invoker: C:\Program Files\Java\jre1.8.0_201\bin\java.exe
+# VM options: <none>
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: ru.avc.ListAxiomsBenchmark.listAxioms
+# Parameters: (data = FAMILY_ONT)
+
+# Run progress: 3,33% complete, ETA 04:05:29
+# Fork: 1 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@35d428cc
+2660278,761 ops/min
+# Warmup Iteration   2: 2861094,028 ops/min
+# Warmup Iteration   3: 2862937,667 ops/min
+# Warmup Iteration   4: 2861772,890 ops/min
+# Warmup Iteration   5: 2853748,351 ops/min
+Iteration   1: 2842695,346 ops/min
+Iteration   2: 2844899,426 ops/min
+Iteration   3: 2839398,490 ops/min
+Iteration   4: 2843390,955 ops/min
+Iteration   5: DO TEAR DOWN
+2841010,233 ops/min
+
+# Run progress: 4,00% complete, ETA 04:03:48
+# Fork: 2 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@35d428cc
+2662803,601 ops/min
+# Warmup Iteration   2: 2782787,066 ops/min
+# Warmup Iteration   3: 2780065,960 ops/min
+# Warmup Iteration   4: 2781546,638 ops/min
+# Warmup Iteration   5: 2771743,038 ops/min
+Iteration   1: 2772515,701 ops/min
+Iteration   2: 2770557,902 ops/min
+Iteration   3: 2769094,938 ops/min
+Iteration   4: 2765388,788 ops/min
+Iteration   5: DO TEAR DOWN
+2767216,830 ops/min
+
+# Run progress: 4,67% complete, ETA 04:02:06
+# Fork: 3 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@35d428cc
+3112540,223 ops/min
+# Warmup Iteration   2: 3281573,572 ops/min
+# Warmup Iteration   3: 3294971,911 ops/min
+# Warmup Iteration   4: 3290514,307 ops/min
+# Warmup Iteration   5: 3276155,865 ops/min
+Iteration   1: 3257939,094 ops/min
+Iteration   2: 3248740,425 ops/min
+Iteration   3: 3249368,708 ops/min
+Iteration   4: 3259395,021 ops/min
+Iteration   5: DO TEAR DOWN
+3255391,415 ops/min
+
+# Run progress: 5,33% complete, ETA 04:00:25
+# Fork: 4 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@35d428cc
+2736454,290 ops/min
+# Warmup Iteration   2: 2895005,153 ops/min
+# Warmup Iteration   3: 2899125,476 ops/min
+# Warmup Iteration   4: 2896446,163 ops/min
+# Warmup Iteration   5: 2885689,842 ops/min
+Iteration   1: 2878207,088 ops/min
+Iteration   2: 2882127,652 ops/min
+Iteration   3: 2878825,891 ops/min
+Iteration   4: 2874655,563 ops/min
+Iteration   5: DO TEAR DOWN
+2885188,549 ops/min
+
+# Run progress: 6,00% complete, ETA 03:58:43
+# Fork: 5 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@35d428cc
+2703071,061 ops/min
+# Warmup Iteration   2: 2930108,359 ops/min
+# Warmup Iteration   3: 2941341,179 ops/min
+# Warmup Iteration   4: 2942646,304 ops/min
+# Warmup Iteration   5: 2931324,271 ops/min
+Iteration   1: 2923929,588 ops/min
+Iteration   2: 2919737,437 ops/min
+Iteration   3: 2910894,567 ops/min
+Iteration   4: 2913697,776 ops/min
+Iteration   5: DO TEAR DOWN
+2910612,561 ops/min
+
+
+Result "ru.avc.ListAxiomsBenchmark.listAxioms":
+  2932195,198 ±(99.9%) 128605,130 ops/min [Average]
+  (min, avg, max) = (2765388,788, 2932195,198, 3259395,021), stdev = 171684,170
+  CI (99.9%): [2803590,067, 3060800,328] (assumes normal distribution)
+
+
+# JMH version: 1.21
+# VM version: JDK 1.8.0_201, Java HotSpot(TM) 64-Bit Server VM, 25.201-b09
+# VM invoker: C:\Program Files\Java\jre1.8.0_201\bin\java.exe
+# VM options: <none>
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: ru.avc.ListAxiomsBenchmark.listAxioms
+# Parameters: (data = GALEN_ONT)
+
+# Run progress: 6,67% complete, ETA 03:57:02
+# Fork: 1 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@36dd0e82
+19740,717 ops/min
+# Warmup Iteration   2: 28860,971 ops/min
+# Warmup Iteration   3: 28995,591 ops/min
+# Warmup Iteration   4: 28977,065 ops/min
+# Warmup Iteration   5: 28900,698 ops/min
+Iteration   1: 28879,225 ops/min
+Iteration   2: 28999,947 ops/min
+Iteration   3: 28901,816 ops/min
+Iteration   4: 30947,222 ops/min
+Iteration   5: DO TEAR DOWN
+34170,224 ops/min
+
+# Run progress: 7,33% complete, ETA 03:55:57
+# Fork: 2 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@36dd0e82
+17861,048 ops/min
+# Warmup Iteration   2: 31808,450 ops/min
+# Warmup Iteration   3: 31842,523 ops/min
+# Warmup Iteration   4: 31851,598 ops/min
+# Warmup Iteration   5: 31869,639 ops/min
+Iteration   1: 31904,542 ops/min
+Iteration   2: 31762,633 ops/min
+Iteration   3: 31913,053 ops/min
+Iteration   4: 31862,288 ops/min
+Iteration   5: DO TEAR DOWN
+31770,897 ops/min
+
+# Run progress: 8,00% complete, ETA 03:54:45
+# Fork: 3 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@36dd0e82
+18832,441 ops/min
+# Warmup Iteration   2: 26970,639 ops/min
+# Warmup Iteration   3: 27048,953 ops/min
+# Warmup Iteration   4: 27088,880 ops/min
+# Warmup Iteration   5: 27007,639 ops/min
+Iteration   1: 30781,300 ops/min
+Iteration   2: 33231,643 ops/min
+Iteration   3: 33210,449 ops/min
+Iteration   4: 33204,843 ops/min
+Iteration   5: DO TEAR DOWN
+33098,869 ops/min
+
+# Run progress: 8,67% complete, ETA 03:53:29
+# Fork: 4 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@36dd0e82
+22722,632 ops/min
+# Warmup Iteration   2: 33708,423 ops/min
+# Warmup Iteration   3: 33881,185 ops/min
+# Warmup Iteration   4: 33778,685 ops/min
+# Warmup Iteration   5: 33900,218 ops/min
+Iteration   1: 33951,890 ops/min
+Iteration   2: 33962,740 ops/min
+Iteration   3: 33678,385 ops/min
+Iteration   4: 33766,304 ops/min
+Iteration   5: DO TEAR DOWN
+33941,193 ops/min
+
+# Run progress: 9,33% complete, ETA 03:52:09
+# Fork: 5 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@36dd0e82
+22340,270 ops/min
+# Warmup Iteration   2: 32472,961 ops/min
+# Warmup Iteration   3: 32562,647 ops/min
+# Warmup Iteration   4: 32600,526 ops/min
+# Warmup Iteration   5: 32470,671 ops/min
+Iteration   1: 32578,630 ops/min
+Iteration   2: 32507,878 ops/min
+Iteration   3: 32592,371 ops/min
+Iteration   4: 32472,241 ops/min
+Iteration   5: DO TEAR DOWN
+32491,938 ops/min
+
+
+Result "ru.avc.ListAxiomsBenchmark.listAxioms":
+  32263,301 ±(99.9%) 1169,203 ops/min [Average]
+  (min, avg, max) = (28879,225, 32263,301, 34170,224), stdev = 1560,852
+  CI (99.9%): [31094,098, 33432,504] (assumes normal distribution)
+
+
+# JMH version: 1.21
+# VM version: JDK 1.8.0_201, Java HotSpot(TM) 64-Bit Server VM, 25.201-b09
+# VM invoker: C:\Program Files\Java\jre1.8.0_201\bin\java.exe
+# VM options: <none>
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: ru.avc.ListAxiomsBenchmark.listAxioms
+# Parameters: (data = PS_ONT)
+
+# Run progress: 10,00% complete, ETA 03:50:46
+# Fork: 1 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@6ffd261a
+170013,870 ops/min
+# Warmup Iteration   2: 188831,131 ops/min
+# Warmup Iteration   3: 204383,787 ops/min
+# Warmup Iteration   4: 199272,741 ops/min
+# Warmup Iteration   5: 198430,073 ops/min
+Iteration   1: 197856,776 ops/min
+Iteration   2: 199016,428 ops/min
+Iteration   3: 198799,536 ops/min
+Iteration   4: 197888,238 ops/min
+Iteration   5: DO TEAR DOWN
+198140,540 ops/min
+
+# Run progress: 10,67% complete, ETA 03:48:59
+# Fork: 2 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@6ffd261a
+172907,359 ops/min
+# Warmup Iteration   2: 190500,713 ops/min
+# Warmup Iteration   3: 188763,914 ops/min
+# Warmup Iteration   4: 187666,194 ops/min
+# Warmup Iteration   5: 187532,273 ops/min
+Iteration   1: 185631,872 ops/min
+Iteration   2: 187088,802 ops/min
+Iteration   3: 187121,099 ops/min
+Iteration   4: 187442,227 ops/min
+Iteration   5: DO TEAR DOWN
+186484,386 ops/min
+
+# Run progress: 11,33% complete, ETA 03:47:13
+# Fork: 3 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@6ffd261a
+179896,104 ops/min
+# Warmup Iteration   2: 192285,107 ops/min
+# Warmup Iteration   3: 201564,992 ops/min
+# Warmup Iteration   4: 201055,351 ops/min
+# Warmup Iteration   5: 200048,748 ops/min
+Iteration   1: 199106,944 ops/min
+Iteration   2: 199414,010 ops/min
+Iteration   3: 199901,828 ops/min
+Iteration   4: 200753,101 ops/min
+Iteration   5: DO TEAR DOWN
+200205,528 ops/min
+
+# Run progress: 12,00% complete, ETA 03:45:27
+# Fork: 4 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@6ffd261a
+179196,816 ops/min
+# Warmup Iteration   2: 200769,673 ops/min
+# Warmup Iteration   3: 206699,199 ops/min
+# Warmup Iteration   4: 203608,332 ops/min
+# Warmup Iteration   5: 202258,049 ops/min
+Iteration   1: 203235,848 ops/min
+Iteration   2: 201107,591 ops/min
+Iteration   3: 203332,883 ops/min
+Iteration   4: 203378,900 ops/min
+Iteration   5: DO TEAR DOWN
+202130,182 ops/min
+
+# Run progress: 12,67% complete, ETA 03:43:42
+# Fork: 5 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@6ffd261a
+163364,902 ops/min
+# Warmup Iteration   2: 179280,591 ops/min
+# Warmup Iteration   3: 178383,098 ops/min
+# Warmup Iteration   4: 179296,506 ops/min
+# Warmup Iteration   5: 179404,567 ops/min
+Iteration   1: 179749,792 ops/min
+Iteration   2: 179343,749 ops/min
+Iteration   3: 179821,179 ops/min
+Iteration   4: 179842,465 ops/min
+Iteration   5: DO TEAR DOWN
+179637,041 ops/min
+
+
+Result "ru.avc.ListAxiomsBenchmark.listAxioms":
+  193457,238 ±(99.9%) 6716,591 ops/min [Average]
+  (min, avg, max) = (179343,749, 193457,238, 203378,900), stdev = 8966,457
+  CI (99.9%): [186740,647, 200173,829] (assumes normal distribution)
+
+
+# JMH version: 1.21
+# VM version: JDK 1.8.0_201, Java HotSpot(TM) 64-Bit Server VM, 25.201-b09
+# VM invoker: C:\Program Files\Java\jre1.8.0_201\bin\java.exe
+# VM options: <none>
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: ru.avc.ListAxiomsBenchmark.listAxioms
+# Parameters: (data = HP_ONT)
+
+# Run progress: 13,33% complete, ETA 03:41:57
+# Fork: 1 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@4e4ee612
+13591,013 ops/min
+# Warmup Iteration   2: 21564,565 ops/min
+# Warmup Iteration   3: 21633,973 ops/min
+# Warmup Iteration   4: 21610,665 ops/min
+# Warmup Iteration   5: 21697,924 ops/min
+Iteration   1: 21700,644 ops/min
+Iteration   2: 21675,874 ops/min
+Iteration   3: 21645,140 ops/min
+Iteration   4: 21651,639 ops/min
+Iteration   5: DO TEAR DOWN
+21665,744 ops/min
+
+# Run progress: 14,00% complete, ETA 03:40:28
+# Fork: 2 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@4e4ee612
+11195,724 ops/min
+# Warmup Iteration   2: 18364,639 ops/min
+# Warmup Iteration   3: 18343,382 ops/min
+# Warmup Iteration   4: 18406,224 ops/min
+# Warmup Iteration   5: 18355,032 ops/min
+Iteration   1: 18369,442 ops/min
+Iteration   2: 19645,876 ops/min
+Iteration   3: 22394,399 ops/min
+Iteration   4: 22522,220 ops/min
+Iteration   5: DO TEAR DOWN
+22292,585 ops/min
+
+# Run progress: 14,67% complete, ETA 03:38:57
+# Fork: 3 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@4e4ee612
+10777,768 ops/min
+# Warmup Iteration   2: 18674,178 ops/min
+# Warmup Iteration   3: 22418,069 ops/min
+# Warmup Iteration   4: 22394,761 ops/min
+# Warmup Iteration   5: 22430,372 ops/min
+Iteration   1: 22364,144 ops/min
+Iteration   2: 22454,100 ops/min
+Iteration   3: 22495,582 ops/min
+Iteration   4: 22245,785 ops/min
+Iteration   5: DO TEAR DOWN
+22518,593 ops/min
+
+# Run progress: 15,33% complete, ETA 03:37:25
+# Fork: 4 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@4e4ee612
+12382,203 ops/min
+# Warmup Iteration   2: 20026,146 ops/min
+# Warmup Iteration   3: 20139,628 ops/min
+# Warmup Iteration   4: 20172,513 ops/min
+# Warmup Iteration   5: 20169,118 ops/min
+Iteration   1: 20105,969 ops/min
+Iteration   2: 20090,858 ops/min
+Iteration   3: 20056,686 ops/min
+Iteration   4: 20189,894 ops/min
+Iteration   5: DO TEAR DOWN
+20158,351 ops/min
+
+# Run progress: 16,00% complete, ETA 03:35:52
+# Fork: 5 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@4e4ee612
+12479,941 ops/min
+# Warmup Iteration   2: 20261,481 ops/min
+# Warmup Iteration   3: 20371,284 ops/min
+# Warmup Iteration   4: 20388,767 ops/min
+# Warmup Iteration   5: 20451,803 ops/min
+Iteration   1: 20482,946 ops/min
+Iteration   2: 20400,628 ops/min
+Iteration   3: 20467,648 ops/min
+Iteration   4: 20371,796 ops/min
+Iteration   5: DO TEAR DOWN
+20490,958 ops/min
+
+
+Result "ru.avc.ListAxiomsBenchmark.listAxioms":
+  21138,300 ±(99.9%) 864,335 ops/min [Average]
+  (min, avg, max) = (18369,442, 21138,300, 22522,220), stdev = 1153,863
+  CI (99.9%): [20273,965, 22002,635] (assumes normal distribution)
+
+
+# JMH version: 1.21
+# VM version: JDK 1.8.0_201, Java HotSpot(TM) 64-Bit Server VM, 25.201-b09
+# VM invoker: C:\Program Files\Java\jre1.8.0_201\bin\java.exe
+# VM options: <none>
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: ru.avc.ListAxiomsBenchmark.listAxioms
+# Parameters: (data = TTO_ONT)
+
+# Run progress: 16,67% complete, ETA 03:34:18
+# Fork: 1 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@307a4804
+2437,147 ops/min
+# Warmup Iteration   2: 9147,584 ops/min
+# Warmup Iteration   3: 9178,829 ops/min
+# Warmup Iteration   4: 9131,154 ops/min
+# Warmup Iteration   5: 9164,609 ops/min
+Iteration   1: 9127,664 ops/min
+Iteration   2: 9172,355 ops/min
+Iteration   3: 9179,396 ops/min
+Iteration   4: 9173,591 ops/min
+Iteration   5: DO TEAR DOWN
+9188,926 ops/min
+
+# Run progress: 17,33% complete, ETA 03:32:49
+# Fork: 2 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@307a4804
+3003,877 ops/min
+# Warmup Iteration   2: 8432,571 ops/min
+# Warmup Iteration   3: 8382,578 ops/min
+# Warmup Iteration   4: 8398,672 ops/min
+# Warmup Iteration   5: 8385,206 ops/min
+Iteration   1: 8407,144 ops/min
+Iteration   2: 8419,443 ops/min
+Iteration   3: 8438,760 ops/min
+Iteration   4: 8444,783 ops/min
+Iteration   5: DO TEAR DOWN
+8435,201 ops/min
+
+# Run progress: 18,00% complete, ETA 03:31:17
+# Fork: 3 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@307a4804
+2487,244 ops/min
+# Warmup Iteration   2: 7242,094 ops/min
+# Warmup Iteration   3: 7227,223 ops/min
+# Warmup Iteration   4: 7236,230 ops/min
+# Warmup Iteration   5: 7629,124 ops/min
+Iteration   1: 8540,011 ops/min
+Iteration   2: 8530,995 ops/min
+Iteration   3: 8502,791 ops/min
+Iteration   4: 8488,860 ops/min
+Iteration   5: DO TEAR DOWN
+8529,323 ops/min
+
+# Run progress: 18,67% complete, ETA 03:29:43
+# Fork: 4 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@307a4804
+2253,408 ops/min
+# Warmup Iteration   2: 9168,180 ops/min
+# Warmup Iteration   3: 9169,588 ops/min
+# Warmup Iteration   4: 9159,456 ops/min
+# Warmup Iteration   5: 9177,462 ops/min
+Iteration   1: 9092,223 ops/min
+Iteration   2: 9147,617 ops/min
+Iteration   3: 9143,372 ops/min
+Iteration   4: 9177,608 ops/min
+Iteration   5: DO TEAR DOWN
+9164,718 ops/min
+
+# Run progress: 19,33% complete, ETA 03:28:09
+# Fork: 5 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@307a4804
+2674,111 ops/min
+# Warmup Iteration   2: 8330,038 ops/min
+# Warmup Iteration   3: 8303,041 ops/min
+# Warmup Iteration   4: 8324,927 ops/min
+# Warmup Iteration   5: 8337,170 ops/min
+Iteration   1: 8309,165 ops/min
+Iteration   2: 8299,738 ops/min
+Iteration   3: 8335,756 ops/min
+Iteration   4: 8315,770 ops/min
+Iteration   5: DO TEAR DOWN
+8335,570 ops/min
+
+
+Result "ru.avc.ListAxiomsBenchmark.listAxioms":
+  8716,031 ±(99.9%) 279,796 ops/min [Average]
+  (min, avg, max) = (8299,738, 8716,031, 9188,926), stdev = 373,520
+  CI (99.9%): [8436,235, 8995,828] (assumes normal distribution)
+
+
+# JMH version: 1.21
+# VM version: JDK 1.8.0_201, Java HotSpot(TM) 64-Bit Server VM, 25.201-b09
+# VM invoker: C:\Program Files\Java\jre1.8.0_201\bin\java.exe
+# VM options: <none>
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: ru.avc.ListAxiomsBenchmark.listAxioms
+# Parameters: (data = PIZZA_OWL)
+
+# Run progress: 20,00% complete, ETA 03:26:34
+# Fork: 1 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@2bbef2c8
+6772472,921 ops/min
+# Warmup Iteration   2: 6840667,232 ops/min
+# Warmup Iteration   3: 6871416,823 ops/min
+# Warmup Iteration   4: 6842790,007 ops/min
+# Warmup Iteration   5: 6819937,480 ops/min
+Iteration   1: 6805304,287 ops/min
+Iteration   2: 6798929,300 ops/min
+Iteration   3: 6791847,926 ops/min
+Iteration   4: 6788965,141 ops/min
+Iteration   5: DO TEAR DOWN
+6780564,400 ops/min
+
+# Run progress: 20,67% complete, ETA 03:24:44
+# Fork: 2 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@2bbef2c8
+6494009,230 ops/min
+# Warmup Iteration   2: 6593073,041 ops/min
+# Warmup Iteration   3: 6593801,316 ops/min
+# Warmup Iteration   4: 6578762,388 ops/min
+# Warmup Iteration   5: 6562045,100 ops/min
+Iteration   1: 6560894,597 ops/min
+Iteration   2: 6552145,185 ops/min
+Iteration   3: 6547645,398 ops/min
+Iteration   4: 6544805,312 ops/min
+Iteration   5: DO TEAR DOWN
+6543500,647 ops/min
+
+# Run progress: 21,33% complete, ETA 03:22:54
+# Fork: 3 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@2bbef2c8
+6830668,912 ops/min
+# Warmup Iteration   2: 6923419,896 ops/min
+# Warmup Iteration   3: 6918138,206 ops/min
+# Warmup Iteration   4: 6894431,980 ops/min
+# Warmup Iteration   5: 6881220,015 ops/min
+Iteration   1: 6859153,891 ops/min
+Iteration   2: 6871080,949 ops/min
+Iteration   3: 6840016,383 ops/min
+Iteration   4: 6849246,490 ops/min
+Iteration   5: DO TEAR DOWN
+6841306,773 ops/min
+
+# Run progress: 22,00% complete, ETA 03:21:05
+# Fork: 4 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@2bbef2c8
+6627365,764 ops/min
+# Warmup Iteration   2: 6712482,709 ops/min
+# Warmup Iteration   3: 6729247,199 ops/min
+# Warmup Iteration   4: 6705800,134 ops/min
+# Warmup Iteration   5: 6693569,070 ops/min
+Iteration   1: 6676175,198 ops/min
+Iteration   2: 6670803,963 ops/min
+Iteration   3: 6674180,437 ops/min
+Iteration   4: 6664897,336 ops/min
+Iteration   5: DO TEAR DOWN
+6676510,651 ops/min
+
+# Run progress: 22,67% complete, ETA 03:19:16
+# Fork: 5 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@2bbef2c8
+6340997,955 ops/min
+# Warmup Iteration   2: 6460888,605 ops/min
+# Warmup Iteration   3: 6458285,352 ops/min
+# Warmup Iteration   4: 6440839,234 ops/min
+# Warmup Iteration   5: 6410047,845 ops/min
+Iteration   1: 6418020,144 ops/min
+Iteration   2: 6397349,493 ops/min
+Iteration   3: 6405271,817 ops/min
+Iteration   4: 6401600,238 ops/min
+Iteration   5: DO TEAR DOWN
+6390840,285 ops/min
+
+
+Result "ru.avc.ListAxiomsBenchmark.listAxioms":
+  6654042,250 ±(99.9%) 124861,737 ops/min [Average]
+  (min, avg, max) = (6390840,285, 6654042,250, 6871080,949), stdev = 166686,846
+  CI (99.9%): [6529180,513, 6778903,986] (assumes normal distribution)
+
+
+# JMH version: 1.21
+# VM version: JDK 1.8.0_201, Java HotSpot(TM) 64-Bit Server VM, 25.201-b09
+# VM invoker: C:\Program Files\Java\jre1.8.0_201\bin\java.exe
+# VM options: <none>
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: ru.avc.ListAxiomsBenchmark.listAxioms
+# Parameters: (data = FAMILY_OWL)
+
+# Run progress: 23,33% complete, ETA 03:17:27
+# Fork: 1 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@7343d6a
+2435933,211 ops/min
+# Warmup Iteration   2: 2472994,046 ops/min
+# Warmup Iteration   3: 2466786,396 ops/min
+# Warmup Iteration   4: 2461141,916 ops/min
+# Warmup Iteration   5: 2456795,057 ops/min
+Iteration   1: 2446836,554 ops/min
+Iteration   2: 2451036,738 ops/min
+Iteration   3: 2444019,846 ops/min
+Iteration   4: 2441608,537 ops/min
+Iteration   5: DO TEAR DOWN
+2446503,360 ops/min
+
+# Run progress: 24,00% complete, ETA 03:15:40
+# Fork: 2 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@7343d6a
+2380731,881 ops/min
+# Warmup Iteration   2: 2424501,715 ops/min
+# Warmup Iteration   3: 2426673,560 ops/min
+# Warmup Iteration   4: 2408656,171 ops/min
+# Warmup Iteration   5: 2403551,287 ops/min
+Iteration   1: 2399911,284 ops/min
+Iteration   2: 2397075,142 ops/min
+Iteration   3: 2396781,811 ops/min
+Iteration   4: 2396542,169 ops/min
+Iteration   5: DO TEAR DOWN
+2391671,611 ops/min
+
+# Run progress: 24,67% complete, ETA 03:13:52
+# Fork: 3 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@3eae4e4d
+2238398,373 ops/min
+# Warmup Iteration   2: 2283844,782 ops/min
+# Warmup Iteration   3: 2278171,950 ops/min
+# Warmup Iteration   4: 2276185,681 ops/min
+# Warmup Iteration   5: 2267094,926 ops/min
+Iteration   1: 2261780,172 ops/min
+Iteration   2: 2258643,163 ops/min
+Iteration   3: 2258121,376 ops/min
+Iteration   4: 2258849,551 ops/min
+Iteration   5: DO TEAR DOWN
+2253985,268 ops/min
+
+# Run progress: 25,33% complete, ETA 03:12:05
+# Fork: 4 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@7343d6a
+2440256,832 ops/min
+# Warmup Iteration   2: 2477887,517 ops/min
+# Warmup Iteration   3: 2478904,470 ops/min
+# Warmup Iteration   4: 2462478,512 ops/min
+# Warmup Iteration   5: 2461077,428 ops/min
+Iteration   1: 2452744,678 ops/min
+Iteration   2: 2447664,867 ops/min
+Iteration   3: 2446197,716 ops/min
+Iteration   4: 2448154,300 ops/min
+Iteration   5: DO TEAR DOWN
+2444897,310 ops/min
+
+# Run progress: 26,00% complete, ETA 03:10:19
+# Fork: 5 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@f8ca575
+2356888,302 ops/min
+# Warmup Iteration   2: 2392048,749 ops/min
+# Warmup Iteration   3: 2398013,435 ops/min
+# Warmup Iteration   4: 2387766,061 ops/min
+# Warmup Iteration   5: 2385137,117 ops/min
+Iteration   1: 2380073,948 ops/min
+Iteration   2: 2373149,519 ops/min
+Iteration   3: 2368318,747 ops/min
+Iteration   4: 2376797,511 ops/min
+Iteration   5: DO TEAR DOWN
+2369577,845 ops/min
+
+
+Result "ru.avc.ListAxiomsBenchmark.listAxioms":
+  2384437,721 ±(99.9%) 53021,697 ops/min [Average]
+  (min, avg, max) = (2253985,268, 2384437,721, 2452744,678), stdev = 70782,449
+  CI (99.9%): [2331416,024, 2437459,418] (assumes normal distribution)
+
+
+# JMH version: 1.21
+# VM version: JDK 1.8.0_201, Java HotSpot(TM) 64-Bit Server VM, 25.201-b09
+# VM invoker: C:\Program Files\Java\jre1.8.0_201\bin\java.exe
+# VM options: <none>
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: ru.avc.ListAxiomsBenchmark.listAxioms
+# Parameters: (data = GALEN_OWL)
+
+# Run progress: 26,67% complete, ETA 03:08:32
+# Fork: 1 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@7a3f07b9
+22906,720 ops/min
+# Warmup Iteration   2: 23754,588 ops/min
+# Warmup Iteration   3: 23658,683 ops/min
+# Warmup Iteration   4: 23795,865 ops/min
+# Warmup Iteration   5: 23860,604 ops/min
+Iteration   1: 23814,067 ops/min
+Iteration   2: 23829,989 ops/min
+Iteration   3: 23806,461 ops/min
+Iteration   4: 23865,800 ops/min
+Iteration   5: DO TEAR DOWN
+23867,121 ops/min
+
+# Run progress: 27,33% complete, ETA 03:06:54
+# Fork: 2 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@7a3f07b9
+22409,014 ops/min
+# Warmup Iteration   2: 23191,325 ops/min
+# Warmup Iteration   3: 23193,721 ops/min
+# Warmup Iteration   4: 23240,865 ops/min
+# Warmup Iteration   5: 23151,263 ops/min
+Iteration   1: 23194,327 ops/min
+Iteration   2: 23228,450 ops/min
+Iteration   3: 23259,684 ops/min
+Iteration   4: 23201,738 ops/min
+Iteration   5: DO TEAR DOWN
+23109,395 ops/min
+
+# Run progress: 28,00% complete, ETA 03:05:17
+# Fork: 3 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@7a3f07b9
+22029,229 ops/min
+# Warmup Iteration   2: 22902,410 ops/min
+# Warmup Iteration   3: 22950,946 ops/min
+# Warmup Iteration   4: 23027,391 ops/min
+# Warmup Iteration   5: 22978,435 ops/min
+Iteration   1: 22945,374 ops/min
+Iteration   2: 22911,605 ops/min
+Iteration   3: 22964,546 ops/min
+Iteration   4: 22868,021 ops/min
+Iteration   5: DO TEAR DOWN
+22985,714 ops/min
+
+# Run progress: 28,67% complete, ETA 03:03:39
+# Fork: 4 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@7a3f07b9
+23560,630 ops/min
+# Warmup Iteration   2: 24366,954 ops/min
+# Warmup Iteration   3: 24378,369 ops/min
+# Warmup Iteration   4: 24395,702 ops/min
+# Warmup Iteration   5: 24379,911 ops/min
+Iteration   1: 24451,711 ops/min
+Iteration   2: 24413,044 ops/min
+Iteration   3: 24416,805 ops/min
+Iteration   4: 24471,357 ops/min
+Iteration   5: DO TEAR DOWN
+24432,453 ops/min
+
+# Run progress: 29,33% complete, ETA 03:02:00
+# Fork: 5 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@7a3f07b9
+21757,646 ops/min
+# Warmup Iteration   2: 22392,831 ops/min
+# Warmup Iteration   3: 22557,723 ops/min
+# Warmup Iteration   4: 22527,753 ops/min
+# Warmup Iteration   5: 22614,892 ops/min
+Iteration   1: 22605,159 ops/min
+Iteration   2: 22549,213 ops/min
+Iteration   3: 22626,102 ops/min
+Iteration   4: 22618,206 ops/min
+Iteration   5: DO TEAR DOWN
+22583,003 ops/min
+
+
+Result "ru.avc.ListAxiomsBenchmark.listAxioms":
+  23400,774 ±(99.9%) 504,230 ops/min [Average]
+  (min, avg, max) = (22549,213, 23400,774, 24471,357), stdev = 673,133
+  CI (99.9%): [22896,544, 23905,004] (assumes normal distribution)
+
+
+# JMH version: 1.21
+# VM version: JDK 1.8.0_201, Java HotSpot(TM) 64-Bit Server VM, 25.201-b09
+# VM invoker: C:\Program Files\Java\jre1.8.0_201\bin\java.exe
+# VM options: <none>
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: ru.avc.ListAxiomsBenchmark.listAxioms
+# Parameters: (data = PS_OWL)
+
+# Run progress: 30,00% complete, ETA 03:00:21
+# Fork: 1 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@720eea0c
+104188,367 ops/min
+# Warmup Iteration   2: 107458,674 ops/min
+# Warmup Iteration   3: 107394,722 ops/min
+# Warmup Iteration   4: 106299,947 ops/min
+# Warmup Iteration   5: 105573,779 ops/min
+Iteration   1: 105353,650 ops/min
+Iteration   2: 104894,081 ops/min
+Iteration   3: 104922,477 ops/min
+Iteration   4: 104604,023 ops/min
+Iteration   5: DO TEAR DOWN
+104688,134 ops/min
+
+# Run progress: 30,67% complete, ETA 02:58:36
+# Fork: 2 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@59df1a52
+103596,065 ops/min
+# Warmup Iteration   2: 107347,919 ops/min
+# Warmup Iteration   3: 107644,309 ops/min
+# Warmup Iteration   4: 106470,148 ops/min
+# Warmup Iteration   5: 105758,066 ops/min
+Iteration   1: 105495,052 ops/min
+Iteration   2: 105562,048 ops/min
+Iteration   3: 105455,078 ops/min
+Iteration   4: 105125,384 ops/min
+Iteration   5: DO TEAR DOWN
+105103,371 ops/min
+
+# Run progress: 31,33% complete, ETA 02:56:51
+# Fork: 3 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@720eea0c
+104656,662 ops/min
+# Warmup Iteration   2: 107254,259 ops/min
+# Warmup Iteration   3: 107410,208 ops/min
+# Warmup Iteration   4: 106422,877 ops/min
+# Warmup Iteration   5: 105910,147 ops/min
+Iteration   1: 105637,672 ops/min
+Iteration   2: 105601,026 ops/min
+Iteration   3: 105726,322 ops/min
+Iteration   4: 105706,267 ops/min
+Iteration   5: DO TEAR DOWN
+105390,787 ops/min
+
+# Run progress: 32,00% complete, ETA 02:55:07
+# Fork: 4 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@720eea0c
+103775,028 ops/min
+# Warmup Iteration   2: 106674,589 ops/min
+# Warmup Iteration   3: 106667,010 ops/min
+# Warmup Iteration   4: 107049,399 ops/min
+# Warmup Iteration   5: 105943,492 ops/min
+Iteration   1: 105339,308 ops/min
+Iteration   2: 105018,945 ops/min
+Iteration   3: 104755,989 ops/min
+Iteration   4: 104658,128 ops/min
+Iteration   5: DO TEAR DOWN
+104490,128 ops/min
+
+# Run progress: 32,67% complete, ETA 02:53:22
+# Fork: 5 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@720eea0c
+104755,672 ops/min
+# Warmup Iteration   2: 107346,349 ops/min
+# Warmup Iteration   3: 107241,999 ops/min
+# Warmup Iteration   4: 106431,761 ops/min
+# Warmup Iteration   5: 105852,545 ops/min
+Iteration   1: 105484,313 ops/min
+Iteration   2: 105028,226 ops/min
+Iteration   3: 105057,569 ops/min
+Iteration   4: 104930,633 ops/min
+Iteration   5: DO TEAR DOWN
+104621,477 ops/min
+
+
+Result "ru.avc.ListAxiomsBenchmark.listAxioms":
+  105146,003 ±(99.9%) 287,831 ops/min [Average]
+  (min, avg, max) = (104490,128, 105146,003, 105726,322), stdev = 384,246
+  CI (99.9%): [104858,173, 105433,834] (assumes normal distribution)
+
+
+# JMH version: 1.21
+# VM version: JDK 1.8.0_201, Java HotSpot(TM) 64-Bit Server VM, 25.201-b09
+# VM invoker: C:\Program Files\Java\jre1.8.0_201\bin\java.exe
+# VM options: <none>
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: ru.avc.ListAxiomsBenchmark.listAxioms
+# Parameters: (data = HP_OWL)
+
+# Run progress: 33,33% complete, ETA 02:51:37
+# Fork: 1 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@28a283ff
+12055,263 ops/min
+# Warmup Iteration   2: 12253,390 ops/min
+# Warmup Iteration   3: 12200,188 ops/min
+# Warmup Iteration   4: 12246,319 ops/min
+# Warmup Iteration   5: 12291,323 ops/min
+Iteration   1: 12271,061 ops/min
+Iteration   2: 12256,301 ops/min
+Iteration   3: 12264,631 ops/min
+Iteration   4: 12246,324 ops/min
+Iteration   5: DO TEAR DOWN
+12328,044 ops/min
+
+# Run progress: 34,00% complete, ETA 02:50:01
+# Fork: 2 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@28a283ff
+11879,224 ops/min
+# Warmup Iteration   2: 12095,811 ops/min
+# Warmup Iteration   3: 12103,280 ops/min
+# Warmup Iteration   4: 12137,677 ops/min
+# Warmup Iteration   5: 12127,478 ops/min
+Iteration   1: 12154,724 ops/min
+Iteration   2: 12150,336 ops/min
+Iteration   3: 12171,058 ops/min
+Iteration   4: 12146,489 ops/min
+Iteration   5: DO TEAR DOWN
+12165,994 ops/min
+
+# Run progress: 34,67% complete, ETA 02:48:24
+# Fork: 3 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@28a283ff
+11125,494 ops/min
+# Warmup Iteration   2: 11312,432 ops/min
+# Warmup Iteration   3: 11314,706 ops/min
+# Warmup Iteration   4: 11372,912 ops/min
+# Warmup Iteration   5: 11361,461 ops/min
+Iteration   1: 11335,366 ops/min
+Iteration   2: 11348,199 ops/min
+Iteration   3: 11349,780 ops/min
+Iteration   4: 11335,913 ops/min
+Iteration   5: DO TEAR DOWN
+11298,849 ops/min
+
+# Run progress: 35,33% complete, ETA 02:46:47
+# Fork: 4 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@28a283ff
+10724,970 ops/min
+# Warmup Iteration   2: 10975,337 ops/min
+# Warmup Iteration   3: 11175,789 ops/min
+# Warmup Iteration   4: 11244,099 ops/min
+# Warmup Iteration   5: 11250,437 ops/min
+Iteration   1: 11173,766 ops/min
+Iteration   2: 11195,568 ops/min
+Iteration   3: 11247,939 ops/min
+Iteration   4: 11221,187 ops/min
+Iteration   5: DO TEAR DOWN
+11245,297 ops/min
+
+# Run progress: 36,00% complete, ETA 02:45:10
+# Fork: 5 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@560877fc
+11487,060 ops/min
+# Warmup Iteration   2: 11657,243 ops/min
+# Warmup Iteration   3: 11744,551 ops/min
+# Warmup Iteration   4: 11717,871 ops/min
+# Warmup Iteration   5: 11690,504 ops/min
+Iteration   1: 11696,804 ops/min
+Iteration   2: 11691,734 ops/min
+Iteration   3: 11669,111 ops/min
+Iteration   4: 11701,857 ops/min
+Iteration   5: DO TEAR DOWN
+11709,855 ops/min
+
+
+Result "ru.avc.ListAxiomsBenchmark.listAxioms":
+  11735,047 ±(99.9%) 324,732 ops/min [Average]
+  (min, avg, max) = (11173,766, 11735,047, 12328,044), stdev = 433,508
+  CI (99.9%): [11410,315, 12059,780] (assumes normal distribution)
+
+
+# JMH version: 1.21
+# VM version: JDK 1.8.0_201, Java HotSpot(TM) 64-Bit Server VM, 25.201-b09
+# VM invoker: C:\Program Files\Java\jre1.8.0_201\bin\java.exe
+# VM options: <none>
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: ru.avc.ListAxiomsBenchmark.listAxioms
+# Parameters: (data = TTO_OWL)
+
+# Run progress: 36,67% complete, ETA 02:43:32
+# Fork: 1 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@51fcbbf6
+4971,092 ops/min
+# Warmup Iteration   2: 5005,666 ops/min
+# Warmup Iteration   3: 5063,620 ops/min
+# Warmup Iteration   4: 5109,897 ops/min
+# Warmup Iteration   5: 5115,274 ops/min
+Iteration   1: 5112,033 ops/min
+Iteration   2: 5038,152 ops/min
+Iteration   3: 4997,861 ops/min
+Iteration   4: 4993,066 ops/min
+Iteration   5: DO TEAR DOWN
+4991,470 ops/min
+
+# Run progress: 37,33% complete, ETA 02:42:01
+# Fork: 2 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@4f5788d3
+5472,764 ops/min
+# Warmup Iteration   2: 5572,817 ops/min
+# Warmup Iteration   3: 5697,329 ops/min
+# Warmup Iteration   4: 5678,990 ops/min
+# Warmup Iteration   5: 5632,557 ops/min
+Iteration   1: 5594,009 ops/min
+Iteration   2: 5564,217 ops/min
+Iteration   3: 5567,844 ops/min
+Iteration   4: 5576,795 ops/min
+Iteration   5: DO TEAR DOWN
+5576,501 ops/min
+
+# Run progress: 38,00% complete, ETA 02:40:27
+# Fork: 3 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@12988402
+4963,271 ops/min
+# Warmup Iteration   2: 5020,677 ops/min
+# Warmup Iteration   3: 5028,937 ops/min
+# Warmup Iteration   4: 5025,087 ops/min
+# Warmup Iteration   5: 5021,982 ops/min
+Iteration   1: 5028,793 ops/min
+Iteration   2: 5025,160 ops/min
+Iteration   3: 5051,270 ops/min
+Iteration   4: 5058,187 ops/min
+Iteration   5: DO TEAR DOWN
+5050,458 ops/min
+
+# Run progress: 38,67% complete, ETA 02:38:54
+# Fork: 4 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@3c02be4e
+4913,258 ops/min
+# Warmup Iteration   2: 4949,627 ops/min
+# Warmup Iteration   3: 5026,666 ops/min
+# Warmup Iteration   4: 5061,747 ops/min
+# Warmup Iteration   5: 5055,501 ops/min
+Iteration   1: 5081,257 ops/min
+Iteration   2: 5077,158 ops/min
+Iteration   3: 5143,075 ops/min
+Iteration   4: 5144,240 ops/min
+Iteration   5: DO TEAR DOWN
+5135,083 ops/min
+
+# Run progress: 39,33% complete, ETA 02:37:20
+# Fork: 5 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=org.semanticweb.owlapi.io.FileDocumentSource@4be05ff1
+5047,059 ops/min
+# Warmup Iteration   2: 5071,692 ops/min
+# Warmup Iteration   3: 5165,485 ops/min
+# Warmup Iteration   4: 5213,734 ops/min
+# Warmup Iteration   5: 5207,291 ops/min
+Iteration   1: 5205,556 ops/min
+Iteration   2: 5230,339 ops/min
+Iteration   3: 5217,517 ops/min
+Iteration   4: 5204,454 ops/min
+Iteration   5: DO TEAR DOWN
+5215,567 ops/min
+
+
+Result "ru.avc.ListAxiomsBenchmark.listAxioms":
+  5195,202 ±(99.9%) 155,423 ops/min [Average]
+  (min, avg, max) = (4991,470, 5195,202, 5594,009), stdev = 207,486
+  CI (99.9%): [5039,779, 5350,626] (assumes normal distribution)
+
+
+# JMH version: 1.21
+# VM version: JDK 1.8.0_201, Java HotSpot(TM) 64-Bit Server VM, 25.201-b09
+# VM invoker: C:\Program Files\Java\jre1.8.0_201\bin\java.exe
+# VM options: <none>
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: ru.avc.LoadListSaveBenchmark.ONT_withTransformations
+# Parameters: (data = PIZZA)
+
+# Run progress: 40,00% complete, ETA 02:35:46
+# Fork: 1 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/pizza.ttl
+1688,423 ops/min
+# Warmup Iteration   2: 2302,028 ops/min
+# Warmup Iteration   3: 2341,458 ops/min
+# Warmup Iteration   4: 2358,919 ops/min
+# Warmup Iteration   5: 2374,716 ops/min
+Iteration   1: 2376,043 ops/min
+Iteration   2: 2374,096 ops/min
+Iteration   3: 2375,028 ops/min
+Iteration   4: 2376,890 ops/min
+Iteration   5: DO TEAR DOWN
+2378,627 ops/min
+
+# Run progress: 40,67% complete, ETA 02:33:58
+# Fork: 2 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/pizza.ttl
+1656,145 ops/min
+# Warmup Iteration   2: 2308,325 ops/min
+# Warmup Iteration   3: 2351,291 ops/min
+# Warmup Iteration   4: 2365,763 ops/min
+# Warmup Iteration   5: 2371,159 ops/min
+Iteration   1: 2382,731 ops/min
+Iteration   2: 2378,452 ops/min
+Iteration   3: 2382,788 ops/min
+Iteration   4: 2370,438 ops/min
+Iteration   5: DO TEAR DOWN
+2391,651 ops/min
+
+# Run progress: 41,33% complete, ETA 02:32:10
+# Fork: 3 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/pizza.ttl
+1706,711 ops/min
+# Warmup Iteration   2: 2322,925 ops/min
+# Warmup Iteration   3: 2363,910 ops/min
+# Warmup Iteration   4: 2390,231 ops/min
+# Warmup Iteration   5: 2395,970 ops/min
+Iteration   1: 2394,098 ops/min
+Iteration   2: 2401,543 ops/min
+Iteration   3: 2402,230 ops/min
+Iteration   4: 2404,172 ops/min
+Iteration   5: DO TEAR DOWN
+2406,186 ops/min
+
+# Run progress: 42,00% complete, ETA 02:30:22
+# Fork: 4 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/pizza.ttl
+1667,900 ops/min
+# Warmup Iteration   2: 2299,646 ops/min
+# Warmup Iteration   3: 2343,051 ops/min
+# Warmup Iteration   4: 2362,845 ops/min
+# Warmup Iteration   5: 2371,265 ops/min
+Iteration   1: 2382,060 ops/min
+Iteration   2: 2375,557 ops/min
+Iteration   3: 2380,976 ops/min
+Iteration   4: 2381,139 ops/min
+Iteration   5: DO TEAR DOWN
+2380,145 ops/min
+
+# Run progress: 42,67% complete, ETA 02:28:35
+# Fork: 5 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/pizza.ttl
+1700,497 ops/min
+# Warmup Iteration   2: 2304,128 ops/min
+# Warmup Iteration   3: 2349,902 ops/min
+# Warmup Iteration   4: 2367,850 ops/min
+# Warmup Iteration   5: 2376,621 ops/min
+Iteration   1: 2384,116 ops/min
+Iteration   2: 2384,106 ops/min
+Iteration   3: 2388,485 ops/min
+Iteration   4: 2387,650 ops/min
+Iteration   5: DO TEAR DOWN
+2385,695 ops/min
+
+
+Result "ru.avc.LoadListSaveBenchmark.ONT_withTransformations":
+  2384,996 ±(99.9%) 7,424 ops/min [Average]
+  (min, avg, max) = (2370,438, 2384,996, 2406,186), stdev = 9,911
+  CI (99.9%): [2377,572, 2392,420] (assumes normal distribution)
+
+
+# JMH version: 1.21
+# VM version: JDK 1.8.0_201, Java HotSpot(TM) 64-Bit Server VM, 25.201-b09
+# VM invoker: C:\Program Files\Java\jre1.8.0_201\bin\java.exe
+# VM options: <none>
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: ru.avc.LoadListSaveBenchmark.ONT_withTransformations
+# Parameters: (data = FAMILY)
+
+# Run progress: 43,33% complete, ETA 02:26:48
+# Fork: 1 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/family.ttl
+703,280 ops/min
+# Warmup Iteration   2: 971,666 ops/min
+# Warmup Iteration   3: 989,534 ops/min
+# Warmup Iteration   4: 988,689 ops/min
+# Warmup Iteration   5: 989,385 ops/min
+Iteration   1: 993,133 ops/min
+Iteration   2: 994,132 ops/min
+Iteration   3: 994,731 ops/min
+Iteration   4: 994,397 ops/min
+Iteration   5: DO TEAR DOWN
+997,808 ops/min
+
+# Run progress: 44,00% complete, ETA 02:25:01
+# Fork: 2 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/family.ttl
+698,807 ops/min
+# Warmup Iteration   2: 988,538 ops/min
+# Warmup Iteration   3: 1007,723 ops/min
+# Warmup Iteration   4: 1013,288 ops/min
+# Warmup Iteration   5: 1014,484 ops/min
+Iteration   1: 1017,156 ops/min
+Iteration   2: 1018,406 ops/min
+Iteration   3: 1021,920 ops/min
+Iteration   4: 1022,445 ops/min
+Iteration   5: DO TEAR DOWN
+1023,926 ops/min
+
+# Run progress: 44,67% complete, ETA 02:23:14
+# Fork: 3 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/family.ttl
+692,157 ops/min
+# Warmup Iteration   2: 973,976 ops/min
+# Warmup Iteration   3: 997,958 ops/min
+# Warmup Iteration   4: 998,176 ops/min
+# Warmup Iteration   5: 1001,262 ops/min
+Iteration   1: 1000,316 ops/min
+Iteration   2: 1001,203 ops/min
+Iteration   3: 1007,019 ops/min
+Iteration   4: 1007,723 ops/min
+Iteration   5: DO TEAR DOWN
+1006,648 ops/min
+
+# Run progress: 45,33% complete, ETA 02:21:28
+# Fork: 4 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/family.ttl
+685,552 ops/min
+# Warmup Iteration   2: 953,448 ops/min
+# Warmup Iteration   3: 976,124 ops/min
+# Warmup Iteration   4: 970,982 ops/min
+# Warmup Iteration   5: 978,827 ops/min
+Iteration   1: 979,968 ops/min
+Iteration   2: 980,411 ops/min
+Iteration   3: 982,375 ops/min
+Iteration   4: 982,072 ops/min
+Iteration   5: DO TEAR DOWN
+983,706 ops/min
+
+# Run progress: 46,00% complete, ETA 02:19:41
+# Fork: 5 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/family.ttl
+674,160 ops/min
+# Warmup Iteration   2: 954,283 ops/min
+# Warmup Iteration   3: 983,523 ops/min
+# Warmup Iteration   4: 986,550 ops/min
+# Warmup Iteration   5: 989,172 ops/min
+Iteration   1: 989,178 ops/min
+Iteration   2: 986,644 ops/min
+Iteration   3: 989,973 ops/min
+Iteration   4: 991,190 ops/min
+Iteration   5: DO TEAR DOWN
+992,935 ops/min
+
+
+Result "ru.avc.LoadListSaveBenchmark.ONT_withTransformations":
+  998,377 ±(99.9%) 10,405 ops/min [Average]
+  (min, avg, max) = (979,968, 998,377, 1023,926), stdev = 13,890
+  CI (99.9%): [987,972, 1008,781] (assumes normal distribution)
+
+
+# JMH version: 1.21
+# VM version: JDK 1.8.0_201, Java HotSpot(TM) 64-Bit Server VM, 25.201-b09
+# VM invoker: C:\Program Files\Java\jre1.8.0_201\bin\java.exe
+# VM options: <none>
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: ru.avc.LoadListSaveBenchmark.ONT_withTransformations
+# Parameters: (data = GALEN)
+
+# Run progress: 46,67% complete, ETA 02:17:55
+# Fork: 1 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/galen.ttl
+9,010 ops/min
+# Warmup Iteration   2: 11,561 ops/min
+# Warmup Iteration   3: 11,662 ops/min
+# Warmup Iteration   4: 12,157 ops/min
+# Warmup Iteration   5: 12,084 ops/min
+Iteration   1: 11,920 ops/min
+Iteration   2: 12,344 ops/min
+Iteration   3: 12,310 ops/min
+Iteration   4: 12,315 ops/min
+Iteration   5: DO TEAR DOWN
+12,293 ops/min
+
+# Run progress: 47,33% complete, ETA 02:16:50
+# Fork: 2 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/galen.ttl
+8,992 ops/min
+# Warmup Iteration   2: 11,537 ops/min
+# Warmup Iteration   3: 11,775 ops/min
+# Warmup Iteration   4: 12,086 ops/min
+# Warmup Iteration   5: 11,680 ops/min
+Iteration   1: 12,401 ops/min
+Iteration   2: 11,705 ops/min
+Iteration   3: 11,941 ops/min
+Iteration   4: 12,428 ops/min
+Iteration   5: DO TEAR DOWN
+12,361 ops/min
+
+# Run progress: 48,00% complete, ETA 02:15:39
+# Fork: 3 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/galen.ttl
+8,988 ops/min
+# Warmup Iteration   2: 11,496 ops/min
+# Warmup Iteration   3: 11,458 ops/min
+# Warmup Iteration   4: 11,949 ops/min
+# Warmup Iteration   5: 11,861 ops/min
+Iteration   1: 11,767 ops/min
+Iteration   2: 12,338 ops/min
+Iteration   3: 11,725 ops/min
+Iteration   4: 11,957 ops/min
+Iteration   5: DO TEAR DOWN
+12,461 ops/min
+
+# Run progress: 48,67% complete, ETA 02:14:16
+# Fork: 4 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/galen.ttl
+8,882 ops/min
+# Warmup Iteration   2: 11,275 ops/min
+# Warmup Iteration   3: 11,441 ops/min
+# Warmup Iteration   4: 11,728 ops/min
+# Warmup Iteration   5: 11,834 ops/min
+Iteration   1: 11,822 ops/min
+Iteration   2: 11,539 ops/min
+Iteration   3: 11,977 ops/min
+Iteration   4: 12,150 ops/min
+Iteration   5: DO TEAR DOWN
+12,101 ops/min
+
+# Run progress: 49,33% complete, ETA 02:12:43
+# Fork: 5 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/galen.ttl
+8,985 ops/min
+# Warmup Iteration   2: 11,736 ops/min
+# Warmup Iteration   3: 12,287 ops/min
+# Warmup Iteration   4: 12,121 ops/min
+# Warmup Iteration   5: 12,359 ops/min
+Iteration   1: 11,951 ops/min
+Iteration   2: 12,354 ops/min
+Iteration   3: 12,380 ops/min
+Iteration   4: 12,389 ops/min
+Iteration   5: DO TEAR DOWN
+12,333 ops/min
+
+
+Result "ru.avc.LoadListSaveBenchmark.ONT_withTransformations":
+  12,131 ±(99.9%) 0,206 ops/min [Average]
+  (min, avg, max) = (11,539, 12,131, 12,461), stdev = 0,275
+  CI (99.9%): [11,925, 12,337] (assumes normal distribution)
+
+
+# JMH version: 1.21
+# VM version: JDK 1.8.0_201, Java HotSpot(TM) 64-Bit Server VM, 25.201-b09
+# VM invoker: C:\Program Files\Java\jre1.8.0_201\bin\java.exe
+# VM options: <none>
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: ru.avc.LoadListSaveBenchmark.ONT_withTransformations
+# Parameters: (data = PS)
+
+# Run progress: 50,00% complete, ETA 02:11:36
+# Fork: 1 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/psychology.ttl
+76,634 ops/min
+# Warmup Iteration   2: 105,501 ops/min
+# Warmup Iteration   3: 106,166 ops/min
+# Warmup Iteration   4: 106,046 ops/min
+# Warmup Iteration   5: 106,002 ops/min
+Iteration   1: 106,094 ops/min
+Iteration   2: 105,756 ops/min
+Iteration   3: 106,219 ops/min
+Iteration   4: 106,102 ops/min
+Iteration   5: DO TEAR DOWN
+106,210 ops/min
+
+# Run progress: 50,67% complete, ETA 02:09:48
+# Fork: 2 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/psychology.ttl
+75,332 ops/min
+# Warmup Iteration   2: 105,911 ops/min
+# Warmup Iteration   3: 106,236 ops/min
+# Warmup Iteration   4: 106,163 ops/min
+# Warmup Iteration   5: 106,357 ops/min
+Iteration   1: 106,384 ops/min
+Iteration   2: 105,890 ops/min
+Iteration   3: 106,318 ops/min
+Iteration   4: 106,400 ops/min
+Iteration   5: DO TEAR DOWN
+106,312 ops/min
+
+# Run progress: 51,33% complete, ETA 02:08:00
+# Fork: 3 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/psychology.ttl
+78,565 ops/min
+# Warmup Iteration   2: 107,426 ops/min
+# Warmup Iteration   3: 108,154 ops/min
+# Warmup Iteration   4: 108,160 ops/min
+# Warmup Iteration   5: 108,240 ops/min
+Iteration   1: 108,567 ops/min
+Iteration   2: 108,207 ops/min
+Iteration   3: 108,387 ops/min
+Iteration   4: 108,657 ops/min
+Iteration   5: DO TEAR DOWN
+108,508 ops/min
+
+# Run progress: 52,00% complete, ETA 02:06:15
+# Fork: 4 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/psychology.ttl
+73,643 ops/min
+# Warmup Iteration   2: 100,632 ops/min
+# Warmup Iteration   3: 102,528 ops/min
+# Warmup Iteration   4: 102,752 ops/min
+# Warmup Iteration   5: 103,221 ops/min
+Iteration   1: 103,115 ops/min
+Iteration   2: 103,585 ops/min
+Iteration   3: 103,263 ops/min
+Iteration   4: 103,605 ops/min
+Iteration   5: DO TEAR DOWN
+103,356 ops/min
+
+# Run progress: 52,67% complete, ETA 02:04:30
+# Fork: 5 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/psychology.ttl
+70,258 ops/min
+# Warmup Iteration   2: 97,781 ops/min
+# Warmup Iteration   3: 97,921 ops/min
+# Warmup Iteration   4: 98,228 ops/min
+# Warmup Iteration   5: 98,627 ops/min
+Iteration   1: 98,402 ops/min
+Iteration   2: 98,611 ops/min
+Iteration   3: 98,649 ops/min
+Iteration   4: 98,675 ops/min
+Iteration   5: DO TEAR DOWN
+98,017 ops/min
+
+
+Result "ru.avc.LoadListSaveBenchmark.ONT_withTransformations":
+  104,532 ±(99.9%) 2,628 ops/min [Average]
+  (min, avg, max) = (98,017, 104,532, 108,657), stdev = 3,508
+  CI (99.9%): [101,903, 107,160] (assumes normal distribution)
+
+
+# JMH version: 1.21
+# VM version: JDK 1.8.0_201, Java HotSpot(TM) 64-Bit Server VM, 25.201-b09
+# VM invoker: C:\Program Files\Java\jre1.8.0_201\bin\java.exe
+# VM options: <none>
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: ru.avc.LoadListSaveBenchmark.ONT_withTransformations
+# Parameters: (data = HP)
+
+# Run progress: 53,33% complete, ETA 02:02:44
+# Fork: 1 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/hp-no-imports.fss.ttl
+7,878 ops/min
+# Warmup Iteration   2: 10,155 ops/min
+# Warmup Iteration   3: 10,234 ops/min
+# Warmup Iteration   4: 10,267 ops/min
+# Warmup Iteration   5: 10,673 ops/min
+Iteration   1: 10,574 ops/min
+Iteration   2: 10,229 ops/min
+Iteration   3: 11,039 ops/min
+Iteration   4: 10,824 ops/min
+Iteration   5: DO TEAR DOWN
+10,641 ops/min
+
+# Run progress: 54,00% complete, ETA 02:01:10
+# Fork: 2 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/hp-no-imports.fss.ttl
+7,620 ops/min
+# Warmup Iteration   2: 9,813 ops/min
+# Warmup Iteration   3: 9,695 ops/min
+# Warmup Iteration   4: 9,789 ops/min
+# Warmup Iteration   5: 10,123 ops/min
+Iteration   1: 9,627 ops/min
+Iteration   2: 9,865 ops/min
+Iteration   3: 10,675 ops/min
+Iteration   4: 10,245 ops/min
+Iteration   5: DO TEAR DOWN
+10,253 ops/min
+
+# Run progress: 54,67% complete, ETA 01:59:41
+# Fork: 3 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/hp-no-imports.fss.ttl
+7,892 ops/min
+# Warmup Iteration   2: 10,530 ops/min
+# Warmup Iteration   3: 10,221 ops/min
+# Warmup Iteration   4: 10,046 ops/min
+# Warmup Iteration   5: 10,431 ops/min
+Iteration   1: 10,682 ops/min
+Iteration   2: 9,996 ops/min
+Iteration   3: 10,864 ops/min
+Iteration   4: 10,644 ops/min
+Iteration   5: DO TEAR DOWN
+10,475 ops/min
+
+# Run progress: 55,33% complete, ETA 01:58:07
+# Fork: 4 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/hp-no-imports.fss.ttl
+7,833 ops/min
+# Warmup Iteration   2: 9,612 ops/min
+# Warmup Iteration   3: 9,938 ops/min
+# Warmup Iteration   4: 10,062 ops/min
+# Warmup Iteration   5: 9,596 ops/min
+Iteration   1: 10,278 ops/min
+Iteration   2: 10,376 ops/min
+Iteration   3: 10,444 ops/min
+Iteration   4: 10,405 ops/min
+Iteration   5: DO TEAR DOWN
+10,041 ops/min
+
+# Run progress: 56,00% complete, ETA 01:56:35
+# Fork: 5 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/hp-no-imports.fss.ttl
+5,814 ops/min
+# Warmup Iteration   2: 9,273 ops/min
+# Warmup Iteration   3: 9,609 ops/min
+# Warmup Iteration   4: 9,802 ops/min
+# Warmup Iteration   5: 9,618 ops/min
+Iteration   1: 10,198 ops/min
+Iteration   2: 10,237 ops/min
+Iteration   3: 10,390 ops/min
+Iteration   4: 10,313 ops/min
+Iteration   5: DO TEAR DOWN
+10,185 ops/min
+
+
+Result "ru.avc.LoadListSaveBenchmark.ONT_withTransformations":
+  10,380 ±(99.9%) 0,241 ops/min [Average]
+  (min, avg, max) = (9,627, 10,380, 11,039), stdev = 0,322
+  CI (99.9%): [10,139, 10,621] (assumes normal distribution)
+
+
+# JMH version: 1.21
+# VM version: JDK 1.8.0_201, Java HotSpot(TM) 64-Bit Server VM, 25.201-b09
+# VM invoker: C:\Program Files\Java\jre1.8.0_201\bin\java.exe
+# VM options: <none>
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: ru.avc.LoadListSaveBenchmark.ONT_withTransformations
+# Parameters: (data = TTO)
+
+# Run progress: 56,67% complete, ETA 01:54:59
+# Fork: 1 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/tto.rdf.ttl
+4,151 ops/min
+# Warmup Iteration   2: 5,154 ops/min
+# Warmup Iteration   3: 5,243 ops/min
+# Warmup Iteration   4: 5,266 ops/min
+# Warmup Iteration   5: 5,994 ops/min
+Iteration   1: 5,689 ops/min
+Iteration   2: 5,574 ops/min
+Iteration   3: 5,533 ops/min
+Iteration   4: 5,317 ops/min
+Iteration   5: DO TEAR DOWN
+5,993 ops/min
+
+# Run progress: 57,33% complete, ETA 01:53:33
+# Fork: 2 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/tto.rdf.ttl
+4,190 ops/min
+# Warmup Iteration   2: 5,214 ops/min
+# Warmup Iteration   3: 5,317 ops/min
+# Warmup Iteration   4: 5,124 ops/min
+# Warmup Iteration   5: 5,206 ops/min
+Iteration   1: 5,005 ops/min
+Iteration   2: 5,999 ops/min
+Iteration   3: 5,645 ops/min
+Iteration   4: 5,515 ops/min
+Iteration   5: DO TEAR DOWN
+5,970 ops/min
+
+# Run progress: 58,00% complete, ETA 01:52:07
+# Fork: 3 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/tto.rdf.ttl
+4,566 ops/min
+# Warmup Iteration   2: 5,667 ops/min
+# Warmup Iteration   3: 5,452 ops/min
+# Warmup Iteration   4: 5,710 ops/min
+# Warmup Iteration   5: 5,747 ops/min
+Iteration   1: 5,901 ops/min
+Iteration   2: 5,874 ops/min
+Iteration   3: 5,741 ops/min
+Iteration   4: 5,650 ops/min
+Iteration   5: DO TEAR DOWN
+5,466 ops/min
+
+# Run progress: 58,67% complete, ETA 01:50:22
+# Fork: 4 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/tto.rdf.ttl
+4,138 ops/min
+# Warmup Iteration   2: 5,411 ops/min
+# Warmup Iteration   3: 5,560 ops/min
+# Warmup Iteration   4: 5,666 ops/min
+# Warmup Iteration   5: 5,699 ops/min
+Iteration   1: 5,752 ops/min
+Iteration   2: 5,718 ops/min
+Iteration   3: 5,618 ops/min
+Iteration   4: 5,441 ops/min
+Iteration   5: DO TEAR DOWN
+5,299 ops/min
+
+# Run progress: 59,33% complete, ETA 01:48:39
+# Fork: 5 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/tto.rdf.ttl
+4,241 ops/min
+# Warmup Iteration   2: 5,291 ops/min
+# Warmup Iteration   3: 5,381 ops/min
+# Warmup Iteration   4: 5,599 ops/min
+# Warmup Iteration   5: 5,634 ops/min
+Iteration   1: 5,637 ops/min
+Iteration   2: 5,753 ops/min
+Iteration   3: 5,553 ops/min
+Iteration   4: 5,517 ops/min
+Iteration   5: DO TEAR DOWN
+5,327 ops/min
+
+
+Result "ru.avc.LoadListSaveBenchmark.ONT_withTransformations":
+  5,619 ±(99.9%) 0,179 ops/min [Average]
+  (min, avg, max) = (5,005, 5,619, 5,999), stdev = 0,239
+  CI (99.9%): [5,441, 5,798] (assumes normal distribution)
+
+
+# JMH version: 1.21
+# VM version: JDK 1.8.0_201, Java HotSpot(TM) 64-Bit Server VM, 25.201-b09
+# VM invoker: C:\Program Files\Java\jre1.8.0_201\bin\java.exe
+# VM options: <none>
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: ru.avc.LoadListSaveBenchmark.ONT_withoutTransformations
+# Parameters: (data = PIZZA)
+
+# Run progress: 60,00% complete, ETA 01:46:56
+# Fork: 1 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/pizza.ttl
+2029,267 ops/min
+# Warmup Iteration   2: 2772,786 ops/min
+# Warmup Iteration   3: 2835,670 ops/min
+# Warmup Iteration   4: 2850,221 ops/min
+# Warmup Iteration   5: 2845,221 ops/min
+Iteration   1: 2845,486 ops/min
+Iteration   2: 2848,379 ops/min
+Iteration   3: 2848,126 ops/min
+Iteration   4: 2858,519 ops/min
+Iteration   5: DO TEAR DOWN
+2855,439 ops/min
+
+# Run progress: 60,67% complete, ETA 01:45:05
+# Fork: 2 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/pizza.ttl
+2022,407 ops/min
+# Warmup Iteration   2: 2773,081 ops/min
+# Warmup Iteration   3: 2827,683 ops/min
+# Warmup Iteration   4: 2864,953 ops/min
+# Warmup Iteration   5: 2866,981 ops/min
+Iteration   1: 2872,911 ops/min
+Iteration   2: 2874,915 ops/min
+Iteration   3: 2864,626 ops/min
+Iteration   4: 2848,241 ops/min
+Iteration   5: DO TEAR DOWN
+2854,440 ops/min
+
+# Run progress: 61,33% complete, ETA 01:43:14
+# Fork: 3 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/pizza.ttl
+1987,989 ops/min
+# Warmup Iteration   2: 2760,076 ops/min
+# Warmup Iteration   3: 2832,435 ops/min
+# Warmup Iteration   4: 2818,943 ops/min
+# Warmup Iteration   5: 2831,282 ops/min
+Iteration   1: 2833,639 ops/min
+Iteration   2: 2836,372 ops/min
+Iteration   3: 2839,431 ops/min
+Iteration   4: 2854,102 ops/min
+Iteration   5: DO TEAR DOWN
+2839,975 ops/min
+
+# Run progress: 62,00% complete, ETA 01:41:24
+# Fork: 4 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/pizza.ttl
+1995,490 ops/min
+# Warmup Iteration   2: 2821,135 ops/min
+# Warmup Iteration   3: 2881,609 ops/min
+# Warmup Iteration   4: 2907,076 ops/min
+# Warmup Iteration   5: 2905,972 ops/min
+Iteration   1: 2909,014 ops/min
+Iteration   2: 2928,731 ops/min
+Iteration   3: 2919,212 ops/min
+Iteration   4: 2923,251 ops/min
+Iteration   5: DO TEAR DOWN
+2922,650 ops/min
+
+# Run progress: 62,67% complete, ETA 01:39:34
+# Fork: 5 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/pizza.ttl
+2024,263 ops/min
+# Warmup Iteration   2: 2754,780 ops/min
+# Warmup Iteration   3: 2820,390 ops/min
+# Warmup Iteration   4: 2842,044 ops/min
+# Warmup Iteration   5: 2841,670 ops/min
+Iteration   1: 2844,275 ops/min
+Iteration   2: 2851,644 ops/min
+Iteration   3: 2847,865 ops/min
+Iteration   4: 2852,436 ops/min
+Iteration   5: DO TEAR DOWN
+2858,943 ops/min
+
+
+Result "ru.avc.LoadListSaveBenchmark.ONT_withoutTransformations":
+  2865,305 ±(99.9%) 22,461 ops/min [Average]
+  (min, avg, max) = (2833,639, 2865,305, 2928,731), stdev = 29,985
+  CI (99.9%): [2842,844, 2887,766] (assumes normal distribution)
+
+
+# JMH version: 1.21
+# VM version: JDK 1.8.0_201, Java HotSpot(TM) 64-Bit Server VM, 25.201-b09
+# VM invoker: C:\Program Files\Java\jre1.8.0_201\bin\java.exe
+# VM options: <none>
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: ru.avc.LoadListSaveBenchmark.ONT_withoutTransformations
+# Parameters: (data = FAMILY)
+
+# Run progress: 63,33% complete, ETA 01:37:44
+# Fork: 1 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/family.ttl
+777,195 ops/min
+# Warmup Iteration   2: 1082,157 ops/min
+# Warmup Iteration   3: 1097,887 ops/min
+# Warmup Iteration   4: 1105,489 ops/min
+# Warmup Iteration   5: 1107,430 ops/min
+Iteration   1: 1107,207 ops/min
+Iteration   2: 1109,623 ops/min
+Iteration   3: 1110,103 ops/min
+Iteration   4: 1112,605 ops/min
+Iteration   5: DO TEAR DOWN
+1109,081 ops/min
+
+# Run progress: 64,00% complete, ETA 01:35:54
+# Fork: 2 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/family.ttl
+795,334 ops/min
+# Warmup Iteration   2: 1095,491 ops/min
+# Warmup Iteration   3: 1115,988 ops/min
+# Warmup Iteration   4: 1120,800 ops/min
+# Warmup Iteration   5: 1124,512 ops/min
+Iteration   1: 1121,403 ops/min
+Iteration   2: 1125,500 ops/min
+Iteration   3: 1126,849 ops/min
+Iteration   4: 1125,532 ops/min
+Iteration   5: DO TEAR DOWN
+1126,024 ops/min
+
+# Run progress: 64,67% complete, ETA 01:34:04
+# Fork: 3 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/family.ttl
+776,885 ops/min
+# Warmup Iteration   2: 1108,314 ops/min
+# Warmup Iteration   3: 1125,897 ops/min
+# Warmup Iteration   4: 1128,481 ops/min
+# Warmup Iteration   5: 1131,316 ops/min
+Iteration   1: 1130,944 ops/min
+Iteration   2: 1133,873 ops/min
+Iteration   3: 1136,838 ops/min
+Iteration   4: 1139,198 ops/min
+Iteration   5: DO TEAR DOWN
+1135,249 ops/min
+
+# Run progress: 65,33% complete, ETA 01:32:15
+# Fork: 4 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/family.ttl
+799,196 ops/min
+# Warmup Iteration   2: 1109,863 ops/min
+# Warmup Iteration   3: 1129,224 ops/min
+# Warmup Iteration   4: 1131,936 ops/min
+# Warmup Iteration   5: 1134,596 ops/min
+Iteration   1: 1131,613 ops/min
+Iteration   2: 1131,765 ops/min
+Iteration   3: 1134,208 ops/min
+Iteration   4: 1136,858 ops/min
+Iteration   5: DO TEAR DOWN
+1131,365 ops/min
+
+# Run progress: 66,00% complete, ETA 01:30:26
+# Fork: 5 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/family.ttl
+805,364 ops/min
+# Warmup Iteration   2: 1104,204 ops/min
+# Warmup Iteration   3: 1121,424 ops/min
+# Warmup Iteration   4: 1122,228 ops/min
+# Warmup Iteration   5: 1130,864 ops/min
+Iteration   1: 1129,535 ops/min
+Iteration   2: 1129,063 ops/min
+Iteration   3: 1132,162 ops/min
+Iteration   4: 1132,949 ops/min
+Iteration   5: DO TEAR DOWN
+1131,518 ops/min
+
+
+Result "ru.avc.LoadListSaveBenchmark.ONT_withoutTransformations":
+  1126,843 ±(99.9%) 7,213 ops/min [Average]
+  (min, avg, max) = (1107,207, 1126,843, 1139,198), stdev = 9,629
+  CI (99.9%): [1119,629, 1134,056] (assumes normal distribution)
+
+
+# JMH version: 1.21
+# VM version: JDK 1.8.0_201, Java HotSpot(TM) 64-Bit Server VM, 25.201-b09
+# VM invoker: C:\Program Files\Java\jre1.8.0_201\bin\java.exe
+# VM options: <none>
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: ru.avc.LoadListSaveBenchmark.ONT_withoutTransformations
+# Parameters: (data = GALEN)
+
+# Run progress: 66,67% complete, ETA 01:28:37
+# Fork: 1 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/galen.ttl
+10,214 ops/min
+# Warmup Iteration   2: 13,867 ops/min
+# Warmup Iteration   3: 13,676 ops/min
+# Warmup Iteration   4: 14,161 ops/min
+# Warmup Iteration   5: 14,083 ops/min
+Iteration   1: 14,508 ops/min
+Iteration   2: 14,341 ops/min
+Iteration   3: 14,392 ops/min
+Iteration   4: 14,183 ops/min
+Iteration   5: DO TEAR DOWN
+14,341 ops/min
+
+# Run progress: 67,33% complete, ETA 01:27:00
+# Fork: 2 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/galen.ttl
+10,199 ops/min
+# Warmup Iteration   2: 13,201 ops/min
+# Warmup Iteration   3: 13,568 ops/min
+# Warmup Iteration   4: 13,995 ops/min
+# Warmup Iteration   5: 14,621 ops/min
+Iteration   1: 14,259 ops/min
+Iteration   2: 14,105 ops/min
+Iteration   3: 14,679 ops/min
+Iteration   4: 14,392 ops/min
+Iteration   5: DO TEAR DOWN
+14,707 ops/min
+
+# Run progress: 68,00% complete, ETA 01:25:24
+# Fork: 3 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/galen.ttl
+10,231 ops/min
+# Warmup Iteration   2: 13,381 ops/min
+# Warmup Iteration   3: 13,497 ops/min
+# Warmup Iteration   4: 14,109 ops/min
+# Warmup Iteration   5: 13,970 ops/min
+Iteration   1: 14,145 ops/min
+Iteration   2: 14,203 ops/min
+Iteration   3: 14,072 ops/min
+Iteration   4: 14,533 ops/min
+Iteration   5: DO TEAR DOWN
+14,155 ops/min
+
+# Run progress: 68,67% complete, ETA 01:23:47
+# Fork: 4 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/galen.ttl
+9,979 ops/min
+# Warmup Iteration   2: 13,323 ops/min
+# Warmup Iteration   3: 14,198 ops/min
+# Warmup Iteration   4: 13,729 ops/min
+# Warmup Iteration   5: 14,620 ops/min
+Iteration   1: 14,121 ops/min
+Iteration   2: 14,377 ops/min
+Iteration   3: 14,139 ops/min
+Iteration   4: 13,924 ops/min
+Iteration   5: DO TEAR DOWN
+14,136 ops/min
+
+# Run progress: 69,33% complete, ETA 01:22:09
+# Fork: 5 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/galen.ttl
+10,039 ops/min
+# Warmup Iteration   2: 13,589 ops/min
+# Warmup Iteration   3: 13,548 ops/min
+# Warmup Iteration   4: 14,332 ops/min
+# Warmup Iteration   5: 14,078 ops/min
+Iteration   1: 14,260 ops/min
+Iteration   2: 14,275 ops/min
+Iteration   3: 14,724 ops/min
+Iteration   4: 14,469 ops/min
+Iteration   5: DO TEAR DOWN
+14,772 ops/min
+
+
+Result "ru.avc.LoadListSaveBenchmark.ONT_withoutTransformations":
+  14,329 ±(99.9%) 0,170 ops/min [Average]
+  (min, avg, max) = (13,924, 14,329, 14,772), stdev = 0,227
+  CI (99.9%): [14,159, 14,498] (assumes normal distribution)
+
+
+# JMH version: 1.21
+# VM version: JDK 1.8.0_201, Java HotSpot(TM) 64-Bit Server VM, 25.201-b09
+# VM invoker: C:\Program Files\Java\jre1.8.0_201\bin\java.exe
+# VM options: <none>
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: ru.avc.LoadListSaveBenchmark.ONT_withoutTransformations
+# Parameters: (data = PS)
+
+# Run progress: 70,00% complete, ETA 01:20:30
+# Fork: 1 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/psychology.ttl
+82,094 ops/min
+# Warmup Iteration   2: 111,959 ops/min
+# Warmup Iteration   3: 111,980 ops/min
+# Warmup Iteration   4: 113,363 ops/min
+# Warmup Iteration   5: 113,266 ops/min
+Iteration   1: 110,842 ops/min
+Iteration   2: 112,186 ops/min
+Iteration   3: 112,911 ops/min
+Iteration   4: 113,563 ops/min
+Iteration   5: DO TEAR DOWN
+112,752 ops/min
+
+# Run progress: 70,67% complete, ETA 01:18:41
+# Fork: 2 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/psychology.ttl
+81,369 ops/min
+# Warmup Iteration   2: 110,871 ops/min
+# Warmup Iteration   3: 110,862 ops/min
+# Warmup Iteration   4: 110,357 ops/min
+# Warmup Iteration   5: 112,165 ops/min
+Iteration   1: 111,073 ops/min
+Iteration   2: 111,129 ops/min
+Iteration   3: 111,388 ops/min
+Iteration   4: 111,947 ops/min
+Iteration   5: DO TEAR DOWN
+111,466 ops/min
+
+# Run progress: 71,33% complete, ETA 01:16:52
+# Fork: 3 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/psychology.ttl
+81,407 ops/min
+# Warmup Iteration   2: 112,524 ops/min
+# Warmup Iteration   3: 112,684 ops/min
+# Warmup Iteration   4: 113,011 ops/min
+# Warmup Iteration   5: 113,658 ops/min
+Iteration   1: 113,354 ops/min
+Iteration   2: 113,201 ops/min
+Iteration   3: 113,081 ops/min
+Iteration   4: 113,187 ops/min
+Iteration   5: DO TEAR DOWN
+113,860 ops/min
+
+# Run progress: 72,00% complete, ETA 01:15:03
+# Fork: 4 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/psychology.ttl
+81,986 ops/min
+# Warmup Iteration   2: 111,797 ops/min
+# Warmup Iteration   3: 112,515 ops/min
+# Warmup Iteration   4: 113,328 ops/min
+# Warmup Iteration   5: 112,531 ops/min
+Iteration   1: 113,373 ops/min
+Iteration   2: 113,157 ops/min
+Iteration   3: 112,353 ops/min
+Iteration   4: 113,159 ops/min
+Iteration   5: DO TEAR DOWN
+113,333 ops/min
+
+# Run progress: 72,67% complete, ETA 01:13:13
+# Fork: 5 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/psychology.ttl
+82,391 ops/min
+# Warmup Iteration   2: 110,551 ops/min
+# Warmup Iteration   3: 110,484 ops/min
+# Warmup Iteration   4: 112,115 ops/min
+# Warmup Iteration   5: 111,046 ops/min
+Iteration   1: 110,839 ops/min
+Iteration   2: 112,049 ops/min
+Iteration   3: 111,385 ops/min
+Iteration   4: 111,540 ops/min
+Iteration   5: DO TEAR DOWN
+112,666 ops/min
+
+
+Result "ru.avc.LoadListSaveBenchmark.ONT_withoutTransformations":
+  112,392 ±(99.9%) 0,714 ops/min [Average]
+  (min, avg, max) = (110,839, 112,392, 113,860), stdev = 0,954
+  CI (99.9%): [111,677, 113,106] (assumes normal distribution)
+
+
+# JMH version: 1.21
+# VM version: JDK 1.8.0_201, Java HotSpot(TM) 64-Bit Server VM, 25.201-b09
+# VM invoker: C:\Program Files\Java\jre1.8.0_201\bin\java.exe
+# VM options: <none>
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: ru.avc.LoadListSaveBenchmark.ONT_withoutTransformations
+# Parameters: (data = HP)
+
+# Run progress: 73,33% complete, ETA 01:11:25
+# Fork: 1 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/hp-no-imports.fss.ttl
+8,062 ops/min
+# Warmup Iteration   2: 10,426 ops/min
+# Warmup Iteration   3: 11,452 ops/min
+# Warmup Iteration   4: 10,923 ops/min
+# Warmup Iteration   5: 11,394 ops/min
+Iteration   1: 11,710 ops/min
+Iteration   2: 11,870 ops/min
+Iteration   3: 11,876 ops/min
+Iteration   4: 11,739 ops/min
+Iteration   5: DO TEAR DOWN
+11,469 ops/min
+
+# Run progress: 74,00% complete, ETA 01:09:39
+# Fork: 2 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/hp-no-imports.fss.ttl
+8,286 ops/min
+# Warmup Iteration   2: 11,589 ops/min
+# Warmup Iteration   3: 11,183 ops/min
+# Warmup Iteration   4: 11,673 ops/min
+# Warmup Iteration   5: 11,153 ops/min
+Iteration   1: 11,265 ops/min
+Iteration   2: 11,375 ops/min
+Iteration   3: 11,072 ops/min
+Iteration   4: 11,358 ops/min
+Iteration   5: DO TEAR DOWN
+11,851 ops/min
+
+# Run progress: 74,67% complete, ETA 01:07:53
+# Fork: 3 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/hp-no-imports.fss.ttl
+7,882 ops/min
+# Warmup Iteration   2: 10,570 ops/min
+# Warmup Iteration   3: 11,084 ops/min
+# Warmup Iteration   4: 11,311 ops/min
+# Warmup Iteration   5: 11,886 ops/min
+Iteration   1: 11,121 ops/min
+Iteration   2: 11,001 ops/min
+Iteration   3: 11,837 ops/min
+Iteration   4: 11,517 ops/min
+Iteration   5: DO TEAR DOWN
+11,695 ops/min
+
+# Run progress: 75,33% complete, ETA 01:06:08
+# Fork: 4 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/hp-no-imports.fss.ttl
+7,598 ops/min
+# Warmup Iteration   2: 10,652 ops/min
+# Warmup Iteration   3: 10,713 ops/min
+# Warmup Iteration   4: 10,393 ops/min
+# Warmup Iteration   5: 10,784 ops/min
+Iteration   1: 10,659 ops/min
+Iteration   2: 11,725 ops/min
+Iteration   3: 11,789 ops/min
+Iteration   4: 11,186 ops/min
+Iteration   5: DO TEAR DOWN
+11,700 ops/min
+
+# Run progress: 76,00% complete, ETA 01:04:23
+# Fork: 5 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/hp-no-imports.fss.ttl
+7,863 ops/min
+# Warmup Iteration   2: 11,236 ops/min
+# Warmup Iteration   3: 10,786 ops/min
+# Warmup Iteration   4: 10,937 ops/min
+# Warmup Iteration   5: 10,990 ops/min
+Iteration   1: 11,057 ops/min
+Iteration   2: 10,925 ops/min
+Iteration   3: 10,966 ops/min
+Iteration   4: 11,767 ops/min
+Iteration   5: DO TEAR DOWN
+11,619 ops/min
+
+
+Result "ru.avc.LoadListSaveBenchmark.ONT_withoutTransformations":
+  11,446 ±(99.9%) 0,270 ops/min [Average]
+  (min, avg, max) = (10,659, 11,446, 11,876), stdev = 0,361
+  CI (99.9%): [11,176, 11,716] (assumes normal distribution)
+
+
+# JMH version: 1.21
+# VM version: JDK 1.8.0_201, Java HotSpot(TM) 64-Bit Server VM, 25.201-b09
+# VM invoker: C:\Program Files\Java\jre1.8.0_201\bin\java.exe
+# VM options: <none>
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: ru.avc.LoadListSaveBenchmark.ONT_withoutTransformations
+# Parameters: (data = TTO)
+
+# Run progress: 76,67% complete, ETA 01:02:38
+# Fork: 1 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/tto.rdf.ttl
+4,455 ops/min
+# Warmup Iteration   2: 5,715 ops/min
+# Warmup Iteration   3: 5,994 ops/min
+# Warmup Iteration   4: 5,857 ops/min
+# Warmup Iteration   5: 6,013 ops/min
+Iteration   1: 5,968 ops/min
+Iteration   2: 5,709 ops/min
+Iteration   3: 5,728 ops/min
+Iteration   4: 6,425 ops/min
+Iteration   5: DO TEAR DOWN
+5,767 ops/min
+
+# Run progress: 77,33% complete, ETA 01:00:59
+# Fork: 2 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/tto.rdf.ttl
+4,499 ops/min
+# Warmup Iteration   2: 5,525 ops/min
+# Warmup Iteration   3: 5,836 ops/min
+# Warmup Iteration   4: 5,603 ops/min
+# Warmup Iteration   5: 6,186 ops/min
+Iteration   1: 5,925 ops/min
+Iteration   2: 5,814 ops/min
+Iteration   3: 5,683 ops/min
+Iteration   4: 6,358 ops/min
+Iteration   5: DO TEAR DOWN
+5,738 ops/min
+
+# Run progress: 78,00% complete, ETA 00:59:16
+# Fork: 3 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/tto.rdf.ttl
+4,494 ops/min
+# Warmup Iteration   2: 5,619 ops/min
+# Warmup Iteration   3: 5,971 ops/min
+# Warmup Iteration   4: 5,997 ops/min
+# Warmup Iteration   5: 5,859 ops/min
+Iteration   1: 5,784 ops/min
+Iteration   2: 5,670 ops/min
+Iteration   3: 5,559 ops/min
+Iteration   4: 6,256 ops/min
+Iteration   5: DO TEAR DOWN
+5,657 ops/min
+
+# Run progress: 78,67% complete, ETA 00:57:36
+# Fork: 4 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/tto.rdf.ttl
+4,576 ops/min
+# Warmup Iteration   2: 5,543 ops/min
+# Warmup Iteration   3: 5,884 ops/min
+# Warmup Iteration   4: 5,739 ops/min
+# Warmup Iteration   5: 6,033 ops/min
+Iteration   1: 5,922 ops/min
+Iteration   2: 5,706 ops/min
+Iteration   3: 6,445 ops/min
+Iteration   4: 5,810 ops/min
+Iteration   5: DO TEAR DOWN
+6,410 ops/min
+
+# Run progress: 79,33% complete, ETA 00:55:58
+# Fork: 5 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/tto.rdf.ttl
+4,488 ops/min
+# Warmup Iteration   2: 5,708 ops/min
+# Warmup Iteration   3: 6,091 ops/min
+# Warmup Iteration   4: 5,955 ops/min
+# Warmup Iteration   5: 5,951 ops/min
+Iteration   1: 5,764 ops/min
+Iteration   2: 5,647 ops/min
+Iteration   3: 6,430 ops/min
+Iteration   4: 5,798 ops/min
+Iteration   5: DO TEAR DOWN
+6,482 ops/min
+
+
+Result "ru.avc.LoadListSaveBenchmark.ONT_withoutTransformations":
+  5,938 ±(99.9%) 0,232 ops/min [Average]
+  (min, avg, max) = (5,559, 5,938, 6,482), stdev = 0,310
+  CI (99.9%): [5,706, 6,170] (assumes normal distribution)
+
+
+# JMH version: 1.21
+# VM version: JDK 1.8.0_201, Java HotSpot(TM) 64-Bit Server VM, 25.201-b09
+# VM invoker: C:\Program Files\Java\jre1.8.0_201\bin\java.exe
+# VM options: <none>
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: ru.avc.LoadListSaveBenchmark.OWL
+# Parameters: (data = PIZZA)
+
+# Run progress: 80,00% complete, ETA 00:54:18
+# Fork: 1 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/pizza.ttl
+1550,447 ops/min
+# Warmup Iteration   2: 1916,226 ops/min
+# Warmup Iteration   3: 1989,606 ops/min
+# Warmup Iteration   4: 1996,987 ops/min
+# Warmup Iteration   5: 1984,807 ops/min
+Iteration   1: 2006,939 ops/min
+Iteration   2: 2006,023 ops/min
+Iteration   3: 2004,832 ops/min
+Iteration   4: 2007,823 ops/min
+Iteration   5: DO TEAR DOWN
+2019,491 ops/min
+
+# Run progress: 80,67% complete, ETA 00:52:27
+# Fork: 2 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/pizza.ttl
+1586,856 ops/min
+# Warmup Iteration   2: 1945,863 ops/min
+# Warmup Iteration   3: 1996,861 ops/min
+# Warmup Iteration   4: 2019,072 ops/min
+# Warmup Iteration   5: 2003,109 ops/min
+Iteration   1: 2042,506 ops/min
+Iteration   2: 2032,213 ops/min
+Iteration   3: 2035,267 ops/min
+Iteration   4: 2038,318 ops/min
+Iteration   5: DO TEAR DOWN
+2044,955 ops/min
+
+# Run progress: 81,33% complete, ETA 00:50:37
+# Fork: 3 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/pizza.ttl
+1580,187 ops/min
+# Warmup Iteration   2: 1964,107 ops/min
+# Warmup Iteration   3: 2014,104 ops/min
+# Warmup Iteration   4: 2026,601 ops/min
+# Warmup Iteration   5: 2018,658 ops/min
+Iteration   1: 2046,283 ops/min
+Iteration   2: 2039,730 ops/min
+Iteration   3: 2040,081 ops/min
+Iteration   4: 2043,963 ops/min
+Iteration   5: DO TEAR DOWN
+2047,481 ops/min
+
+# Run progress: 82,00% complete, ETA 00:48:47
+# Fork: 4 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/pizza.ttl
+1533,321 ops/min
+# Warmup Iteration   2: 1872,293 ops/min
+# Warmup Iteration   3: 1937,286 ops/min
+# Warmup Iteration   4: 1951,899 ops/min
+# Warmup Iteration   5: 1940,467 ops/min
+Iteration   1: 1961,161 ops/min
+Iteration   2: 1963,859 ops/min
+Iteration   3: 1966,213 ops/min
+Iteration   4: 1965,655 ops/min
+Iteration   5: DO TEAR DOWN
+1966,855 ops/min
+
+# Run progress: 82,67% complete, ETA 00:46:57
+# Fork: 5 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/pizza.ttl
+1568,638 ops/min
+# Warmup Iteration   2: 1917,169 ops/min
+# Warmup Iteration   3: 1980,016 ops/min
+# Warmup Iteration   4: 1988,790 ops/min
+# Warmup Iteration   5: 1974,841 ops/min
+Iteration   1: 2007,625 ops/min
+Iteration   2: 2001,111 ops/min
+Iteration   3: 2001,339 ops/min
+Iteration   4: 2002,122 ops/min
+Iteration   5: DO TEAR DOWN
+2007,410 ops/min
+
+
+Result "ru.avc.LoadListSaveBenchmark.OWL":
+  2011,970 ±(99.9%) 21,846 ops/min [Average]
+  (min, avg, max) = (1961,161, 2011,970, 2047,481), stdev = 29,164
+  CI (99.9%): [1990,124, 2033,817] (assumes normal distribution)
+
+
+# JMH version: 1.21
+# VM version: JDK 1.8.0_201, Java HotSpot(TM) 64-Bit Server VM, 25.201-b09
+# VM invoker: C:\Program Files\Java\jre1.8.0_201\bin\java.exe
+# VM options: <none>
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: ru.avc.LoadListSaveBenchmark.OWL
+# Parameters: (data = FAMILY)
+
+# Run progress: 83,33% complete, ETA 00:45:07
+# Fork: 1 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/family.ttl
+670,844 ops/min
+# Warmup Iteration   2: 877,892 ops/min
+# Warmup Iteration   3: 879,180 ops/min
+# Warmup Iteration   4: 885,872 ops/min
+# Warmup Iteration   5: 896,151 ops/min
+Iteration   1: 895,628 ops/min
+Iteration   2: 893,802 ops/min
+Iteration   3: 900,098 ops/min
+Iteration   4: 893,555 ops/min
+Iteration   5: DO TEAR DOWN
+897,649 ops/min
+
+# Run progress: 84,00% complete, ETA 00:43:17
+# Fork: 2 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/family.ttl
+680,452 ops/min
+# Warmup Iteration   2: 885,083 ops/min
+# Warmup Iteration   3: 878,449 ops/min
+# Warmup Iteration   4: 893,299 ops/min
+# Warmup Iteration   5: 896,421 ops/min
+Iteration   1: 898,381 ops/min
+Iteration   2: 893,764 ops/min
+Iteration   3: 895,441 ops/min
+Iteration   4: 893,888 ops/min
+Iteration   5: DO TEAR DOWN
+897,241 ops/min
+
+# Run progress: 84,67% complete, ETA 00:41:28
+# Fork: 3 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/family.ttl
+681,216 ops/min
+# Warmup Iteration   2: 889,789 ops/min
+# Warmup Iteration   3: 891,501 ops/min
+# Warmup Iteration   4: 905,630 ops/min
+# Warmup Iteration   5: 908,609 ops/min
+Iteration   1: 904,581 ops/min
+Iteration   2: 907,970 ops/min
+Iteration   3: 908,772 ops/min
+Iteration   4: 902,027 ops/min
+Iteration   5: DO TEAR DOWN
+913,785 ops/min
+
+# Run progress: 85,33% complete, ETA 00:39:39
+# Fork: 4 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/family.ttl
+686,688 ops/min
+# Warmup Iteration   2: 893,151 ops/min
+# Warmup Iteration   3: 897,739 ops/min
+# Warmup Iteration   4: 905,558 ops/min
+# Warmup Iteration   5: 909,934 ops/min
+Iteration   1: 911,302 ops/min
+Iteration   2: 910,371 ops/min
+Iteration   3: 914,979 ops/min
+Iteration   4: 906,823 ops/min
+Iteration   5: DO TEAR DOWN
+915,223 ops/min
+
+# Run progress: 86,00% complete, ETA 00:37:49
+# Fork: 5 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/family.ttl
+681,033 ops/min
+# Warmup Iteration   2: 887,536 ops/min
+# Warmup Iteration   3: 893,770 ops/min
+# Warmup Iteration   4: 904,436 ops/min
+# Warmup Iteration   5: 908,373 ops/min
+Iteration   1: 907,164 ops/min
+Iteration   2: 904,277 ops/min
+Iteration   3: 910,464 ops/min
+Iteration   4: 900,586 ops/min
+Iteration   5: DO TEAR DOWN
+915,635 ops/min
+
+
+Result "ru.avc.LoadListSaveBenchmark.OWL":
+  903,736 ±(99.9%) 5,681 ops/min [Average]
+  (min, avg, max) = (893,555, 903,736, 915,635), stdev = 7,584
+  CI (99.9%): [898,055, 909,417] (assumes normal distribution)
+
+
+# JMH version: 1.21
+# VM version: JDK 1.8.0_201, Java HotSpot(TM) 64-Bit Server VM, 25.201-b09
+# VM invoker: C:\Program Files\Java\jre1.8.0_201\bin\java.exe
+# VM options: <none>
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: ru.avc.LoadListSaveBenchmark.OWL
+# Parameters: (data = GALEN)
+
+# Run progress: 86,67% complete, ETA 00:36:00
+# Fork: 1 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/galen.ttl
+10,078 ops/min
+# Warmup Iteration   2: 12,455 ops/min
+# Warmup Iteration   3: 12,633 ops/min
+# Warmup Iteration   4: 11,323 ops/min
+# Warmup Iteration   5: 12,775 ops/min
+Iteration   1: 11,603 ops/min
+Iteration   2: 11,730 ops/min
+Iteration   3: 12,982 ops/min
+Iteration   4: 12,791 ops/min
+Iteration   5: DO TEAR DOWN
+12,898 ops/min
+
+# Run progress: 87,33% complete, ETA 00:34:16
+# Fork: 2 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/galen.ttl
+10,094 ops/min
+# Warmup Iteration   2: 12,732 ops/min
+# Warmup Iteration   3: 11,696 ops/min
+# Warmup Iteration   4: 12,683 ops/min
+# Warmup Iteration   5: 11,058 ops/min
+Iteration   1: 12,861 ops/min
+Iteration   2: 11,397 ops/min
+Iteration   3: 11,915 ops/min
+Iteration   4: 12,759 ops/min
+Iteration   5: DO TEAR DOWN
+12,786 ops/min
+
+# Run progress: 88,00% complete, ETA 00:32:31
+# Fork: 3 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/galen.ttl
+9,953 ops/min
+# Warmup Iteration   2: 12,838 ops/min
+# Warmup Iteration   3: 11,907 ops/min
+# Warmup Iteration   4: 12,622 ops/min
+# Warmup Iteration   5: 11,264 ops/min
+Iteration   1: 12,925 ops/min
+Iteration   2: 11,302 ops/min
+Iteration   3: 11,959 ops/min
+Iteration   4: 12,951 ops/min
+Iteration   5: DO TEAR DOWN
+12,831 ops/min
+
+# Run progress: 88,67% complete, ETA 00:30:46
+# Fork: 4 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/galen.ttl
+9,777 ops/min
+# Warmup Iteration   2: 12,738 ops/min
+# Warmup Iteration   3: 11,486 ops/min
+# Warmup Iteration   4: 11,888 ops/min
+# Warmup Iteration   5: 12,531 ops/min
+Iteration   1: 11,087 ops/min
+Iteration   2: 12,678 ops/min
+Iteration   3: 10,880 ops/min
+Iteration   4: 12,856 ops/min
+Iteration   5: DO TEAR DOWN
+12,511 ops/min
+
+# Run progress: 89,33% complete, ETA 00:29:01
+# Fork: 5 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/galen.ttl
+9,947 ops/min
+# Warmup Iteration   2: 12,359 ops/min
+# Warmup Iteration   3: 12,676 ops/min
+# Warmup Iteration   4: 11,043 ops/min
+# Warmup Iteration   5: 12,732 ops/min
+Iteration   1: 11,247 ops/min
+Iteration   2: 12,716 ops/min
+Iteration   3: 12,738 ops/min
+Iteration   4: 10,701 ops/min
+Iteration   5: DO TEAR DOWN
+11,261 ops/min
+
+
+Result "ru.avc.LoadListSaveBenchmark.OWL":
+  12,175 ±(99.9%) 0,582 ops/min [Average]
+  (min, avg, max) = (10,701, 12,175, 12,982), stdev = 0,778
+  CI (99.9%): [11,592, 12,757] (assumes normal distribution)
+
+
+# JMH version: 1.21
+# VM version: JDK 1.8.0_201, Java HotSpot(TM) 64-Bit Server VM, 25.201-b09
+# VM invoker: C:\Program Files\Java\jre1.8.0_201\bin\java.exe
+# VM options: <none>
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: ru.avc.LoadListSaveBenchmark.OWL
+# Parameters: (data = PS)
+
+# Run progress: 90,00% complete, ETA 00:27:15
+# Fork: 1 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/psychology.ttl
+59,332 ops/min
+# Warmup Iteration   2: 69,078 ops/min
+# Warmup Iteration   3: 77,528 ops/min
+# Warmup Iteration   4: 63,374 ops/min
+# Warmup Iteration   5: 56,567 ops/min
+Iteration   1: 73,605 ops/min
+Iteration   2: 73,073 ops/min
+Iteration   3: 53,416 ops/min
+Iteration   4: 73,008 ops/min
+Iteration   5: DO TEAR DOWN
+51,733 ops/min
+
+# Run progress: 90,67% complete, ETA 00:25:26
+# Fork: 2 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/psychology.ttl
+59,219 ops/min
+# Warmup Iteration   2: 65,725 ops/min
+# Warmup Iteration   3: 76,495 ops/min
+# Warmup Iteration   4: 65,454 ops/min
+# Warmup Iteration   5: 64,285 ops/min
+Iteration   1: 74,844 ops/min
+Iteration   2: 53,392 ops/min
+Iteration   3: 73,922 ops/min
+Iteration   4: 71,135 ops/min
+Iteration   5: DO TEAR DOWN
+49,627 ops/min
+
+# Run progress: 91,33% complete, ETA 00:23:37
+# Fork: 3 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/psychology.ttl
+58,467 ops/min
+# Warmup Iteration   2: 71,587 ops/min
+# Warmup Iteration   3: 76,771 ops/min
+# Warmup Iteration   4: 62,137 ops/min
+# Warmup Iteration   5: 57,851 ops/min
+Iteration   1: 74,359 ops/min
+Iteration   2: 51,849 ops/min
+Iteration   3: 76,390 ops/min
+Iteration   4: 72,454 ops/min
+Iteration   5: DO TEAR DOWN
+46,221 ops/min
+
+# Run progress: 92,00% complete, ETA 00:21:48
+# Fork: 4 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/psychology.ttl
+59,862 ops/min
+# Warmup Iteration   2: 71,680 ops/min
+# Warmup Iteration   3: 66,692 ops/min
+# Warmup Iteration   4: 62,483 ops/min
+# Warmup Iteration   5: 72,232 ops/min
+Iteration   1: 57,949 ops/min
+Iteration   2: 72,042 ops/min
+Iteration   3: 57,292 ops/min
+Iteration   4: 71,819 ops/min
+Iteration   5: DO TEAR DOWN
+53,657 ops/min
+
+# Run progress: 92,67% complete, ETA 00:19:59
+# Fork: 5 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/psychology.ttl
+61,384 ops/min
+# Warmup Iteration   2: 70,151 ops/min
+# Warmup Iteration   3: 77,409 ops/min
+# Warmup Iteration   4: 62,287 ops/min
+# Warmup Iteration   5: 61,237 ops/min
+Iteration   1: 73,816 ops/min
+Iteration   2: 56,317 ops/min
+Iteration   3: 73,505 ops/min
+Iteration   4: 73,067 ops/min
+Iteration   5: DO TEAR DOWN
+35,233 ops/min
+
+
+Result "ru.avc.LoadListSaveBenchmark.OWL":
+  63,749 ±(99.9%) 8,875 ops/min [Average]
+  (min, avg, max) = (35,233, 63,749, 76,390), stdev = 11,847
+  CI (99.9%): [54,874, 72,624] (assumes normal distribution)
+
+
+# JMH version: 1.21
+# VM version: JDK 1.8.0_201, Java HotSpot(TM) 64-Bit Server VM, 25.201-b09
+# VM invoker: C:\Program Files\Java\jre1.8.0_201\bin\java.exe
+# VM options: <none>
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: ru.avc.LoadListSaveBenchmark.OWL
+# Parameters: (data = HP)
+
+# Run progress: 93,33% complete, ETA 00:18:10
+# Fork: 1 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/hp-no-imports.fss.ttl
+7,609 ops/min
+# Warmup Iteration   2: 9,844 ops/min
+# Warmup Iteration   3: 9,900 ops/min
+# Warmup Iteration   4: 10,049 ops/min
+# Warmup Iteration   5: 10,075 ops/min
+Iteration   1: 10,068 ops/min
+Iteration   2: 10,095 ops/min
+Iteration   3: 10,084 ops/min
+Iteration   4: 10,099 ops/min
+Iteration   5: DO TEAR DOWN
+10,119 ops/min
+
+# Run progress: 94,00% complete, ETA 00:16:22
+# Fork: 2 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/hp-no-imports.fss.ttl
+7,639 ops/min
+# Warmup Iteration   2: 9,513 ops/min
+# Warmup Iteration   3: 9,815 ops/min
+# Warmup Iteration   4: 9,918 ops/min
+# Warmup Iteration   5: 9,997 ops/min
+Iteration   1: 10,003 ops/min
+Iteration   2: 9,988 ops/min
+Iteration   3: 10,000 ops/min
+Iteration   4: 10,012 ops/min
+Iteration   5: DO TEAR DOWN
+10,013 ops/min
+
+# Run progress: 94,67% complete, ETA 00:14:33
+# Fork: 3 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/hp-no-imports.fss.ttl
+7,944 ops/min
+# Warmup Iteration   2: 9,880 ops/min
+# Warmup Iteration   3: 10,233 ops/min
+# Warmup Iteration   4: 10,248 ops/min
+# Warmup Iteration   5: 10,249 ops/min
+Iteration   1: 10,304 ops/min
+Iteration   2: 10,261 ops/min
+Iteration   3: 10,251 ops/min
+Iteration   4: 10,288 ops/min
+Iteration   5: DO TEAR DOWN
+10,297 ops/min
+
+# Run progress: 95,33% complete, ETA 00:12:45
+# Fork: 4 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/hp-no-imports.fss.ttl
+7,791 ops/min
+# Warmup Iteration   2: 9,859 ops/min
+# Warmup Iteration   3: 10,036 ops/min
+# Warmup Iteration   4: 10,063 ops/min
+# Warmup Iteration   5: 10,044 ops/min
+Iteration   1: 10,043 ops/min
+Iteration   2: 10,130 ops/min
+Iteration   3: 10,095 ops/min
+Iteration   4: 10,084 ops/min
+Iteration   5: DO TEAR DOWN
+10,104 ops/min
+
+# Run progress: 96,00% complete, ETA 00:10:56
+# Fork: 5 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/hp-no-imports.fss.ttl
+7,805 ops/min
+# Warmup Iteration   2: 9,692 ops/min
+# Warmup Iteration   3: 9,750 ops/min
+# Warmup Iteration   4: 10,067 ops/min
+# Warmup Iteration   5: 10,117 ops/min
+Iteration   1: 10,136 ops/min
+Iteration   2: 10,141 ops/min
+Iteration   3: 10,127 ops/min
+Iteration   4: 10,164 ops/min
+Iteration   5: DO TEAR DOWN
+10,162 ops/min
+
+
+Result "ru.avc.LoadListSaveBenchmark.OWL":
+  10,123 ±(99.9%) 0,071 ops/min [Average]
+  (min, avg, max) = (9,988, 10,123, 10,304), stdev = 0,095
+  CI (99.9%): [10,051, 10,194] (assumes normal distribution)
+
+
+# JMH version: 1.21
+# VM version: JDK 1.8.0_201, Java HotSpot(TM) 64-Bit Server VM, 25.201-b09
+# VM invoker: C:\Program Files\Java\jre1.8.0_201\bin\java.exe
+# VM options: <none>
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: ru.avc.LoadListSaveBenchmark.OWL
+# Parameters: (data = TTO)
+
+# Run progress: 96,67% complete, ETA 00:09:07
+# Fork: 1 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/tto.rdf.ttl
+4,090 ops/min
+# Warmup Iteration   2: 5,021 ops/min
+# Warmup Iteration   3: 4,940 ops/min
+# Warmup Iteration   4: 5,410 ops/min
+# Warmup Iteration   5: 5,230 ops/min
+Iteration   1: 5,534 ops/min
+Iteration   2: 5,302 ops/min
+Iteration   3: 5,497 ops/min
+Iteration   4: 5,242 ops/min
+Iteration   5: DO TEAR DOWN
+5,534 ops/min
+
+# Run progress: 97,33% complete, ETA 00:07:18
+# Fork: 2 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/tto.rdf.ttl
+3,834 ops/min
+# Warmup Iteration   2: 4,433 ops/min
+# Warmup Iteration   3: 5,289 ops/min
+# Warmup Iteration   4: 5,347 ops/min
+# Warmup Iteration   5: 5,113 ops/min
+Iteration   1: 5,399 ops/min
+Iteration   2: 5,118 ops/min
+Iteration   3: 5,301 ops/min
+Iteration   4: 5,218 ops/min
+Iteration   5: DO TEAR DOWN
+5,367 ops/min
+
+# Run progress: 98,00% complete, ETA 00:05:28
+# Fork: 3 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/tto.rdf.ttl
+3,904 ops/min
+# Warmup Iteration   2: 4,794 ops/min
+# Warmup Iteration   3: 4,870 ops/min
+# Warmup Iteration   4: 5,020 ops/min
+# Warmup Iteration   5: 5,399 ops/min
+Iteration   1: 5,221 ops/min
+Iteration   2: 5,456 ops/min
+Iteration   3: 5,218 ops/min
+Iteration   4: 5,467 ops/min
+Iteration   5: DO TEAR DOWN
+5,188 ops/min
+
+# Run progress: 98,67% complete, ETA 00:03:39
+# Fork: 4 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/tto.rdf.ttl
+3,965 ops/min
+# Warmup Iteration   2: 4,989 ops/min
+# Warmup Iteration   3: 4,617 ops/min
+# Warmup Iteration   4: 5,273 ops/min
+# Warmup Iteration   5: 5,391 ops/min
+Iteration   1: 5,184 ops/min
+Iteration   2: 5,346 ops/min
+Iteration   3: 5,195 ops/min
+Iteration   4: 5,410 ops/min
+Iteration   5: DO TEAR DOWN
+5,149 ops/min
+
+# Run progress: 99,33% complete, ETA 00:01:49
+# Fork: 5 of 5
+# Warmup Iteration   1: Do Setup
+DO SETUP. Source=file:/G:/work/ont-api.wiki/src/main/resources/tto.rdf.ttl
+4,079 ops/min
+# Warmup Iteration   2: 4,464 ops/min
+# Warmup Iteration   3: 5,159 ops/min
+# Warmup Iteration   4: 5,223 ops/min
+# Warmup Iteration   5: 5,422 ops/min
+Iteration   1: 5,444 ops/min
+Iteration   2: 5,291 ops/min
+Iteration   3: 5,482 ops/min
+Iteration   4: 5,273 ops/min
+Iteration   5: DO TEAR DOWN
+5,535 ops/min
+
+
+Result "ru.avc.LoadListSaveBenchmark.OWL":
+  5,335 ±(99.9%) 0,100 ops/min [Average]
+  (min, avg, max) = (5,118, 5,335, 5,535), stdev = 0,133
+  CI (99.9%): [5,235, 5,435] (assumes normal distribution)
+
+
+# Run complete. Total time: 04:34:39
+
+REMEMBER: The numbers below are just data. To gain reusable insights, you need to follow up on
+why the numbers are the way they are. Use profilers (see -prof, -lprof), design factorial
+experiments, perform baseline and negative tests that provide experimental control, make sure
+the benchmarking environment is safe on JVM/OS/HW level, ask for reviews from the domain experts.
+Do not assume the numbers tell you what you want them to tell.
+
+Benchmark                                             (data)   Mode  Cnt        Score        Error    Units
+ListAxiomsBenchmark.listAxioms                     PIZZA_ONT  thrpt   25  7469136,863 ± 393675,314  ops/min
+ListAxiomsBenchmark.listAxioms                    FAMILY_ONT  thrpt   25  2932195,198 ± 128605,130  ops/min
+ListAxiomsBenchmark.listAxioms                     GALEN_ONT  thrpt   25    32263,301 ±   1169,203  ops/min
+ListAxiomsBenchmark.listAxioms                        PS_ONT  thrpt   25   193457,238 ±   6716,591  ops/min
+ListAxiomsBenchmark.listAxioms                        HP_ONT  thrpt   25    21138,300 ±    864,335  ops/min
+ListAxiomsBenchmark.listAxioms                       TTO_ONT  thrpt   25     8716,031 ±    279,796  ops/min
+ListAxiomsBenchmark.listAxioms                     PIZZA_OWL  thrpt   25  6654042,250 ± 124861,737  ops/min
+ListAxiomsBenchmark.listAxioms                    FAMILY_OWL  thrpt   25  2384437,721 ±  53021,697  ops/min
+ListAxiomsBenchmark.listAxioms                     GALEN_OWL  thrpt   25    23400,774 ±    504,230  ops/min
+ListAxiomsBenchmark.listAxioms                        PS_OWL  thrpt   25   105146,003 ±    287,831  ops/min
+ListAxiomsBenchmark.listAxioms                        HP_OWL  thrpt   25    11735,047 ±    324,732  ops/min
+ListAxiomsBenchmark.listAxioms                       TTO_OWL  thrpt   25     5195,202 ±    155,423  ops/min
+LoadListSaveBenchmark.ONT_withTransformations          PIZZA  thrpt   25     2384,996 ±      7,424  ops/min
+LoadListSaveBenchmark.ONT_withTransformations         FAMILY  thrpt   25      998,377 ±     10,405  ops/min
+LoadListSaveBenchmark.ONT_withTransformations          GALEN  thrpt   25       12,131 ±      0,206  ops/min
+LoadListSaveBenchmark.ONT_withTransformations             PS  thrpt   25      104,532 ±      2,628  ops/min
+LoadListSaveBenchmark.ONT_withTransformations             HP  thrpt   25       10,380 ±      0,241  ops/min
+LoadListSaveBenchmark.ONT_withTransformations            TTO  thrpt   25        5,619 ±      0,179  ops/min
+LoadListSaveBenchmark.ONT_withoutTransformations       PIZZA  thrpt   25     2865,305 ±     22,461  ops/min
+LoadListSaveBenchmark.ONT_withoutTransformations      FAMILY  thrpt   25     1126,843 ±      7,213  ops/min
+LoadListSaveBenchmark.ONT_withoutTransformations       GALEN  thrpt   25       14,329 ±      0,170  ops/min
+LoadListSaveBenchmark.ONT_withoutTransformations          PS  thrpt   25      112,392 ±      0,714  ops/min
+LoadListSaveBenchmark.ONT_withoutTransformations          HP  thrpt   25       11,446 ±      0,270  ops/min
+LoadListSaveBenchmark.ONT_withoutTransformations         TTO  thrpt   25        5,938 ±      0,232  ops/min
+LoadListSaveBenchmark.OWL                              PIZZA  thrpt   25     2011,970 ±     21,846  ops/min
+LoadListSaveBenchmark.OWL                             FAMILY  thrpt   25      903,736 ±      5,681  ops/min
+LoadListSaveBenchmark.OWL                              GALEN  thrpt   25       12,175 ±      0,582  ops/min
+LoadListSaveBenchmark.OWL                                 PS  thrpt   25       63,749 ±      8,875  ops/min
+LoadListSaveBenchmark.OWL                                 HP  thrpt   25       10,123 ±      0,071  ops/min
+LoadListSaveBenchmark.OWL                                TTO  thrpt   25        5,335 ±      0,100  ops/min
