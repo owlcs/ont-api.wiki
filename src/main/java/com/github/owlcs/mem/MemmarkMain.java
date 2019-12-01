@@ -19,7 +19,9 @@ import com.github.owlcs.GraphInfo;
 import com.github.owlcs.TestData;
 import com.github.owlcs.ToolsRunner;
 import com.github.owlcs.ontapi.OntGraphUtils;
+import com.github.owlcs.ontapi.OntologyManager;
 import com.github.owlcs.ontapi.config.OntConfig;
+import com.github.owlcs.tdb.TDB2Managers;
 import org.apache.commons.lang3.StringUtils;
 import org.apache.jena.graph.Graph;
 import org.apache.jena.mem.GraphMem;
@@ -38,7 +40,7 @@ import java.util.stream.Stream;
 /**
  * The main class to run memmarks for {@link TestData test data}.
  * Example:
- * {@code $java -jar target\benchmarks.jar -mem=true -mem.iter=5 -mem.data=PS -mem.graph=true > out\output.txt}
+ * {@code $java -jar target\benchmarks.jar -mem=true -mem.iter=5 -mem.data=PS -mem.graph=true -mem.tdb=true > out\output.txt}
  * <p>
  * Created by @szz on 17.09.2019.
  *
@@ -60,30 +62,16 @@ public class MemmarkMain {
      * Optional, the default value {@code false}:
      */
     public static final String WITH_GRAPH_KEY = "-mem.graph";
+    /**
+     * Optional, the default value {@code false}:
+     */
+    public static final String WITH_TDB_KEY = "-mem.tdb";
 
     /**
      * @param args a program inputs
      */
     public static void main(String... args) {
         runAll(args);
-    }
-
-    private static int getIterArg(String... args) {
-        String res = parseArgs(ITER_KEY, false, args);
-        return res == null ? DEFAULT_ITERATIONS_NUMBER : Integer.parseInt(res);
-    }
-
-    private static Collection<TestData> getDataArg(String... args) {
-        String res = parseArgs(DATA_KEY, false, args);
-        if (res == null) {
-            return Arrays.asList(TestData.values());
-        }
-        return Arrays.stream(res.split("[;,]\\s*")).map(TestData::get).distinct().collect(Collectors.toList());
-    }
-
-    private static boolean withGraph(String... args) {
-        String res = parseArgs(WITH_GRAPH_KEY, false, args);
-        return Boolean.parseBoolean(res);
     }
 
     /**
@@ -104,24 +92,55 @@ public class MemmarkMain {
         int num = getIterArg(args);
         Collection<TestData> data = getDataArg(args);
         boolean withGraph = withGraph(args);
+        boolean withTDB = withTDB(args);
         System.out.println();
         System.out.println("Memorymark");
         int pid = MemCollector.getCurrentProcessID();
         System.out.println("# The program pid: " + pid);
         System.out.println("# Iterations: " + num);
         System.out.println("# Test data: " + data);
-        Duration d = WithDuration.exec(() -> runAll(System.out, data, num, withGraph)).getDuration();
+        Duration d = WithDuration.exec(() -> runAll(System.out, data, num, withGraph, withTDB)).getDuration();
         System.out.println();
         System.out.println("# Run complete. Total time: " + UnitOfMeasure.toHumanTime(d));
         System.out.println();
     }
 
-    public static void runAll(PrintStream out, Collection<TestData> data, int num, boolean withGraph) {
+    private static int getIterArg(String... args) {
+        String res = parseArgs(ITER_KEY, false, args);
+        return res == null ? DEFAULT_ITERATIONS_NUMBER : Integer.parseInt(res);
+    }
+
+    private static Collection<TestData> getDataArg(String... args) {
+        String res = parseArgs(DATA_KEY, false, args);
+        if (res == null) {
+            return Arrays.asList(TestData.values());
+        }
+        return Arrays.stream(res.split("[;,]\\s*")).map(TestData::get).distinct().collect(Collectors.toList());
+    }
+
+    private static boolean withGraph(String... args) {
+        String res = parseArgs(WITH_GRAPH_KEY, false, args);
+        return Boolean.parseBoolean(res);
+    }
+
+    private static boolean withTDB(String... args) {
+        String res = parseArgs(WITH_TDB_KEY, false, args);
+        return Boolean.parseBoolean(res);
+    }
+
+    public static void runAll(PrintStream out,
+                              Collection<TestData> data,
+                              int num,
+                              boolean withGraph,
+                              boolean withTDB) {
         for (TestData d : data) {
             collectProcessesStats(out, d, Mode.OWLAPI, num);
             collectProcessesStats(out, d, Mode.ONTAPI, num);
             if (withGraph) {
                 collectProcessesStats(out, d, Mode.GRAPH, num);
+            }
+            if (withTDB) {
+                collectProcessesStats(out, d, Mode.ONTAPI_WITH_TDB, num);
             }
         }
     }
@@ -220,7 +239,11 @@ public class MemmarkMain {
      * Input parameter.
      */
     public enum Mode {
-        GRAPH("RawGraph"), ONTAPI("ONT-API"), OWLAPI("OWL-API");
+        GRAPH("RawGraph"),
+        ONTAPI("ONT-API"),
+        ONTAPI_WITH_TDB("ONT-API-TDB"),
+        OWLAPI("OWL-API"),
+        ;
         private final String label;
 
         Mode(String label) {
@@ -299,10 +322,21 @@ public class MemmarkMain {
         }
 
         private static OWLOntologyManager createOWLManager(Mode mode) {
-            if (Mode.OWLAPI == mode) {
-                return org.semanticweb.owlapi.apibinding.OWLManager.createOWLOntologyManager();
+            switch (mode) {
+                case OWLAPI:
+                    return org.semanticweb.owlapi.apibinding.OWLManager.createOWLOntologyManager();
+                case ONTAPI_WITH_TDB:
+                    return configure(TDB2Managers.createOntologyManager());
+                case ONTAPI:
+                    return configure(com.github.owlcs.ontapi.OntManagers.createONT());
+                default:
+                    throw new IllegalArgumentException("Illegal mode: " + mode);
             }
-            return com.github.owlcs.ontapi.OntManagers.createONT();
+        }
+
+        private static OntologyManager configure(OntologyManager m) {
+            m.getOntologyConfigurator().setPerformTransformation(false);
+            return m;
         }
 
         private static TestData getTestData(String... args) {
