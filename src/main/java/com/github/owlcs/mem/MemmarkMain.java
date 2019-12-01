@@ -285,9 +285,8 @@ public class MemmarkMain {
                 expected = GraphInfo.get(data);
                 name = "triples";
             } else {
-                boolean useOWL = Mode.OWLAPI.equals(mode);
-                actual = createOWLManager(useOWL).loadOntologyFromOntologyDocument(src).getAxiomCount();
-                expected = AxiomsInfo.get(data, useOWL);
+                actual = createOWLManager(mode).loadOntologyFromOntologyDocument(src).getAxiomCount();
+                expected = AxiomsInfo.get(data, Mode.OWLAPI.equals(mode));
                 name = "axioms";
             }
 
@@ -299,8 +298,8 @@ public class MemmarkMain {
             }
         }
 
-        private static OWLOntologyManager createOWLManager(boolean owl) {
-            if (owl) {
+        private static OWLOntologyManager createOWLManager(Mode mode) {
+            if (Mode.OWLAPI == mode) {
                 return org.semanticweb.owlapi.apibinding.OWLManager.createOWLOntologyManager();
             }
             return com.github.owlcs.ontapi.OntManagers.createONT();
