@@ -1,35 +1,8 @@
-To use ONT-API-__2.0.0__ use `git clone` and `mvn install` commands, then update your pom. For 2.x there is no maven release still.
-To use ONT-API-__1.4.2__ insert into your pom.xml the following [maven](https://search.maven.org/#search%7Cga%7C1%7Cg%3A%22ru.avicomp%22%20a%3A%22ontapi%22) dependency: 
+To use ONT-API-__2.0.0__, please run the commands `git clone` and `mvn install`. 
 
-    <dependency>
-         <groupId>ru.avicomp</groupId>
-         <artifactId>ontapi</artifactId>
-         <version>1.4.2</version>
-    </dependency>
+Currently, there is no maven-central release for v __2.x.x__, but it is being prepared (see https://issues.sonatype.org/browse/OSSRH-53478), and will be available soon.
 
-or
-
-    <repositories>
-        <repository>
-            <id>snapshots-repo</id>
-            <url>https://oss.sonatype.org/content/repositories/snapshots</url>
-            <releases>
-                <enabled>false</enabled>
-            </releases>
-            <snapshots>
-                <enabled>true</enabled>
-            </snapshots>
-        </repository>
-    </repositories>
-    <dependency>
-         <groupId>ru.avicomp</groupId>
-         <artifactId>ontapi</artifactId>
-         <version>1.4.3-SNAPSHOT</version>
-    </dependency>
-    
-The last snippet is for ongoing snapshot version (from the repository: [sonatype/snapshots](https://oss.sonatype.org/content/repositories/snapshots/com/github/owlcs/ontapi/)). 
-Also, the builds are available through https://jitpack.io/ repo.
-
+For some additional info about ONT-API-__1.x.x__ please visit the old wiki page: https://github.com/avicomp/ont-api/wiki/Maven
 
 **History and release notes:**
 * _1.4.2_
@@ -82,15 +55,15 @@ Also, the builds are available through https://jitpack.io/ repo.
     * Basic dependencies: jena 3.7.0 (jena-arq), owl-api 5.1.4 (owlapi-api)   
 * _1.2.0_
     * Basic dependencies: jena 3.6.0 (jena-arq), owl-api 5.1.4 (owlapi-api)    
-    * Remove owlapi-impl dependency ([issue #10](https://github.com/avicomp/ont-api/issues/10))
+    * Remove owlapi-impl dependency ([avc#10](https://github.com/avicomp/ont-api/issues/10))
     * Bugfixing and minor features
 * _1.1.0_
     * Basic dependencies: jena 3.6.0 (jena-arq), owl-api 5.1.4 (owlapi-api, owlapi-impl)    
-    * Remove other OWL-API dependencies ([issue #9](https://github.com/avicomp/ont-api/issues/9)): _To enable that OWL-API features you need to insert corresponding dependencies to your pom.xml. E.g.: to have possibility to read/write in OWL/RDF syntax, the maven dependency net.sourceforge.owlapi:owlapi-parsers:5.X.X should be spelled out._
+    * Remove other OWL-API dependencies ([avc#9](https://github.com/avicomp/ont-api/issues/9)): _To enable that OWL-API features you need to insert corresponding dependencies to your pom.xml. E.g.: to have possibility to read/write in OWL/RDF syntax, the maven dependency net.sourceforge.owlapi:owlapi-parsers:5.X.X should be spelled out._
     * Refactoring internal mechanisms and interfaces, add cache (caffeine)
     * Other minor bugfixing and features.
 * _1.0.1_ 
-    * Possibility to pass graph directly to manager ([issue #3](https://github.com/avicomp/ont-api/issues/3))
+    * Possibility to pass graph directly to manager ([avc#3](https://github.com/avicomp/ont-api/issues/3))
     * Other bugfixing and minor features
 * _1.0.0_ 
     * Initial release. 
