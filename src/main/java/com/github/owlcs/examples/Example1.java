@@ -15,7 +15,7 @@
 package com.github.owlcs.examples;
 
 import com.github.owlcs.ontapi.OntManagers;
-import com.github.owlcs.ontapi.OntologyModel;
+import com.github.owlcs.ontapi.Ontology;
 import org.apache.jena.rdf.model.Model;
 import org.apache.jena.vocabulary.RDFS;
 import org.semanticweb.owlapi.model.*;
@@ -43,7 +43,7 @@ public class Example1 {
         // =====================================
         // Interacting using jena-API interface:
         // =====================================
-        Model model = ((OntologyModel) ontology).asGraphModel();
+        Model model = ((Ontology) ontology).asGraphModel();
         model.createResource("second-class").addProperty(RDFS.subClassOf, model.createResource("first-class"));
 
         // =================

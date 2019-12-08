@@ -1,8 +1,8 @@
 To use ONT-API-__2.0.0__, please run the commands `git clone` and `mvn install`. 
 
-Currently, there is no maven-central release for v __2.x.x__, but it is being prepared (see https://issues.sonatype.org/browse/OSSRH-53478), and will be available soon.
+Currently, there is no maven-central release for v __2.x.x__, but it is being prepared and will be available soon.
 
-For some additional info about ONT-API-__1.x.x__ please visit the old wiki page: https://github.com/avicomp/ont-api/wiki/Maven
+For more info about ONT-API-__1.x.x__ please visit the old wiki page: https://github.com/avicomp/ont-api/wiki/Maven
 
 **History and release notes:**
 * _1.4.2_

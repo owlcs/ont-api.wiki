@@ -1,8 +1,8 @@
 * The root of project (package __[com.github.owlcs.ontapi](https://github.com/owlcs/ont-api/tree/master/src/main/java/com/github/owlcs/ontapi)__) contains the core classes. 
 Some of them are:
     * _OntManagers_ - the factory access point to the ONT-API `OWLOntologyManager` and also to the default OWL-API-impl if it is present in dependencies.
-    * _OntologyManager_ is an extended __org.semanticweb.owlapi.model.OWLOntologyManager__ with access to overridden _OWLOntology_  - _OntologyModel_. 
-    * _OntologyModel_ is an extended __org.semanticweb.owlapi.model.OWLOntology__ with the method to get [RDF Graph Model](https://github.com/apache/jena/blob/master/jena-core/src/main/java/org/apache/jena/rdf/model/Model.java) shadow and the methods to manage axioms cache.
+    * _OntologyManager_ is an extended __org.semanticweb.owlapi.model.OWLOntologyManager__ with access to overridden _OWLOntology_  - _Ontology_. 
+    * _Ontology_ is an extended __org.semanticweb.owlapi.model.OWLOntology__ with the method to get [RDF Graph Model](https://github.com/apache/jena/blob/master/jena-core/src/main/java/org/apache/jena/rdf/model/Model.java) shadow and the methods to manage axioms cache.
     * _OntologyFactory_ is an extended __org.semanticweb.owlapi.model.OWLOntologyFactory__, the point to create and load (read) ontologies from a source.
     * _OntFormat_ - is the bridge between __org.apache.jena.riot.Lang__ and __org.semanticweb.owlapi.model.OWLDocumentFormat__, an enum containing 22 constants reflecting supported syntaxes. 
 * Package __[com.github.owlcs.ontapi.internal](https://github.com/owlcs/ont-api/tree/master/src/main/java/com/github/owlcs/ontapi/internal)__ contains Axiom Translators (a collection of triples-to-axioms and axiom-to-triples mappings), technical interfaces and some helpers. Some of the important classes are:

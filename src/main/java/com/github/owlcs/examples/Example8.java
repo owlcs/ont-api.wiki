@@ -15,8 +15,8 @@
 package com.github.owlcs.examples;
 
 import com.github.owlcs.ontapi.OntManagers;
+import com.github.owlcs.ontapi.Ontology;
 import com.github.owlcs.ontapi.OntologyManager;
-import com.github.owlcs.ontapi.OntologyModel;
 import org.apache.jena.query.QueryExecution;
 import org.apache.jena.query.QueryExecutionFactory;
 import org.apache.jena.query.QueryFactory;
@@ -37,7 +37,7 @@ public class Example8 {
         OWLDataFactory df = m.getOWLDataFactory();
 
         // Interacting with OWL-API interfaces: assembly the ontology:
-        OntologyModel o = m.createOntology(IRI.create(uri));
+        Ontology o = m.createOntology(IRI.create(uri));
         OWLAnnotationProperty a1 = df.getOWLAnnotationProperty(IRI.create(ns, "prop1"));
         OWLAnnotationProperty a2 = df.getOWLAnnotationProperty(IRI.create(ns, "prop2"));
         OWLClass c1 = df.getOWLClass(IRI.create(ns, "class1"));

@@ -15,8 +15,8 @@
 package com.github.owlcs.examples;
 
 import com.github.owlcs.ontapi.OntManagers;
+import com.github.owlcs.ontapi.Ontology;
 import com.github.owlcs.ontapi.OntologyManager;
-import com.github.owlcs.ontapi.OntologyModel;
 import org.apache.jena.rdf.model.Model;
 
 import java.io.ByteArrayInputStream;
@@ -34,7 +34,7 @@ public class Example5 {
                 "ClassAssertion(<http://test.org/simple#class1> <http://test.org/simple#individual>))";
         InputStream in = new ByteArrayInputStream(functionalSyntaxString.getBytes(StandardCharsets.UTF_8));
         OntologyManager manager = OntManagers.createONT();
-        OntologyModel ontology = manager.loadOntologyFromOntologyDocument(in);
+        Ontology ontology = manager.loadOntologyFromOntologyDocument(in);
         Model model = ontology.asGraphModel();
         model.write(System.out, "ttl");
     }

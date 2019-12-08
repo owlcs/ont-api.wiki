@@ -15,8 +15,8 @@
 package com.github.owlcs.examples;
 
 import com.github.owlcs.ontapi.OntManagers;
+import com.github.owlcs.ontapi.Ontology;
 import com.github.owlcs.ontapi.OntologyManager;
-import com.github.owlcs.ontapi.OntologyModel;
 import org.apache.jena.graph.Triple;
 import org.semanticweb.owlapi.apibinding.OWLManager;
 import org.semanticweb.owlapi.model.*;
@@ -44,8 +44,8 @@ public class Example6 {
                 df.getOWLNamedIndividual(IRI.create(uri + "#", "individual")));
         owlOntology.add(classAssertion);
         // Copy from OWL- to ONT-Manager.
-        // This will produce an OWL-ontology (OntologyModel) with a jena Graph inside:
-        OntologyModel ontOntology = ontManager.copyOntology(owlOntology, OntologyCopy.DEEP);
+        // This will produce an OWL-ontology (Ontology) with a jena Graph inside:
+        Ontology ontOntology = ontManager.copyOntology(owlOntology, OntologyCopy.DEEP);
         // Print all triples from the inner graph:
         ontOntology.asGraphModel().getGraph().find(Triple.ANY).forEachRemaining(System.out::println);
         // Print all axioms:

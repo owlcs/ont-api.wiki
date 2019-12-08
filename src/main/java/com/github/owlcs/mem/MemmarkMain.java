@@ -183,10 +183,10 @@ public class MemmarkMain {
 
     @SuppressWarnings("SameParameterValue")
     private static String format(TestData data, Mode mode, String prefix, String value) {
-        return String.format("[%s][%s]%s%s",
+        return String.format("[%s]%s%s%s",
                 StringUtils.leftPad(data.name(), 6),
-                mode.getLabel(),
-                StringUtils.rightPad("\t\t" + prefix + ":", 42),
+                StringUtils.rightPad("[" + mode.getLabel() + "]", 16),
+                StringUtils.rightPad(prefix + ":", 42),
                 value);
     }
 

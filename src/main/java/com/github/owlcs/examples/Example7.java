@@ -15,8 +15,8 @@
 package com.github.owlcs.examples;
 
 import com.github.owlcs.ontapi.OntManagers;
+import com.github.owlcs.ontapi.Ontology;
 import com.github.owlcs.ontapi.OntologyManager;
-import com.github.owlcs.ontapi.OntologyModel;
 import org.apache.jena.ontology.OntModel;
 import org.apache.jena.ontology.OntModelSpec;
 import org.apache.jena.rdf.model.ModelFactory;
@@ -41,7 +41,7 @@ public class Example7 {
 
         // Pass to ONT-API
         OntologyManager manager = OntManagers.createONT();
-        OntologyModel ontology = manager.addOntology(o1.getGraph());
+        Ontology ontology = manager.addOntology(o1.getGraph());
 
         // expected: two class-declarations:
         ontology.axioms(Imports.INCLUDED).forEach(System.out::println);

@@ -15,7 +15,7 @@ _All examples (with except of two last) are available in this wiki itself (just 
 #### <a name="ex1"></a>  1) Using both OWL-API (structural) and Jena (RDF graph model) interfaces together. ###
 Basic OWL-API and Jena Model API functionality in one place. 
 Note that the `manager` instance is actually [com.github.owlcs.ontapi.OntologyManager](https://github.com/owlcs/ont-api/blob/master/src/main/java/com/github/owlcs/ontapi/OntologyManager.java), 
-and the `ontology` instance is [com.github.owlcs.ontapi.OntologyModel](https://github.com/owlcs/ont-api/blob/master/src/main/java/com/github/owlcs/ontapi/OntologyModel.java).  
+and the `ontology` instance is [com.github.owlcs.ontapi.Ontology](https://github.com/owlcs/ont-api/blob/master/src/main/java/com/github/owlcs/ontapi/Ontology.java).  
 
         // Getting manager:
         OWLOntologyManager manager = OntManagers.createONT();
@@ -33,7 +33,7 @@ and the `ontology` instance is [com.github.owlcs.ontapi.OntologyModel](https://g
         // =====================================
         // Interacting using jena-API interface:
         // =====================================
-        Model model = ((OntologyModel)ontology).asGraphModel();
+        Model model = ((Ontology)ontology).asGraphModel();
         model.createResource("second-class").addProperty(RDFS.subClassOf, model.createResource("first-class"));
 
         // =================
@@ -49,7 +49,7 @@ and the `ontology` instance is [com.github.owlcs.ontapi.OntologyModel](https://g
 
 #### <a name="ex2"></a> 2) ONT-API RDF Model interface:
 Our `com.github.owlcs.ontapi.OntologyManager` contains methods to create and load `org.apache.jena.rdf.model.Model` directly, 
-that is a shortening of the standard way through `com.github.owlcs.ontapi.OntologyModel` interface:
+that is a shortening of the standard way through `com.github.owlcs.ontapi.Ontology` interface:
 
         // getting manager:
         OntologyManager manager = OntManagers.createONT();
@@ -112,7 +112,7 @@ Since ONT-API is OWL-API, all standard means of OWL-API are supported as well, i
                 "ClassAssertion(<http://test.org/simple#class1> <http://test.org/simple#individual>))";
         InputStream in = new ByteArrayInputStream(functionalSyntaxString.getBytes(StandardCharsets.UTF_8));
         OntologyManager manager = OntManagers.createONT();
-        OntologyModel ontology = manager.loadOntologyFromOntologyDocument(in);
+        Ontology ontology = manager.loadOntologyFromOntologyDocument(in);
         Model model = ontology.asGraphModel();
         model.write(System.out, "ttl");
 
@@ -141,8 +141,8 @@ The only good reason for such a mixing is performance.
                 df.getOWLNamedIndividual(IRI.create(uri + "#", "individual")));
         owlOntology.add(classAssertion);
         // Copy from OWL- to ONT-Manager.
-        // This will produce an OWL-ontology (OntologyModel) with a jena Graph inside:
-        OntologyModel ontOntology = ontManager.copyOntology(owlOntology, OntologyCopy.DEEP);
+        // This will produce an OWL-ontology (Ontology) with a jena Graph inside:
+        Ontology ontOntology = ontManager.copyOntology(owlOntology, OntologyCopy.DEEP);
         // Print all triples from the inner graph:
         ontOntology.asGraphModel().getGraph().find(Triple.ANY).forEachRemaining(System.out::println);
         // Print all axioms:
@@ -171,7 +171,7 @@ like round-tripping or piped-stream-based way.
 
         // Pass to ONT-API
         OntologyManager manager = OntManagers.createONT();
-        OntologyModel ontology = manager.addOntology(o1.getGraph());
+        Ontology ontology = manager.addOntology(o1.getGraph());
 
         // expected: two class-declarations:
         ontology.axioms(Imports.INCLUDED).forEach(System.out::println);
@@ -192,7 +192,7 @@ Since ONT-API is a RDF-centric OWL-API implementation, Jena-ARQ is working:
         OWLDataFactory df = m.getOWLDataFactory();
 
         // Interacting with OWL-API interfaces: assembly the ontology:
-        OntologyModel o = m.createOntology(IRI.create(uri));
+        Ontology o = m.createOntology(IRI.create(uri));
         OWLAnnotationProperty a1 = df.getOWLAnnotationProperty(IRI.create(ns, "prop1"));
         OWLAnnotationProperty a2 = df.getOWLAnnotationProperty(IRI.create(ns, "prop2"));
         OWLClass c1 = df.getOWLClass(IRI.create(ns, "class1"));
