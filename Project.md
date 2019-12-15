@@ -14,11 +14,11 @@ Some of them are:
 for _OntLoaderConfiguration_ and _OntWriterConfiguration_.
     * _OntLoaderConfiguration_ - overridden __org.semanticweb.owlapi.model.OWLOntologyLoaderConfiguration__ with new ONT-API options to manage axiom reading and loading behaviour.
     * _OntWriterConfiguration_ - overridden __org.semanticweb.owlapi.model.OWLOntologyWriterConfiguration__ with new ONT-API options to manage axiom whiting.
-* Package __[com.github.owlcs.ontapi.jena](https://github.com/owlcs/ont-api/tree/master/src/main/java/com/github/owlcs/ontapi/jena)__ is a separated subsystem with a main class _com.github.owlcs.ontapi.jena.model.OntGraphModel_ 
+* Package __[com.github.owlcs.ontapi.jena](https://github.com/owlcs/ont-api/tree/master/src/main/java/com/github/owlcs/ontapi/jena)__ is a separated subsystem with a main class _com.github.owlcs.ontapi.jena.model.OntModel_ 
 which is analogue of __[org.apache.jena.ontology.OntModel](https://github.com/apache/jena/blob/master/jena-core/src/main/java/org/apache/jena/ontology/OntModel.java)__, but for OWL-2-DL. 
 This subsystem is a core of ONT-API and can be used autonomously. 
 Some of the basic components are:
-    * _com.github.owlcs.ontapi.jena.model.OntGraphModel_ is a main class of this subsystem. It is an extended __org.apache.jena.rdf.model.Model__, the facade and wrapper to the Graph (see _UnionGraph_).
+    * _com.github.owlcs.ontapi.jena.model.OntModel_ is a main class of this subsystem. It is an extended __org.apache.jena.rdf.model.Model__, the facade and wrapper to the Graph (see _UnionGraph_).
     * _com.github.owlcs.ontapi.jena.model.OntStatement_ is an extended __org.apache.jena.rdf.model.Statement__, which is linked to the ont-graph-model. 
     * _com.github.owlcs.ontapi.jena.model.OntObject_. It is our analogue of __org.apache.jena.ontology.OntResource__, 
     the basis of any OWL (jena) objects, which are also contained in _model_ package.

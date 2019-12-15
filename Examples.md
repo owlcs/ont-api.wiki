@@ -55,7 +55,7 @@ that is a shortening of the standard way through `com.github.owlcs.ontapi.Ontolo
         OntologyManager manager = OntManagers.createONT();
 
         // creating a graph ontology:
-        OntGraphModel model = manager.createGraphModel("http://example.com");
+        OntModel model = manager.createGraphModel("http://example.com");
         // add version iri:
         model.getID().setVersionIRI("http://example.com/1.0");
         // add some annotations to the ontology header
@@ -77,12 +77,12 @@ that is a shortening of the standard way through `com.github.owlcs.ontapi.Ontolo
         model.write(System.out, OntFormat.TURTLE.getID());
         
 #### <a name="ex3"></a> 3) ONT-API RDF model interacting with OWL 2 DL constructions (OWL-Object-Max-Cardinality Restriction).
-The [com.github.owlcs.ontapi.jena.model.OntGraphModel](https://github.com/owlcs/ont-api/blob/master/src/main/java/com/github/owlcs/ontapi/jena/model/OntGraphModel.java) interface supports all the OWL2 language features. 
+The [com.github.owlcs.ontapi.jena.model.OntModel](https://github.com/owlcs/ont-api/blob/master/src/main/java/com/github/owlcs/ontapi/jena/model/OntModel.java) interface supports all the OWL2 language features. 
 Another way to get an instance of this model is [com.github.owlcs.ontapi.jena.OntModelFactory](https://github.com/owlcs/ont-api/blob/master/src/main/java/com/github/owlcs/ontapi/jena/OntModelFactory.java) factory. 
 Note that here is no any `OWLOntology` companion, which would wrap the same RDF data, unlike the previous example.
 
-        OntGraphModel model = OntModelFactory.createModel().setNsPrefixes(OntModelFactory.STANDARD);
-        OntNOP property = model.createObjectProperty("http://test#hasUnit");
+        OntModel model = OntModelFactory.createModel().setNsPrefixes(OntModelFactory.STANDARD);
+        OntObjectProperty property = model.createObjectProperty("http://test#hasUnit");
         OntClass clazz = model.createOntClass("http://test#Numeric");
         clazz.addSuperClass(model.createOntClass("http://test#Characteristic"))
                 .addSuperClass(model.createObjectMaxCardinality(property, 1,
@@ -104,7 +104,7 @@ Note that here is no any `OWLOntology` companion, which would wrap the same RDF 
                         .forEach(System.out::println));        
         
 #### <a name="ex5"></a> 5) Load ontology in functional syntax to Jena.
-Since ONT-API is OWL-API, all standard means of OWL-API are supported as well, if they are included in the distribution 
+Since ONT-API is OWL-API, all standard facilities and tools of OWL-API are also supported, if they are included in the distribution 
 (more about it see on **[format](Formats)** page).
 
         String functionalSyntaxString = "Ontology(<http://test.org/simple>" +
@@ -238,14 +238,14 @@ And now you want to transfer this data to another form, into an ontology, where 
 The following code demonstrates the whole cycle of the described above scenario, starting from the creating test data, building mapping and finishing with running inference and validation:
 
         Random r = new Random();
-        int n = 5; 
+        int n = 5;
         // Assemble the source:
-        OntGraphModel src = OntModelFactory.createModel().setNsPrefixes(OntModelFactory.STANDARD);
+        OntModel src = OntModelFactory.createModel().setNsPrefixes(OntModelFactory.STANDARD);
         src.setID("src");
         OntClass c1 = src.createOntClass("C1");
-        OntDT d1 = src.getDatatype(XSD.integer);
-        OntNDP x = src.createDataProperty("X").addDomain(c1).addRange(d1);
-        OntNDP y = src.createDataProperty("Y").addDomain(c1).addRange(d1);
+        OntDataRange.Named d1 = src.getDatatype(XSD.integer);
+        OntDataProperty x = src.createDataProperty("X").addDomain(c1).addRange(d1);
+        OntDataProperty y = src.createDataProperty("Y").addDomain(c1).addRange(d1);
         for (int i = 0; i < n; i++) {
             c1.createIndividual("I#" + i)
                     .addProperty(x, d1.createLiteral(String.valueOf(r.nextInt(10))))
@@ -254,11 +254,11 @@ The following code demonstrates the whole cycle of the described above scenario,
         src.write(System.out, "ttl");
 
         // Assemble the target:
-        OntGraphModel dst = OntModelFactory.createModel().setNsPrefixes(OntModelFactory.STANDARD);
+        OntModel dst = OntModelFactory.createModel().setNsPrefixes(OntModelFactory.STANDARD);
         dst.setID("dst");
         OntClass c2 = dst.createOntClass("C2");
-        OntDT d2 = dst.getDatatype(XSD.integer);
-        OntNDP z = dst.createDataProperty("Z").addDomain(c2).addRange(d2);
+        OntDataRange d2 = dst.getDatatype(XSD.integer);
+        OntDataProperty z = dst.createDataProperty("Z").addDomain(c2).addRange(d2);
 
         // Assemble the mapping:
         MapManager manager = Managers.createMapManager();
@@ -307,15 +307,15 @@ This API allows to represent a SQL database as RDF Graph, and, sequentially, as 
         // a connectivity to database:
         OWLOntologyDocumentSource source = D2RQGraphDocumentSource.create(IRI.create(uri), u, p);
         // connect, load db schema and assign ontology id to the result anonymous ontology:
-        OntGraphModel schema = manager.loadOntologyFromOntologyDocument(source).asGraphModel();
+        OntModel schema = manager.loadOntologyFromOntologyDocument(source).asGraphModel();
         schema.setID("d2rq://from-mysql-iswc");
         // by way of example, pass all db content into memory and print all OWLAxioms:
         Graph inMemory = D2RQGraphUtils.toMemory(schema.getBaseGraph());
-        OntGraphModel withData = OntModelFactory.createModel(inMemory);
+        OntModel withData = OntModelFactory.createModel(inMemory);
         List<OWLAxiom> axioms = AxiomType.AXIOM_TYPES.stream()
                 .map(AxiomParserProvider::get)
                 .flatMap(t -> t.axioms(withData))
-                .map(ONTObject::getObject)
+                .map(ONTObject::getOWLObject)
                 .collect(Collectors.toList());
         // print:
         axioms.forEach(System.out::println);

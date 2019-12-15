@@ -18,8 +18,8 @@ import com.github.owlcs.ontapi.OntFormat;
 import com.github.owlcs.ontapi.OntManagers;
 import com.github.owlcs.ontapi.OntologyManager;
 import com.github.owlcs.ontapi.jena.OntModelFactory;
-import com.github.owlcs.ontapi.jena.model.OntGraphModel;
 import com.github.owlcs.ontapi.jena.model.OntIndividual;
+import com.github.owlcs.ontapi.jena.model.OntModel;
 
 /**
  * Created by @ssz on 29.05.2019.
@@ -31,7 +31,7 @@ public class Example2 {
         OntologyManager manager = OntManagers.createONT();
 
         // creating a graph ontology:
-        OntGraphModel model = manager.createGraphModel("http://example.com");
+        OntModel model = manager.createGraphModel("http://example.com");
         // add version iri:
         model.getID().setVersionIRI("http://example.com/1.0");
         // add some annotations to the ontology header

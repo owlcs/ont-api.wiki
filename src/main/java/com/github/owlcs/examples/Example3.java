@@ -16,8 +16,8 @@ package com.github.owlcs.examples;
 
 import com.github.owlcs.ontapi.jena.OntModelFactory;
 import com.github.owlcs.ontapi.jena.model.OntClass;
-import com.github.owlcs.ontapi.jena.model.OntGraphModel;
-import com.github.owlcs.ontapi.jena.model.OntNOP;
+import com.github.owlcs.ontapi.jena.model.OntModel;
+import com.github.owlcs.ontapi.jena.model.OntObjectProperty;
 
 /**
  * Created by @ssz on 29.05.2019.
@@ -25,8 +25,8 @@ import com.github.owlcs.ontapi.jena.model.OntNOP;
 public class Example3 {
 
     public static void main(String... args) {
-        OntGraphModel model = OntModelFactory.createModel().setNsPrefixes(OntModelFactory.STANDARD);
-        OntNOP property = model.createObjectProperty("http://test#hasUnit");
+        OntModel model = OntModelFactory.createModel().setNsPrefixes(OntModelFactory.STANDARD);
+        OntObjectProperty property = model.createObjectProperty("http://test#hasUnit");
         OntClass clazz = model.createOntClass("http://test#Numeric");
         clazz.addSuperClass(model.createOntClass("http://test#Characteristic"))
                 .addSuperClass(model.createObjectMaxCardinality(property, 1,
