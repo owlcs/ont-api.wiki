@@ -1,7 +1,7 @@
 /*
  * This file is part of the ONT API.
  * The contents of this file are subject to the LGPL License, Version 3.0.
- * Copyright (c) 2019, The University of Manchester, owl.cs group.
+ * Copyright (c) 2020, The University of Manchester, owl.cs group.
  *
  * This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
  * This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.
@@ -35,18 +35,18 @@ import java.util.Objects;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.locks.ReadWriteLock;
 
-public class TDB2Managers {
+public class TDBManagers {
     public static String STORE_LOCATION = "tdb2store";
 
-    private static final Logger LOGGER = LoggerFactory.getLogger(TDB2Managers.class);
+    private static final Logger LOGGER = LoggerFactory.getLogger(TDBManagers.class);
 
     private static Map<Dataset, ReadWriteLock> cache = new ConcurrentHashMap<>();
 
-    public static OntologyManager createOntologyManager() {
-        return createOntologyManager(STORE_LOCATION);
+    public static OntologyManager createTDB2OntologyManager() {
+        return createTDB2OntologyManager(STORE_LOCATION);
     }
 
-    public static OntologyManager createOntologyManager(String location) {
+    public static OntologyManager createTDB2OntologyManager(String location) {
         return createOntologyManager(TDB2Factory.connectDataset(location));
     }
 
@@ -103,5 +103,4 @@ public class TDB2Managers {
     public static ReadWriteLock getRWLock(Dataset ds) {
         return cache.computeIfAbsent(Objects.requireNonNull(ds), TransactionReadWriteLock::new);
     }
-
 }

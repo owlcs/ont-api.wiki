@@ -1,7 +1,7 @@
 /*
  * This file is part of the ONT API.
  * The contents of this file are subject to the LGPL License, Version 3.0.
- * Copyright (c) 2019, The University of Manchester, owl.cs group.
+ * Copyright (c) 2020, The University of Manchester, owl.cs group.
  *
  * This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
  * This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.
@@ -21,7 +21,7 @@ import com.github.owlcs.ToolsRunner;
 import com.github.owlcs.ontapi.OntGraphUtils;
 import com.github.owlcs.ontapi.OntologyManager;
 import com.github.owlcs.ontapi.config.OntConfig;
-import com.github.owlcs.tdb.TDB2Managers;
+import com.github.owlcs.tdb.TDBManagers;
 import org.apache.commons.lang3.StringUtils;
 import org.apache.jena.graph.Graph;
 import org.apache.jena.mem.GraphMem;
@@ -326,7 +326,7 @@ public class MemmarkMain {
                 case OWLAPI:
                     return org.semanticweb.owlapi.apibinding.OWLManager.createOWLOntologyManager();
                 case ONTAPI_WITH_TDB:
-                    return configure(TDB2Managers.createOntologyManager());
+                    return configure(TDBManagers.createTDB2OntologyManager());
                 case ONTAPI:
                     return configure(com.github.owlcs.ontapi.OntManagers.createONT());
                 default:
