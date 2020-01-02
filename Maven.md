@@ -1,13 +1,22 @@
-To use ONT-API-__2.0.0__, please run the commands `git clone` and `mvn install`. 
-
-Currently, there is no maven-central release for v __2.x.x__, but it is being prepared and will be available soon.
-
-For more info about ONT-API-__1.x.x__ please visit the old wiki page: https://github.com/avicomp/ont-api/wiki/Maven
+To use the latest ONT-API:__2.0.0__ release 
+please insert into your pom.xml the following [maven](https://search.maven.org/search?q=g:com.github.owlcs%20AND%20a:ontapi%20AND%20v:2.0.0) dependency: 
+                                
+    <dependency>
+        <groupId>com.github.owlcs</groupId>
+        <artifactId>ontapi</artifactId>
+        <version>2.0.0</version>
+    </dependency> 
 
 **History and release notes:**
+* _2.0.0_
+    * Dependencies: jena-arq 3.13.1, owlapi-api 5.1.11, caffeine 2.8.0
+    * Total refactoring ([#1](https://github.com/owlcs/ont-api/issues/1), [#4](https://github.com/owlcs/ont-api/issues/4) , [#8](https://github.com/owlcs/ont-api/issues/8), etc) - changing namespaces, renaming, removing, re-licensing, etc
+    * Changing internals - improving performance and memory consumption ([#2](https://github.com/owlcs/ont-api/issues/2) , etc)    
+    * Minor bug-fixing ([#3](https://github.com/owlcs/ont-api/issues/3), [#5](https://github.com/owlcs/ont-api/issues/5), [#6](https://github.com/owlcs/ont-api/issues/6))    
+    
 * _1.4.2_
     * Dependencies: jena-arq 3.12.0, owlapi-api 5.1.11
-    * Changes in `OntGraphModel` and `jena` package: [avc#78](https://github.com/owlcs/ont-api/issues/78) (utils), [avc#85](https://github.com/avicomp/ont-api/issues/85) (stream-api), [avc#86](https://github.com/avicomp/ont-api/issues/86) (usability)
+    * Changes in `OntGraphModel` and `jena` package: [avc#78](https://github.com/avicomp/ont-api/issues/78) (utils), [avc#85](https://github.com/avicomp/ont-api/issues/85) (stream-api), [avc#86](https://github.com/avicomp/ont-api/issues/86) (usability)
     * Major changes in internals related to `CacheSettings` ([avc#95](https://github.com/avicomp/ont-api/issues/95), 
     [avc#96](https://github.com/avicomp/ont-api/issues/96)), 
     removing ontology content operations ([avc#90](https://github.com/avicomp/ont-api/issues/90)), 

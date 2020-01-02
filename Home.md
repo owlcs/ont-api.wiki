@@ -12,7 +12,8 @@ thus, in addition to the structural representation of ontology (axioms), it is p
 This can be useful to the Jena-users since it allows to use API that meets the modern OWL specification along with other Jena-compatible products. 
 This can also be useful to the OWL-API users because the RDF based solution is more flexible and universal, 
 which allows solving a number of OWL-API typical problems.
-The downside of this approach is perhaps different **[memory consumption](Memory)** and different **[performance](Performance)**, which are not always better. 
+The downside of this approach is perhaps different **[memory consumption](Memory)** and different **[performance](Performance)**, 
+which are however good in the considered cases.  
 
 ## Principles
 The principle of ONT-API is that all information is kept and remains in the very graph (which are not necessarily stored in memory), 
@@ -28,12 +29,12 @@ Also, there are new configuration options and the policy with exceptions has bee
 Nevertheless, it is always possible to use the original OWL-API or its parts in conjunction with ONT-API, 
 for example, you can just copy an ontology from the ONT-API manager to the OWL-API-impl manager and vice versa.
 
-## Additional notes and links
+## Additional notes, remarks and links
 #### IS-A Relation
 ONT-API **IS** OWL-API, and can be used in all places where OWL-API is used. 
 If you don't accept this, then you're, probably, don't need ONT-API at all.
 
-#### Access
+#### The point to access
 The only factory to access the system is [com.github.owlcs.ontapi.OntManagers](https://github.com/owlcs/ont-api/blob/master/src/main/java/com/github/owlcs/ontapi/OntManagers.java). 
 The native OWL-API factory [org.semanticweb.owlapi.apibinding.OWLManager](https://github.com/owlcs/owlapi/blob/version5/apibinding/src/main/java/org/semanticweb/owlapi/apibinding/OWLManager.java) (located in OWL-API-apibinding module) cannot provide ONT-API.
 ONT-API does not support injections (`javax.inject.Inject`), 
@@ -41,18 +42,21 @@ and, therefore, `org.semanticweb.owlapi.apibinding.OWLManager` cannot return our
 but the opposite is true: `com.github.owlcs.ontapi.OntManagers` provides both implementations - the default reference impl (OWL-API-impl) and this RDF based impl (ONT-API).
 
 #### Examples
-See **[examples](Examples)** page.
+For examples please visit **[examples](Examples)** page. 
+The examples source code are available on this wiki itself: just clone it. 
 
-#### Maven
-See **[maven](Maven)** page. 
+#### Maven, history and release notes
+How to deploy and what's changed after last release can be found on **[maven](Maven)** page. 
 
 #### Tests
-The project contains tests obtained from the OWL-API-contract (an modified copy-paste of the version 5.0.4), which show the working capacity of ONT-API. 
-Also, there are a lot of ONT-API specific tests. 
-Currently, there are about 6k test-cases.
+Currently, the project contains about **6k** test cases.
+Many of them were obtained from the OWL-API-contract (a modified copy-paste of the version 5.0.4). 
+Also, there are lots of ONT-API specific tests. 
 
 #### Benchmarks and memmarks
-See **[memory consumption](Memory)** and **[performance](Performance)** pages.
+The project is equipped with benchmarks benchmarks and memmarks.
+Please see **[memory consumption](Memory)** and **[performance](Performance)** pages.
+The source code of these tools are available on this wiki itself: just clone it.
 
 #### Supported input/output syntaxes.
 ONT-API supports format syntax languages of both Apache Jena and OWL-API. 
