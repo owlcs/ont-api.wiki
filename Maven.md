@@ -1,5 +1,5 @@
 To use the latest ONT-API:__2.0.0__ release 
-please insert into your pom.xml the following [maven](https://search.maven.org/search?q=g:com.github.owlcs%20AND%20a:ontapi%20AND%20v:2.0.0) dependency: 
+please insert into your pom.xml the following [maven](https://search.maven.org/search?q=a:ontapi) dependency: 
                                 
     <dependency>
         <groupId>com.github.owlcs</groupId>
