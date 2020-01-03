@@ -10,17 +10,17 @@ but pure OWL-API is an OWL-centric library, where any ontology consists of `OWLO
 and if the incoming RDF data cannot be easy mapped into OWL, then that data might be lost or broken.
 ONT-API is an implementation of the OWL-API interfaces over Jena, 
 thus, in addition to the structural representation of ontology (axioms), 
-it is also possible to work with underlying graph directly.
+it is also provide a possibility to work directly with underlying RDF Graph.
 This can be useful to the Jena-users 
 since it allows to use an API that meets the modern OWL specification along with other Jena-compatible products. 
 This can be also useful to the OWL-API users, 
 because the RDF based solution is more flexible and universal, which allows solving a number of OWL-API typical problems.
-The only possible downside to this approach could be different performance and memory consumption, 
-but recent [research](#benchmarks-and-memmarks) shows that these concerns are not  justified.
+The only possible downside of this approach could be different performance and memory consumption, 
+but recent [research](#benchmarks-and-memmarks) shows that these concerns are not justified.
 
 ## Principles
 The main principle of ONT-API is that all information is kept and remains in the very graph (which are not necessarily stored in memory). 
-Instead of mapping RDF to OWL and back that is offered by OWL-API with its default implementation, 
+Instead of mapping RDF to OWL and back that is offered by OWL-API default implementation, 
 in ONT-API there is *reading* OWL from RDF and *writing* OWL to RDF, which, actually, is the only true-way, 
 just because OWL is nothing but a subset of RDF. 
 In the ONT-API reading and writing an ontology from a file or a stream happen through Jena RIOT,
@@ -29,11 +29,10 @@ and even are used explicitly if the data format is not supported by Jena (e.g. F
 ONT-API supports all OWL-API features and options, but they are somewhat expanded. 
 Instead of the original OWL-API interfaces, 
 in ONT-API there are the overridden ones with several additional methods to access to Jena-API.
-Also, there are new set of configuration options and the policy with exceptions has been changed a little.
-Nevertheless, it is always possible to use the original OWL-API or its parts in conjunction with ONT-API, 
-for example, you can just copy an ontology from the ONT-API manager to the OWL-API-impl manager and vice versa.
 ONT-API **IS** OWL-API, and can be used in all places where OWL-API is used. 
-If you don't accept this, then you're, probably, don't need ONT-API at all.
+And if you don't accept this, then you're, probably, don't need ONT-API at all.
+It is always possible to use the original OWL-API or its parts in conjunction with ONT-API, 
+for example, you can just copy an ontology from the ONT-API manager to the OWL-API-impl manager and vice versa.
 
 ## Additional notes, remarks and links
 #### The point to access
