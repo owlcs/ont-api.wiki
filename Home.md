@@ -15,8 +15,7 @@ This can be useful to the Jena-users
 since it allows to use an API that meets the modern OWL specification along with other Jena-compatible products. 
 This can be also useful to the OWL-API users, 
 because the RDF based solution is more flexible and universal, which allows solving a number of OWL-API typical problems.
-The only possible downside of this approach could be different performance and memory consumption, 
-but recent [research](#benchmarks-and-memmarks) shows that these concerns are not justified.
+A possible downside of this approach might be different performance and memory consumption (in comparison with default OWL-API implementation), but recent [research](#benchmarks-and-memmarks) shows that such concerns may not always be justified.
 
 ## Principles
 The main principle of ONT-API is that all information is kept and remains in the very graph (which are not necessarily stored in memory). 
