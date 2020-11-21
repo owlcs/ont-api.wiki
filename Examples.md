@@ -15,7 +15,8 @@ _All examples (with except of two last) are available in this wiki itself (just 
 #### <a name="ex1"></a>  1) Using both OWL-API (structural) and Jena (RDF graph model) interfaces together. ###
 Basic OWL-API and Jena Model API functionality in one place. 
 Note that the `manager` instance is actually [com.github.owlcs.ontapi.OntologyManager](https://github.com/owlcs/ont-api/blob/master/src/main/java/com/github/owlcs/ontapi/OntologyManager.java), 
-and the `ontology` instance is [com.github.owlcs.ontapi.Ontology](https://github.com/owlcs/ont-api/blob/master/src/main/java/com/github/owlcs/ontapi/Ontology.java).  
+and the `ontology` instance is [com.github.owlcs.ontapi.Ontology](https://github.com/owlcs/ont-api/blob/master/src/main/java/com/github/owlcs/ontapi/Ontology.java).
+The actual type of `model` returned by `Ontology#asGraphModel()` is [com.github.owlcs.ontapi.jena.model.OntModel](https://github.com/owlcs/ont-api/blob/master/src/main/java/com/github/owlcs/ontapi/jena/model/OntModel.java) (don't confuse with `org.apache.jena.ontology.OntModel`).  
 
         // Getting manager:
         OWLOntologyManager manager = OntManagers.createONT();
@@ -48,7 +49,7 @@ and the `ontology` instance is [com.github.owlcs.ontapi.Ontology](https://github
 
 
 #### <a name="ex2"></a> 2) ONT-API RDF Model interface:
-Our `com.github.owlcs.ontapi.OntologyManager` contains methods to create and load `org.apache.jena.rdf.model.Model` directly, 
+The `com.github.owlcs.ontapi.OntologyManager` contains methods to create and load `org.apache.jena.rdf.model.Model` directly, 
 that is a shortening of the standard way through `com.github.owlcs.ontapi.Ontology` interface:
 
         // getting manager:
@@ -76,8 +77,8 @@ that is a shortening of the standard way through `com.github.owlcs.ontapi.Ontolo
         // print result as turtle to stdout:
         model.write(System.out, OntFormat.TURTLE.getID());
         
-#### <a name="ex3"></a> 3) ONT-API RDF model interacting with OWL 2 DL constructions (OWL-Object-Max-Cardinality Restriction).
-The [com.github.owlcs.ontapi.jena.model.OntModel](https://github.com/owlcs/ont-api/blob/master/src/main/java/com/github/owlcs/ontapi/jena/model/OntModel.java) interface supports all the OWL2 language features. 
+#### <a name="ex3"></a> 3) ONT-API RDF model interacting with OWL 2 DL constructions ([OWL-Object-Max-Cardinality Restriction](https://www.w3.org/TR/owl2-syntax/#Maximum_Cardinality) in the example below).
+The [com.github.owlcs.ontapi.jena.model.OntModel](https://github.com/owlcs/ont-api/blob/master/src/main/java/com/github/owlcs/ontapi/jena/model/OntModel.java) interface supports all OWL2 language features (as opposed to the `org.apache.jena.ontology.OntModel`, which is only for OWL1). 
 Another way to get an instance of this model is [com.github.owlcs.ontapi.jena.OntModelFactory](https://github.com/owlcs/ont-api/blob/master/src/main/java/com/github/owlcs/ontapi/jena/OntModelFactory.java) factory. 
 Note that here is no any `OWLOntology` companion, which would wrap the same RDF data, unlike the previous example.
 
@@ -89,7 +90,7 @@ Note that here is no any `OWLOntology` companion, which would wrap the same RDF 
                         model.createOntClass("http://test#Scale")));
         model.write(System.out, "ttl");
         
-#### <a name="ex4"></a> 4) List [OWLAxiom](https://github.com/owlcs/owlapi/blob/version5/api/src/main/java/org/semanticweb/owlapi/model/OWLAxiom.java) from Jena Model.
+#### <a name="ex4"></a> 4) Iteration over all [OWLAxioms](https://github.com/owlcs/owlapi/blob/version5/api/src/main/java/org/semanticweb/owlapi/model/OWLAxiom.java) that read from any RDF (Jena) Model (`org.apache.jena.rdf.model.Model`).
 
         // Create a standard Jena Model:
         Model m = ModelFactory.createDefaultModel();
@@ -105,7 +106,7 @@ Note that here is no any `OWLOntology` companion, which would wrap the same RDF 
         
 #### <a name="ex5"></a> 5) Load ontology in functional syntax to Jena.
 Since ONT-API is OWL-API, all standard facilities and tools of OWL-API are also supported, if they are included in the distribution 
-(more about it see on **[format](Formats)** page).
+(more about this see on **[format](Formats)** page).
 
         String functionalSyntaxString = "Ontology(<http://test.org/simple>" +
                 "SubClassOf(<http://test.org/simple#class2> <http://test.org/simple#class1>)" +
@@ -116,14 +117,14 @@ Since ONT-API is OWL-API, all standard facilities and tools of OWL-API are also 
         Model model = ontology.asGraphModel();
         model.write(System.out, "ttl");
 
-#### <a name="ex6"></a> 6) Copy ontology from OWL-API-impl to ONT-API:
+#### <a name="ex6"></a> 6) Coping ontology from OWL-API-impl to ONT-API:
 
-_**Note**: please think twice if you are planning to use this functionality. Although this option exists, 
-it does not mean that it is smart to mix two different implementations. 
-Both implementations (OWL-API-impl and ONT-API), obviously, refer to OWL-API in a **OOP is-a relation**, 
-ONT-API **IS** OWL-API, and it can be used in all cases where OWL-API is used. 
-The only good reason for such a mixing is performance. 
- If you found a lack of performance in ONT-API, please contact with me._       
+Both implementations (the default OWL-API-impl and ONT-API), obviously, refer to OWL-API-api in a **OOP is-a relation**, 
+Since ONT-API **IS** OWL-API, it can be used in all cases where OWL-API is used. 
+So please think twice if you are planning to use this functionality.
+Although this option exists, it does not mean that it is always smart to mix two different implementations. 
+The good reason for such a mixing would be performance. 
+If you found a lack of performance in ONT-API, please contact with me.     
 
         String uri = "http://ex.com";
         // Get native OWL-API-impl manager through OWL-API-apibinding.
@@ -148,15 +149,10 @@ The only good reason for such a mixing is performance.
         // Print all axioms:
         ontOntology.axioms().forEach(System.out::println);
         
-Please also **note**: starting the release *1.4.1* the possibility to move (the parameter `OntologyCopy.MOVE`) is disabled. 
-For moving use the copy-remove operations sequence. 
-The main reason for this is simple: we can't guarantee the same instance when a native `OWLOntology` implementation instance is specified _(see [#74](https://github.com/owlcs/ont-api/issues/74))_.         
-
-#### <a name="ex7"></a> 7) Easy way to pass Jena OntModel to ONT-API (**_since 1.0.1_**):
-There are a lot of Jena customers that only know [OntModel](https://github.com/apache/jena/blob/master/jena-core/src/main/java/org/apache/jena/ontology/OntModel.java), 
-and prefer to use it always and everywhere. 
-In ONT-API there is a way to pass any [RDF Graph](https://github.com/apache/jena/blob/master/jena-core/src/main/java/org/apache/jena/graph/Graph.java) as it is into the `OWLOntologyManager` instance, to avoid the widely used, but time- and memory-consuming ways, 
-like round-tripping or piped-stream-based way.
+#### <a name="ex7"></a> 7) Easy way to pass Jena OntModel to ONT-API:
+Any Jena Model (including most popular [org.apache.jena.ontology.OntModel](https://github.com/apache/jena/blob/master/jena-core/src/main/java/org/apache/jena/ontology/OntModel.java)) can be wrapped as an instance of `OWLOntology`.
+For this there is a functionality `OWLOntologyManager#addOntology(Graph)`. 
+This avoids widely used, but time- and memory-consuming ways, like iteration with write or `PipedOutputStream`/`PipedInputStream`-based ways.
 
         // Jena ONT-Model API
         OntModelSpec spec = OntModelSpec.OWL_DL_MEM;
@@ -295,7 +291,7 @@ see [com.github.owlcs.ontapi.tests.SpinMappingTest](https://github.com/owlcs/ont
 * How to normalize spin-ontology to OWL2 ontology (replace SPARQL-queries with their text (`sp:text`) representation) see [com.github.owlcs.ontapi.tests.GraphTransformersTest#testLoadSpinLibraryWithTransformation](https://github.com/owlcs/ont-api/blob/master/src/test/java/com/github/owlcs/ontapi/tests/transforms/GraphTransformersTest.java#L67) test-method. 
 
 #### <a name="ex10"></a> 10) [ONT-D2RQ](https://github.com/owlcs/ont-d2rq) (a virtual graph backed to relational databases)
-This API allows to represent a SQL database as RDF Graph, and, sequentially, as OWL2 ontology.
+This API allows to represent a relational (SQL) database as OWL2 ontology.
 
         // JDBC Connection URI:
         String uri = "jdbc:mysql://127.0.0.1/iswc";

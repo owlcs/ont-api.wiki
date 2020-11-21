@@ -1,7 +1,7 @@
 /*
  * This file is part of the ONT API.
  * The contents of this file are subject to the LGPL License, Version 3.0.
- * Copyright (c) 2019, The University of Manchester, owl.cs group.
+ * Copyright (c) 2020, owl.cs group.
  *
  * This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
  * This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.
@@ -23,6 +23,14 @@ import org.semanticweb.owlapi.model.*;
 import org.semanticweb.owlapi.model.parameters.OntologyCopy;
 
 /**
+ * <b>Coping ontology from OWL-API-impl to ONT-API</b>
+ * <p>
+ * Note: starting the release {@code 1.4.1} the possibility to move (the parameter {@link OntologyCopy#MOVE}) is disabled.
+ * For moving use the copy-remove operations sequence.
+ * The main reason for this is simple:
+ * we can't guarantee the same instance when a native {@code OWLOntology} implementation instance is specified
+ * (see <a href='https://github.com/owlcs/ont-api/issues/74'>#74</a>).
+ * <p>
  * Created by @ssz on 29.05.2019.
  */
 public class Example6 {
