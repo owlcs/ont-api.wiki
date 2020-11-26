@@ -89,7 +89,7 @@ while ONT-API uses the standard Array to provide fast iterations, not taking car
   
 - How to deal with big ontologies? By default, the ONT-API consumes less memory then the default OWL-API impl, but still a lot, see [Memory](Memory) page. 
 But it is always possible to put `Graph` into Apache Jena [TBD](https://jena.apache.org/documentation/tdb/) or [TBD2](https://jena.apache.org/documentation/tdb2/).
-Also, in ONT-API it is possible to disable the whole cache or just part of it, for more details about this see the [com.github.owlcs.ontapi.config.CacheSettings](https://github.com/owlcs/ont-api/blob/master/src/main/java/com/github/owlcs/ontapi/config/CacheSettings.java) class.
+Also, in ONT-API it is possible to disable the whole cache (`com.github.owlcs.ontapi.OntManagers#createDirectManager()`) or just part of it (see [com.github.owlcs.ontapi.config.CacheSettings](https://github.com/owlcs/ont-api/blob/master/src/main/java/com/github/owlcs/ontapi/config/CacheSettings.java)).
 
 - The good LLS and LA statistics demonstrate that the RDF-centric approach is not only more convenient, flexible and extendable. 
  It may also be fast. Making all the rest operations faster is a main leitmotif of work on the subsequent releases.   
