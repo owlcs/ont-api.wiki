@@ -1,13 +1,25 @@
-To use the latest ONT-API:__2.0.0__ release 
+To use the latest ONT-API:__2.1.0__ release 
 please insert into your pom.xml the following [maven](https://search.maven.org/search?q=a:ontapi) dependency: 
                                 
     <dependency>
         <groupId>com.github.owlcs</groupId>
         <artifactId>ontapi</artifactId>
-        <version>2.0.0</version>
+        <version>2.1.0</version>
     </dependency> 
 
 **History and release notes:**
+* _2.1.0_
+    * Dependencies: jena-arq 3.16.0, owlapi-api 5.1.14, caffeine 2.8.6
+    * Optimization (AxiomTranslator: [#20](https://github.com/owlcs/ont-api/issues/20), 
+    [#26](https://github.com/owlcs/ont-api/issues/26), 
+    Signature: [#15](https://github.com/owlcs/ont-api/issues/15), 
+    ReferencingAxioms: [#11](https://github.com/owlcs/ont-api/issues/11), 
+    SearchByObject: [#12](https://github.com/owlcs/ont-api/issues/12))
+    * New functionality (DirectManager: [#25](https://github.com/owlcs/ont-api/issues/25), 
+    Config: [#22](https://github.com/owlcs/ont-api/issues/22), Changes in `OntManagers`, etc)
+    * Minor enhancements [#27](https://github.com/owlcs/ont-api/issues/27), [#14](https://github.com/owlcs/ont-api/issues/14), [#10](https://github.com/owlcs/ont-api/issues/10)
+    * Minor bugfix [#17](https://github.com/owlcs/ont-api/issues/17), [#16](https://github.com/owlcs/ont-api/issues/16), [#13](https://github.com/owlcs/ont-api/issues/13), [#9](https://github.com/owlcs/ont-api/issues/9)
+
 * _2.0.0_
     * Dependencies: jena-arq 3.13.1, owlapi-api 5.1.11, caffeine 2.8.0
     * Total refactoring ([#1](https://github.com/owlcs/ont-api/issues/1), [#4](https://github.com/owlcs/ont-api/issues/4) , [#8](https://github.com/owlcs/ont-api/issues/8), etc) - changing namespaces, renaming, removing, re-licensing, etc
