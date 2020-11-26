@@ -39,7 +39,7 @@ public class Example8 {
         String uri = "http://ex.com/test";
         String ns = uri + "#";
 
-        OntologyManager m = OntManagers.createONT();
+        OntologyManager m = OntManagers.createManager();
         DataFactory df = m.getOWLDataFactory();
 
         // Interacting with OWL-API interfaces: assembly the ontology:

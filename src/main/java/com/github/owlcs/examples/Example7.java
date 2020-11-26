@@ -42,7 +42,7 @@ public class Example7 {
         o2.createClass("http://test.com#clazz2");
 
         // Pass to ONT-API
-        OntologyManager manager = OntManagers.createONT();
+        OntologyManager manager = OntManagers.createManager();
         Ontology ontology = manager.addOntology(o1.getGraph());
 
         // expected: two class-declarations:

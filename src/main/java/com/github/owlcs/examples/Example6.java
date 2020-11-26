@@ -41,7 +41,7 @@ public class Example6 {
         // Note that in ONT-API there is an alternative way: OntManagers.createOWL()
         OWLOntologyManager owlManager = OWLManager.createOWLOntologyManager();
         // Get ONT-API manager:
-        OntologyManager ontManager = OntManagers.createONT();
+        OntologyManager ontManager = OntManagers.createManager();
 
         // Create pure OWL-ontology (no graph inside):
         OWLOntology owlOntology = owlManager.createOntology(IRI.create(uri));

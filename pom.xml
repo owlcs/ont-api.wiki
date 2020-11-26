@@ -2,7 +2,7 @@
 <!--
   ~ This file is part of the ONT API.
   ~ The contents of this file are subject to the LGPL License, Version 3.0.
-  ~ Copyright (c) 2020, The University of Manchester, owl.cs group.
+  ~ Copyright (c) 2020, owl.cs group.
   ~
   ~ This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
   ~ This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.
@@ -31,10 +31,10 @@
         <javac.target>1.8</javac.target>
         <uberjar.name>benchmarks</uberjar.name>
         <version.jmh>1.21</version.jmh>
-        <version.owlapi>5.1.11</version.owlapi>
-        <version.ontapi>2.0.0</version.ontapi>
-        <version.jena>3.13.1</version.jena>
-        <version.slf4j>1.7.29</version.slf4j>
+        <version.owlapi>5.1.17</version.owlapi>
+        <version.ontapi>2.1.0</version.ontapi>
+        <version.jena>3.16.0</version.jena>
+        <version.slf4j>1.7.30</version.slf4j>
     </properties>
 
     <dependencies>

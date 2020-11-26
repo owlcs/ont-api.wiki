@@ -30,7 +30,7 @@ public class Example2 {
 
     public static void main(String... args) {
         // getting manager:
-        OntologyManager manager = OntManagers.createONT();
+        OntologyManager manager = OntManagers.createManager();
 
         // creating a graph ontology:
         OntModel model = manager.createGraphModel("http://example.com");

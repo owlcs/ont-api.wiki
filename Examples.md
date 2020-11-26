@@ -19,7 +19,7 @@ and the `ontology` instance is [com.github.owlcs.ontapi.Ontology](https://github
 The actual type of `model` returned by `Ontology#asGraphModel()` is [com.github.owlcs.ontapi.jena.model.OntModel](https://github.com/owlcs/ont-api/blob/master/src/main/java/com/github/owlcs/ontapi/jena/model/OntModel.java) (don't confuse with `org.apache.jena.ontology.OntModel`).  
 
         // Getting manager:
-        OWLOntologyManager manager = OntManagers.createONT();
+        OWLOntologyManager manager = OntManagers.createManager();
 
         // ====================================
         // Interacting using OWL-API interface:
@@ -53,7 +53,7 @@ The `com.github.owlcs.ontapi.OntologyManager` contains methods to create and loa
 that is a shortening of the standard way through `com.github.owlcs.ontapi.Ontology` interface:
 
         // getting manager:
-        OntologyManager manager = OntManagers.createONT();
+        OntologyManager manager = OntManagers.createManager();
 
         // creating a graph ontology:
         OntModel model = manager.createGraphModel("http://example.com");
@@ -112,7 +112,7 @@ Since ONT-API is OWL-API, all standard facilities and tools of OWL-API are also 
                 "SubClassOf(<http://test.org/simple#class2> <http://test.org/simple#class1>)" +
                 "ClassAssertion(<http://test.org/simple#class1> <http://test.org/simple#individual>))";
         InputStream in = new ByteArrayInputStream(functionalSyntaxString.getBytes(StandardCharsets.UTF_8));
-        OntologyManager manager = OntManagers.createONT();
+        OntologyManager manager = OntManagers.createManager();
         Ontology ontology = manager.loadOntologyFromOntologyDocument(in);
         Model model = ontology.asGraphModel();
         model.write(System.out, "ttl");
@@ -131,7 +131,7 @@ If you found a lack of performance in ONT-API, please contact with me.
         // Note that in ONT-API there is an alternative way: OntManagers.createOWL()
         OWLOntologyManager owlManager = OWLManager.createOWLOntologyManager();
         // Get ONT-API manager:
-        OntologyManager ontManager = OntManagers.createONT();
+        OntologyManager ontManager = OntManagers.createManager();
 
         // Create pure OWL-ontology (no graph inside):
         OWLOntology owlOntology = owlManager.createOntology(IRI.create(uri));
@@ -166,7 +166,7 @@ This avoids widely used, but time- and memory-consuming ways, like iteration wit
         o2.createClass("http://test.com#clazz2");
 
         // Pass to ONT-API
-        OntologyManager manager = OntManagers.createONT();
+        OntologyManager manager = OntManagers.createManager();
         Ontology ontology = manager.addOntology(o1.getGraph());
 
         // expected: two class-declarations:
@@ -184,7 +184,7 @@ Since ONT-API is a RDF-centric OWL-API implementation, Jena-ARQ is working:
         String uri = "http://ex.com/test";
         String ns = uri + "#";
 
-        OntologyManager m = OntManagers.createONT();
+        OntologyManager m = OntManagers.createManager();
         OWLDataFactory df = m.getOWLDataFactory();
 
         // Interacting with OWL-API interfaces: assembly the ontology:
@@ -299,7 +299,7 @@ This API allows to represent a relational (SQL) database as OWL2 ontology.
         String u = "root";
         String p = null;
         // OWL manager:
-        OntologyManager manager = OntManagers.createONT();
+        OntologyManager manager = OntManagers.createManager();
         // a connectivity to database:
         OWLOntologyDocumentSource source = D2RQGraphDocumentSource.create(IRI.create(uri), u, p);
         // connect, load db schema and assign ontology id to the result anonymous ontology:

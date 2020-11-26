@@ -29,7 +29,7 @@ public class Example1 {
 
     public static void main(String... args) throws OWLOntologyCreationException, OWLOntologyStorageException {
         // Getting manager:
-        OWLOntologyManager manager = OntManagers.createONT();
+        OWLOntologyManager manager = OntManagers.createManager();
 
         // ====================================
         // Interacting using OWL-API interface:

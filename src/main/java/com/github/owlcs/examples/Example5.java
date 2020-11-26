@@ -35,7 +35,7 @@ public class Example5 {
                 "SubClassOf(<http://test.org/simple#class2> <http://test.org/simple#class1>)" +
                 "ClassAssertion(<http://test.org/simple#class1> <http://test.org/simple#individual>))";
         InputStream in = new ByteArrayInputStream(functionalSyntaxString.getBytes(StandardCharsets.UTF_8));
-        OntologyManager manager = OntManagers.createONT();
+        OntologyManager manager = OntManagers.createManager();
         Ontology ontology = manager.loadOntologyFromOntologyDocument(in);
         Model model = ontology.asGraphModel();
         model.write(System.out, "ttl");
