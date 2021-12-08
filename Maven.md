@@ -1,13 +1,18 @@
-To use the latest ONT-API:__2.1.0__ release 
+To use the latest ONT-API:__3.0.0__ release 
 please insert into your pom.xml the following [maven](https://search.maven.org/search?q=a:ontapi) dependency: 
                                 
     <dependency>
         <groupId>com.github.owlcs</groupId>
         <artifactId>ontapi</artifactId>
-        <version>2.1.0</version>
+        <version>3.0.0</version>
     </dependency> 
 
 **History and release notes:**
+* _3.0.0_
+    * Java 11+
+    * Dependencies: jena-arq 4.2.0, owlapi-api 5.1.19, caffeine 3.0.4
+    * optimization and bugfix
+
 * _2.1.0_
     * Dependencies: jena-arq 3.16.0, owlapi-api 5.1.14, caffeine 2.8.6
     * Optimization (AxiomTranslator: [#20](https://github.com/owlcs/ont-api/issues/20), 
