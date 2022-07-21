@@ -11,6 +11,7 @@ please insert into your pom.xml the following [maven](https://search.maven.org/s
 * _3.0.1_
     * dependencies: jena-arq 4.5.0, owlapi-api 5.1.20, caffeine 3.1.1
     * some minor refactoring and optimizations 
+    * fix writing mechanism
     * `OntGraphDocumentSource` as interface
 * _3.0.0_
     * Java 11+
