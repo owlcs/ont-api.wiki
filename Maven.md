@@ -1,13 +1,19 @@
-To use the latest ONT-API:__3.0.1__ release 
-please insert into your pom.xml the following [maven](https://search.maven.org/search?q=a:ontapi) dependency: 
+To use the latest ONT-API:__3.0.4__ release 
+please insert into your pom.xml the following [maven](https://central.sonatype.com/artifact/com.github.owlcs/ontapi/3.0.4) dependency: 
                                 
     <dependency>
         <groupId>com.github.owlcs</groupId>
         <artifactId>ontapi</artifactId>
-        <version>3.0.1</version>
+        <version>3.0.4</version>
     </dependency> 
 
 **History and release notes:**
+* _3.0.4_
+  * dependencies: jena-arq 4.7.0, owlapi-api 5.5.0, caffeine 3.1.5
+  * single jar publishing, modules :jena-impl & :owlapi-impl & :distribution [#44]
+  * replace RWLockedGraph with :concurrent-rdf-graph [#38]
+  * use `OWLObject` instead of `ONTObject` in public api + add corresponding setting [#42]
+  
 * _3.0.1_
     * dependencies: jena-arq 4.5.0, owlapi-api 5.1.20, caffeine 3.1.1
     * some minor refactoring and optimizations 
