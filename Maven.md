@@ -1,5 +1,5 @@
-To use the latest ONT-API:__3.0.4__ release 
-please insert into your pom.xml the following [maven](https://central.sonatype.com/artifact/com.github.owlcs/ontapi/3.0.4) dependency: 
+To use the latest ONT-API:__3.0.5__ release 
+please insert into your pom.xml the following [maven](https://central.sonatype.com/artifact/com.github.owlcs/ontapi/3.0.5) dependency: 
                                 
     <dependency>
         <groupId>com.github.owlcs</groupId>
@@ -8,6 +8,13 @@ please insert into your pom.xml the following [maven](https://central.sonatype.c
     </dependency> 
 
 **History and release notes:**
+
+* _3.0.5_
+  * dependencies: jena-arq 4.10.0, owlapi-api 5.5.0, caffeine 3.1.8
+  * [#50] return back to single-module schema
+  * [#53] -- saveOntology: OutputStream should not be closed
+  * another minor refactoring
+
 * _3.0.4_
   * dependencies: jena-arq 4.7.0, owlapi-api 5.5.0, caffeine 3.1.5
   * single jar publishing, modules :jena-impl & :owlapi-impl & :distribution [#44]
