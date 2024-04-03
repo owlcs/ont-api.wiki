@@ -1,13 +1,29 @@
-To use the latest ONT-API:__3.0.5__ release 
-please insert into your pom.xml the following [maven](https://central.sonatype.com/artifact/com.github.owlcs/ontapi/3.0.5) dependency: 
-                                
-    <dependency>
-        <groupId>com.github.owlcs</groupId>
-        <artifactId>ontapi</artifactId>
-        <version>3.0.4</version>
-    </dependency> 
+To use the latest ONT-API:__3.5.0__ release 
+please insert into your pom.xml the following [maven](https://central.sonatype.com/artifact/com.github.owlcs/ontapi/3.5.0) sections: 
+     
+```xml 
+<dependency>
+    <groupId>com.github.owlcs</groupId>
+    <artifactId>ontapi</artifactId>
+    <version>3.5.0</version>
+</dependency> 
+```
+and for dependencies, since 3.0.4, need to use jitpack:
+```xml                          
+<repositories>
+  <repository>
+    <id>jitpack.io</id>
+    <url>https://jitpack.io</url>
+  </repository>
+</repositories>
+```
 
 **History and release notes:**
+
+* _3.5.0_
+  * dependencies: jena-arq 4.10.0, owlapi-api 5.5.0, caffeine 3.1.8
+  * [#45] full support InfModel: switch to use [jena-owl2](https://github.com/sszuev/jena-owl2); related refactoring
+  * [concurrent-rdf-graph:1.1.0-java](https://github.com/sszuev/concurrent-rdf-graph) instead of kotlin-version
 
 * _3.0.5_
   * dependencies: jena-arq 4.10.0, owlapi-api 5.5.0, caffeine 3.1.8
@@ -18,7 +34,7 @@ please insert into your pom.xml the following [maven](https://central.sonatype.c
 * _3.0.4_
   * dependencies: jena-arq 4.7.0, owlapi-api 5.5.0, caffeine 3.1.5
   * single jar publishing, modules :jena-impl & :owlapi-impl & :distribution [#44]
-  * replace RWLockedGraph with :concurrent-rdf-graph [#38]
+  * replace RWLockedGraph with `:concurrent-rdf-graph` [#38]
   * use `OWLObject` instead of `ONTObject` in public api + add corresponding setting [#42]
   
 * _3.0.1_
