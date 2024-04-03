@@ -7,10 +7,11 @@ Table of contents:
 * [Copying ontologies between managers](#ex6)
 * [OntModel, passing a Graph as it is](#ex7)
 * [A SPARQL short example](#ex8)
-* [SPIN inference by example of use ONT-MAP](#ex9)
-* [ONT-D2RQ (an extended D2RQ) example](#ex10)
+* [Jena Inference](#ex9)
+* [SPIN inference by example of use ONT-MAP](#ex10)
+* [ONT-D2RQ (an extended D2RQ) example](#ex11)
 
-_All examples (with except of two last) are available in this wiki itself (just clone it)._ 
+_All examples (with except of two lasts) are available in this wiki itself (just clone it)._ 
 
 #### <a name="ex1"></a>  1) Using both OWL-API (structural) and Jena (RDF graph model) interfaces together. ###
 Basic OWL-API and Jena Model API functionality in one place. 
@@ -240,7 +241,31 @@ try (QueryExecution qexec = QueryExecutionFactory.create(QueryFactory
 }
 ```
 
-#### <a name="ex9"></a> 9) [ONT-MAP](https://github.com/owlcs/ont-map) (an OWL2 ontology to ontology data mapper and inference engine) 
+#### <a name="ex9"></a> 9) InfModel (Jena Inference)
+Since version 3.5.0, ONT-API uses [jena-owl2](https://github.com/sszuev/jena-owl2), which supports Jena's InfModel.
+For set built-in specifications see 
+[com.github.sszuev.jena.ontapi.OntSpecification](https://github.com/sszuev/jena-owl2/blob/main/src/main/java/com/github/sszuev/jena/ontapi/OntSpecification.java) class.
+
+```java
+String iri = "https://github.com/owlcs/ont-api";
+
+OntologyManager manager = OntManagers.createManager();
+
+// set ontology specification, see jena-owl2 for more details
+manager.getOntologyConfigurator().setSpecification(OntSpecification.OWL2_EL_MEM_RDFS_INF);
+
+OntModel om = manager.createGraphModel(iri);
+om.createOntClass(iri + "#A");
+
+// play with InfModel
+InfModel im = om.asInferenceModel();
+System.out.println(im.validate().isValid());
+im.getDeductionsModel().listStatements().forEach(System.out::println);
+System.out.println("=".repeat(42));
+om.statements(null, RDFS.subClassOf, null).forEach(System.out::println);
+```
+
+#### <a name="ex10"></a> 10) [ONT-MAP](https://github.com/owlcs/ont-map) (an OWL2 ontology to ontology data mapper and inference engine) 
 **This library is no longer supported**
 ONT-MAP is a [SPIN](https://spinrdf.org/) based solution, which allows to transfer a data from one OWL2 schema to another.
 Consider you have an ontology with two datatype properties, `x` and `y`, and data where a number individuals have coordinates assigned in the form of data property assertions. 
@@ -306,7 +331,7 @@ Related readings:
 see [com.github.owlcs.ontapi.tests.SpinMappingTest](https://github.com/owlcs/ont-api/blob/master/src/test/java/com/github/owlcs/ontapi/tests/SpinMappingTest.java) test-class. _**NOTE: since 1.1.0 it is not original spin(org.topbraid:spin:2.0.0), but [topQuadrant/SHACL](https://github.com/TopQuadrant/shacl)(org.topbraid:shacl:1.0.1)**_
 * How to normalize spin-ontology to OWL2 ontology (replace SPARQL-queries with their text (`sp:text`) representation) see [com.github.owlcs.ontapi.tests.GraphTransformersTest#testLoadSpinLibraryWithTransformation](https://github.com/owlcs/ont-api/blob/master/src/test/java/com/github/owlcs/ontapi/tests/transforms/GraphTransformersTest.java#L67) test-method. 
 
-#### <a name="ex10"></a> 10) [ONT-D2RQ](https://github.com/owlcs/ont-d2rq) (a virtual graph backed to relational databases)
+#### <a name="ex11"></a> 11) [ONT-D2RQ](https://github.com/owlcs/ont-d2rq) (a virtual graph backed to relational databases)
 **This library is no longer supported**
 This API allows to represent a relational (SQL) database as OWL2 ontology.
 
