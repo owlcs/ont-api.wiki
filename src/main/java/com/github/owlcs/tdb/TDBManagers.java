@@ -1,7 +1,7 @@
 /*
  * This file is part of the ONT API.
  * The contents of this file are subject to the LGPL License, Version 3.0.
- * Copyright (c) 2020, owl.cs group.
+ * Copyright (c) 2024, owl.cs group.
  *
  * This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
  * This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.
@@ -14,7 +14,18 @@
 
 package com.github.owlcs.tdb;
 
-import com.github.owlcs.ontapi.*;
+import com.github.owlcs.ontapi.DataFactory;
+import com.github.owlcs.ontapi.OWLFactoryWrapper;
+import com.github.owlcs.ontapi.OntApiException;
+import com.github.owlcs.ontapi.OntGraphDocumentSource;
+import com.github.owlcs.ontapi.OntManagers;
+import com.github.owlcs.ontapi.Ontology;
+import com.github.owlcs.ontapi.OntologyBuilderImpl;
+import com.github.owlcs.ontapi.OntologyCreator;
+import com.github.owlcs.ontapi.OntologyFactory;
+import com.github.owlcs.ontapi.OntologyLoaderImpl;
+import com.github.owlcs.ontapi.OntologyManager;
+import com.github.owlcs.ontapi.OntologyManagerImpl;
 import com.github.owlcs.ontapi.config.OntLoaderConfiguration;
 import org.apache.jena.graph.Graph;
 import org.apache.jena.graph.Node;
@@ -79,9 +90,9 @@ public class TDBManagers {
         };
         OntologyFactory.Builder builder = new OntologyBuilderImpl() {
             @Override
-            public Graph createGraph() {
+            public Graph createDataGraph() {
                 Node id = null;
-                if (documents.size() > 0) {
+                if (!documents.isEmpty()) {
                     IRI iri = documents.remove(0);
                     id = NodeFactory.createURI(iri.getIRIString());
                     if (dg.containsGraph(id)) {

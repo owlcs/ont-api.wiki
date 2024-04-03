@@ -1,7 +1,7 @@
 /*
  * This file is part of the ONT API.
  * The contents of this file are subject to the LGPL License, Version 3.0.
- * Copyright (c) 2020, owl.cs group.
+ * Copyright (c) 2024, owl.cs group.
  *
  * This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
  * This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.
@@ -14,8 +14,8 @@
 
 package com.github.owlcs.examples;
 
-import com.github.owlcs.ontapi.internal.AxiomParserProvider;
-import com.github.owlcs.ontapi.jena.OntModelFactory;
+import com.github.owlcs.ontapi.internal.AxiomTranslator;
+import com.github.sszuev.jena.ontapi.OntModelFactory;
 import org.apache.jena.rdf.model.Model;
 import org.apache.jena.rdf.model.ModelFactory;
 import org.apache.jena.riot.Lang;
@@ -24,6 +24,7 @@ import org.semanticweb.owlapi.model.AxiomType;
 
 import java.io.IOException;
 import java.io.InputStream;
+import java.util.Objects;
 
 /**
  * <b>Iteration over OWLAxioms for any Jena Model</b>
@@ -36,12 +37,12 @@ public class Example4 {
         // Create a standard Jena Model:
         Model m = ModelFactory.createDefaultModel();
         // Load RDF data:
-        try (InputStream in = Example4.class.getResourceAsStream("/pizza.ttl")) {
+        try (InputStream in = Objects.requireNonNull(Example4.class.getResourceAsStream("/pizza.ttl"))) {
             RDFDataMgr.read(m, in, Lang.TURTLE);
         }
         // list all OWLAxioms from Jena Model:
         AxiomType.AXIOM_TYPES.stream()
-                .map(AxiomParserProvider::get)
+                .map(AxiomTranslator::get)
                 .forEach(t -> t.axioms(OntModelFactory.createModel(m.getGraph()))
                         .forEach(System.out::println));
     }
