@@ -1,11 +1,11 @@
-To use the latest ONT-API:__3.5.0__ release 
-please insert into your pom.xml the following [maven](https://central.sonatype.com/artifact/com.github.owlcs/ontapi/3.5.0) sections: 
+To use the latest ONT-API:__4.0.0__ release 
+please insert into your pom.xml the following [maven](https://central.sonatype.com/artifact/com.github.owlcs/ontapi/4.0.0) sections: 
      
 ```xml 
 <dependency>
     <groupId>com.github.owlcs</groupId>
     <artifactId>ontapi</artifactId>
-    <version>3.5.0</version>
+    <version>4.0.0</version>
 </dependency> 
 ```
 and for dependencies, since 3.0.4, need to use jitpack:
@@ -20,6 +20,11 @@ and for dependencies, since 3.0.4, need to use jitpack:
 
 **History and release notes:**
 
+* _4.0.0_
+  * java17
+  * dependencies: jena-ontapi 5.1.0, owlapi-api 5.5.0, caffeine 3.1.8
+  * [#56] switch to use Jena's OntModel (jena-ontapi 5.1.0)
+  
 * _3.5.0_
   * dependencies: jena-arq 4.10.0, owlapi-api 5.5.0, caffeine 3.1.8
   * [#45] full support InfModel: switch to use [jena-owl2](https://github.com/sszuev/jena-owl2); related refactoring
