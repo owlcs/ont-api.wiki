@@ -1,14 +1,14 @@
-To use the latest ONT-API:__4.0.0__ release 
-please insert into your pom.xml the following [maven](https://central.sonatype.com/artifact/com.github.owlcs/ontapi/4.0.0) sections: 
+To use the latest ONT-API:__4.1.0__ release 
+please insert into your pom.xml the following [maven](https://central.sonatype.com/artifact/com.github.owlcs/ontapi/4.1.0) sections: 
      
 ```xml 
 <dependency>
     <groupId>com.github.owlcs</groupId>
     <artifactId>ontapi</artifactId>
-    <version>4.0.0</version>
+    <version>4.1.0</version>
 </dependency> 
 ```
-and for dependencies, since 3.0.4, need to use jitpack:
+and for dependencies (https://jitpack.io/#sszuev/concurrent-rdf-graph), since 3.0.4, need to use jitpack:
 ```xml                          
 <repositories>
   <repository>
@@ -19,6 +19,11 @@ and for dependencies, since 3.0.4, need to use jitpack:
 ```
 
 **History and release notes:**
+
+* _4.1.0_
+  * dependencies: jena-ontapi 5.3.0, owlapi-api 5.5.0, caffeine 3.2.0
+  * Native support OWL2 EL, QL, RL [#54](https://github.com/owlcs/ont-api/issues/54)
+  * Support InfModel on axioms (OWLOntology) level [#55](https://github.com/owlcs/ont-api/issues/55)
 
 * _4.0.0_
   * java17
