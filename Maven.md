@@ -1,11 +1,11 @@
-To use the latest ONT-API:__4.2.1__ release 
-please insert into your pom.xml the following [maven](https://central.sonatype.com/artifact/com.github.owlcs/ontapi/4.2.1) sections: 
+To use the latest ONT-API:__4.2.2__ release 
+please insert into your pom.xml the following [maven](https://central.sonatype.com/artifact/com.github.owlcs/ontapi/4.2.2) sections: 
      
 ```xml 
 <dependency>
     <groupId>com.github.owlcs</groupId>
     <artifactId>ontapi</artifactId>
-    <version>4.2.1</version>
+    <version>4.2.2</version>
 </dependency> 
 ```
 and for dependencies (https://jitpack.io/#sszuev/concurrent-rdf-graph), since 3.0.4, need to use jitpack:
@@ -19,6 +19,10 @@ and for dependencies (https://jitpack.io/#sszuev/concurrent-rdf-graph), since 3.
 ```
 
 **History and release notes:**
+
+* _4.2.2_
+  * dependencies: jena-ontapi 6.2.0
+  * fix [#60](https://github.com/owlcs/ont-api/issues/60)
 
 * _4.2.1_
   * dependencies: jena-ontapi 6.0.0
